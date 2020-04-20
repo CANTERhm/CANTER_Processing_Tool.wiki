@@ -1,1 +1,36 @@
-Welcome to the CANTER_Processing_Tool wiki!
+# Welcome to the **Canter_Matlab_Library wiki for the CANTER Processing Tool**!
+
+This wiki provides information about the **CANTER Processing Tool** for SPM data, which is the data processing software assembled with the **Canter_Matlab_Library**.
+
+If you want to know how to get started, go to [1. Start the CANTER Processing Tool](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/1.-Start-the-CANTER-Processing-Tool)
+
+Otherwise, you can use the righthanded Sidebar to navigate to any topic you are interested in.
+***
+
+Latest software versions used to test the program:
+* MATLAB Release 2019a Update 3
+* JPK SPM Version 5.0.130 (Controlling software of the JPK NanoWizard I)
+* JPK Data Processing Version 6.1.102 (Text export of force curves)
+* Igor Asylum Research Version 6.3.7.2 (Controlling software of the Asylum Research MFP-3D-BIO)
+* Gwyddion 2.53 (For the .xyz file export)
+
+***
+### License contribution:
+
+     CANTER Processing Tool: A tool for the data processing of force-indentation curves and more ...
+     Copyright (C) 2018-present  Bastian Hartmann and Lutz Fleischhauer
+ 
+     This program is free software: you can redistribute it and/or modify
+     it under the terms of the GNU General Public License as published by
+     the Free Software Foundation, either version 3 of the License, or
+     (at your option) any later version.
+ 
+     This program is distributed in the hope that it will be useful,
+     but WITHOUT ANY WARRANTY; without even the implied warranty of
+     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+     GNU General Public License for more details.
+ 
+     You should have received a copy of the GNU General Public License
+     along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+
