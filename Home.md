@@ -1,6 +1,6 @@
-# Welcome to the **Canter_Matlab_Library wiki for the CANTER Processing Tool**!
+# Welcome to the **Wiki for the CANTER Processing Tool**!
 
-This wiki provides information about the **CANTER Processing Tool** for SPM data, which is the data processing software assembled with the **Canter_Matlab_Library**.
+This wiki provides information about the **CANTER Processing Tool** for SPM data, which is the data processing software based on the **[Canter_Matlab_Library](https://github.com/CANTERhm/Canter_Matlab_Library)**.
 
 If you want to know how to get started, go to [1. Start the CANTER Processing Tool](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/1.-Start-the-CANTER-Processing-Tool)
 
