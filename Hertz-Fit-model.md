@@ -1,5 +1,5 @@
 ###  The Hertz-Model
-The Hertz-Model is a model derived from Heinrich Hertz in 1881 for the penetration of two spheres with different Young's moduli [1]. Later, the model was modified for the penetration of an **infinite linear elastic half-space** by different **rigid punch** shapes by Sneddon [2]. The difference punch shapes Sneddon derived a relation between force and indentation depth were
+The Hertz-Model is a model derived from Heinrich Hertz in 1881 for the penetration of two spheres with different Young's moduli [1]. Later, the model was modified for the penetration of an **infinite linear elastic half-space** by different **rigid punch** shapes by Sneddon [2]. The punch shapes Sneddon derived a relation between force and indentation depth were
 * [Flat cylinder](#flat-cylinder)
 * [Conical punch](#conical-punch)
 * [Parabolic punch](#parabolic-punch)
