@@ -8,7 +8,7 @@ Otherwise, you can use the righthanded Sidebar to navigate to any topic you are 
 ***
 
 Latest software versions used to test the program:
-* MATLAB Release 2019a Update 3
+* MATLAB Release 2022a
 * JPK SPM Version 5.0.130 (Controlling software of the JPK NanoWizard I)
 * JPK Data Processing Version 6.1.102 (Text export of force curves)
 * Igor Asylum Research Version 6.3.7.2 (Controlling software of the Asylum Research MFP-3D-BIO)
@@ -18,7 +18,7 @@ Latest software versions used to test the program:
 ### License contribution:
 
      CANTER Processing Tool: A tool for the data processing of force-indentation curves and more ...
-     Copyright (C) 2018-present  Bastian Hartmann and Lutz Fleischhauer
+     Copyright (C) 2018-2022  Bastian Hartmann and Lutz Fleischhauer
  
      This program is free software: you can redistribute it and/or modify
      it under the terms of the GNU General Public License as published by
