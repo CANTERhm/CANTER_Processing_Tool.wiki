@@ -1,17 +1,16 @@
-### <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki">Home</a>
-  1. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool">Start the CANTER Processing Tool</a><br>
-  2. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2.-The-different-procedures">The different procedures</a><br>
-    a. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-indentation-processing">Force-indentation processing</a><br>
-    b. Single-molecule force spectroscopy<br>
-    c. Qi image<br>
-    d. QI force map<br>
-    e. Crop force map<br>
-    f. [Lateral deflection processing](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Lateral-deflection-processing)<br>
-    g. [Result Filtering Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool)<br>
+### <a href="https://github.com/CANTERhm/Canter_Matlab_Library/wiki">Home</a>
+  1. <a href="https://github.com/CANTERhm/Canter_Matlab_Library/wiki/1.-Start-the-CANTER-Processing-Tool">Start the CANTER Processing Tool</a><br>
+  2. <a href="https://github.com/CANTERhm/Canter_Matlab_Library/wiki/2.-The-different-procedures">The different procedures</a><br>
+    a. <a href="https://github.com/CANTERhm/Canter_Matlab_Library/wiki/2a.-Force-indentation-processing">Force-indentation processing</a><br>
+    b. Simple Filtering Tool<br>
+    c. Histogram Plotting Tool<br>
+    d. [Lateral deflection processing](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/Lateral-deflection-processing)<br>
+    e. [Result Filtering Tool](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/Result-Filtering-Tool)<br>
+    f. Sader-Method Calibration<br>
   3. Supported file types<br>
-    a. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype>.jpk-force-map</a><br>
-    b. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type>.ibw</a><br>
-    c. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Supported-.txt-files>.txt (jpk data processing export)</a><br>
+    a. <a href=https://github.com/CANTERhm/Canter_Matlab_Library/wiki/.jpk-force-map-filetype>.jpk-force-map</a><br>
+    b. <a href=https://github.com/CANTERhm/Canter_Matlab_Library/wiki/.ibw-file-type>.ibw</a><br>
+    c. <a href=https://github.com/CANTERhm/Canter_Matlab_Library/wiki/Supported-.txt-files>.txt (jpk data processing export)</a><br>
     d. [.txt (MACH-1 text file)](mach-1_text_filetype)<br>
     e. [.xyz](xyz-filetype)<br>
 
