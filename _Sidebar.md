@@ -3,7 +3,7 @@
 #### <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide">Installation Guide</a><br>
 
   1. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool">Start the CANTER Processing Tool</a><br>
-  2. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2.-The-different-procedures">The different procedures</a><br>
+  2. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2.-The-different-procedures">The different Applications</a><br>
     a. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis">Force Curve Analysis</a><br>
     b. Simple Filtering Tool<br>
     c. Histogram Plotting Tool<br>
