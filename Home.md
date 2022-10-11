@@ -2,9 +2,9 @@
 
 This wiki provides information about the **CANTER Processing Tool** for IT-AFM data analysis, filtering and visualization.
 
-Instructions for the installation of the application can be found [here](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/Installation_Guide)
+For a guide how to install and/or update the application, see the [Installation Guide](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide)
 
-If you want to know how to get started, go to [1. Start the CANTER Processing Tool](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/1.-Start-the-CANTER-Processing-Tool)
+If you want to know how to get started, go to [1. Start the CANTER Processing Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool)
 
 Otherwise, you can use the right-handed Sidebar to navigate to any topic you are interested in.
 ***
