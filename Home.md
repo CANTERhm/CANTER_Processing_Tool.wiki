@@ -1,10 +1,12 @@
 # CANTER Processing Tool - Wiki
 
-This wiki provides information about the **CANTER Processing Tool** for SPM data, which is the data processing software based on the **[Canter_Matlab_Library](https://github.com/CANTERhm/Canter_Matlab_Library)**.
+This wiki provides information about the **CANTER Processing Tool** for IT-AFM data analysis, filtering and visualization.
+
+Instructions for the installation of the application can be found [here](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/Installation_Guide)
 
 If you want to know how to get started, go to [1. Start the CANTER Processing Tool](https://github.com/CANTERhm/Canter_Matlab_Library/wiki/1.-Start-the-CANTER-Processing-Tool)
 
-Otherwise, you can use the righthanded Sidebar to navigate to any topic you are interested in.
+Otherwise, you can use the right-handed Sidebar to navigate to any topic you are interested in.
 ***
 
 Latest software versions used to test the program:
@@ -18,7 +20,7 @@ Latest software versions used to test the program:
 ### License contribution:
 
      CANTER Processing Tool: A tool for the data processing of force-indentation curves and more ...
-     Copyright (C) 2018-2022  Bastian Hartmann and Lutz Fleischhauer
+     Copyright (C) 2018-2022 Bastian Hartmann and Lutz Fleischhauer
  
      This program is free software: you can redistribute it and/or modify
      it under the terms of the GNU General Public License as published by
