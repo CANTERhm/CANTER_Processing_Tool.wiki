@@ -5,10 +5,10 @@
   1. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool">Start the CANTER Processing Tool</a><br>
   2. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2.-The-different-procedures">The different Applications</a><br>
     a. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis">Force Curve Analysis</a><br>
-    b. Simple Filtering Tool<br>
-    c. Histogram Plotting Tool<br>
-    d. [Lateral deflection processing](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Lateral-deflection-processing)<br>
-    e. [Result Filtering Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool)<br>
+    b. [R² Filtering Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/R²-Filtering-Tool)<br>
+    c. [Result Filtering Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool)<br>
+    d. [Histogram Plotting Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool)<br>
+    e. [Lateral deflection processing](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Lateral-deflection-processing)<br>
     f. Sader-Method Calibration<br>
   3. Supported file types<br>
     a. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype>.jpk-force-map</a><br>
