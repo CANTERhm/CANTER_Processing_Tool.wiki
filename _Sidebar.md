@@ -18,20 +18,3 @@
     e. [.xyz](xyz-filetype)<br>
 
 ***
-
-<h3>Programming help</h3>
-
- 1. GUI Files<br>
-    a. CANTER_Auswertetool.m<br>
-    b. Calibration.m<br>
-    c. canti_sample_gui.m<br>
-    d. bihertz_gui.m<br>
-    e. lateral_dev_gui.m<br>
-  
- 2. Functions<br>
-    a. Read functions<br>
-    b. Save functions<br>
-    c. Fit functions<br>
-    d. Help functions<br>
-
- 3. The handles struct<br>
