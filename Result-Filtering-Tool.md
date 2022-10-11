@@ -1,4 +1,3 @@
-# Result filtering Tool manual
 
 ***
 ## Table of content
