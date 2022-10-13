@@ -1,7 +1,7 @@
 
 ***
 
-When you click on the **Report Bug** button you will face a website similar like this:
+When you click on the **Report Bug** button, a website similar like this will be shown in your browser:
 <br>
 <br>
 ![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/first_site.PNG)
@@ -12,7 +12,7 @@ If you are not already logged (in that case you can jump to the next screenshot)
 ![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/pick_user_name.PNG)
 <br>
 Here you have three options:
-1. If you don't already have one, you can create a new Github account.
+1. If you don't already have one, you can create a new GitHub account.
 2. If you already have an account, you can click on "sign in" at the bottom of the window.
 3. You can use our canterstudent account (username and password must be requested).
 <br>
@@ -42,11 +42,11 @@ In case of an error, it can be very helpful if you provide us with the error mes
   </tr>
   <tr>
     <td>enhancement</td>
-    <td>Use this label if you want anything in addition to the current software status. Like a different or better performance of a task, a new new feature or a different workflow.
+    <td>Use this label if you want anything in addition to the current software status. Like a different or better performance of a task, a new feature or a different workflow.
   </tr>
   <tr>
     <td>question</td>
-    <td>If you have a question regarding the software you can use this label. If you add your mail address we will answer your question via this channel.
+    <td>If you have a question regarding the software, you can use this label. If you add your mail address, we will answer your question via this channel.
   </tr>
 </table>
 
