@@ -1,7 +1,7 @@
 ## Table of Content
 * [Detailed Instructions](#detailed-instructions)
-* [Starting the CANTER Processing Tool](#starting-the-canter-processing-tool)
-* [Updating the CANTER Processing Tool](#updating-the-canter-processing-tool)
+* [Starting the CANTER Processing Toolbox](#starting-the-canter-processing-tool)
+* [Updating the CANTER Processing Toolbox](#updating-the-canter-processing-tool)
 
 ---
 
@@ -10,31 +10,31 @@
 1. First, download the latest release of the master branch. You can do this by either clicking on *Code* (green button in the top right corner)<br>
 and select *Download ZIP* or by clicking on the latest release in the right side bar and select *download code (zip)* under *Assets*.
 
-2. Put the downloaded zip file in a folder dedicated for the *CANTER Processing Tool* and unzip it.
+2. Put the downloaded zip file in a folder dedicated for the *CANTER Processing Toolbox* and unzip it.
 
-3. To enable MATLAB to find and use the scripts, functions and apps of the *CANTER Processing Tool* you must add its folder and subfolders 
+3. To enable MATLAB to find and use the scripts, functions and apps of the *CANTER Processing Toolbox* you must add its folder and subfolders 
 to the MATLAB search path.<br>Therefore, go to the *HOME* tab of the MATLAB user interface and click on *Set Path*.
-In the *Set Path* window, click on *Add with Subfolders...* and select the folder where<br>all files of the *CANTER Processing Tool* are located.<br>
+In the *Set Path* window, click on *Add with Subfolders...* and select the folder where<br>all files of the *CANTER Processing Toolbox* are located.<br>
 **If you cloned the repository to a local folder (instead of downloading the code as .zip file), make sure to remove all paths including the .git folder to avoid conflicts**
 
-4. (Optional) You can install the *CANTER Processing Tool* to your MATLAB Apps for an easier access.<br>
+4. (Optional) You can install the *CANTER Processing Toolbox* to your MATLAB Apps for an easier access.<br>
    Therefore, you have to:
    * Start the MATLAB Editor
-   * Go to your *CANTER Processing Tool* folder and double-click on *App_Installation_File* -> *CANTER_Processing_Tool.mlappinstall*
-   * After the installation, you can find the *CANTER Processing Tool* in the App tab of your MATLAB application.
+   * Go to your *CANTER Processing Toolbox* folder and double-click on *App_Installation_File* -> *CANTER_Processing_Toolbox.mlappinstall*
+   * After the installation, you can find the *CANTER Processing Toolbox* in the App tab of your MATLAB application.
 
 ---
 
-## Starting the CANTER Processing Tool
+## Starting the CANTER Processing Toolbox
 
-You can start the *CANTER Processing Tool* by either:
+You can start the *CANTER Processing Toolbox* by either:
 1. double-clicking on the *CANTER_Processing_Tool.mlapp* file located in the program folder.
 2. clicking on the *CANTER_Processing_Tool* application listed under the *Apps* tab -> *My Apps*.<br>
 (Only after installing the application to MATLAB - see *Installation Guide* - Step 4.)
 
 ---
 
-## Updating the CANTER Processing Tool
+## Updating the CANTER Processing Toolbox
 
 * When a newer version is available, you can simply download all files of the repository again and replace them in the local program folder.
 

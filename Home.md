@@ -1,10 +1,10 @@
-# CANTER Processing Tool - Wiki
+# CANTER Processing Toolbox - Wiki
 
-This wiki provides information about the **CANTER Processing Tool** for IT-AFM data analysis, filtering and visualization.
+This wiki provides information about the **CANTER Processing Toolbox** for IT-AFM data analysis, filtering and visualization.
 
 For a guide how to install and/or update the application, see the [Installation Guide](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide)
 
-If you want to know how to get started, go to [1. Start the CANTER Processing Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool)
+If you want to know how to get started, go to [1. Start the CANTER Processing Toolbox](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool)
 
 Otherwise, you can use the right-handed Sidebar to navigate to any topic you are interested in.
 ***
@@ -19,7 +19,7 @@ Latest software versions used to test the program:
 ***
 ### License contribution:
 
-     CANTER Processing Tool: A tool for the data processing of force-indentation curves and more ...
+     CANTER Processing Toolbox: A tool for the data processing of force-indentation curves and more ...
      Copyright (C) 2018-2022 Bastian Hartmann and Lutz Fleischhauer
  
      This program is free software: you can redistribute it and/or modify

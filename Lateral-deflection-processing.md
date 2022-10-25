@@ -30,7 +30,7 @@ Things to take care of:
 * Navigate to the desired save location via the folder tree window on the left side.
 * Enter the name of the file in the text edit field in the top location of the window. **Important:** End the file name with the file-ending .xyz -> Example: "name_of_xyz_map.xyz".
 <br>
-Now you can start the **Lateral Deflection Processing** of the **CANTER Processing Tool**.
+Now you can start the **Lateral Deflection Processing** of the **CANTER Processing Toolbox**.
 
 ***
 
