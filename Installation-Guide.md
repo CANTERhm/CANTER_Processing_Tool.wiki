@@ -36,7 +36,7 @@ You can start the *CANTER Processing Toolbox* by either:
 
 ## Updating the CANTER Processing Toolbox
 
-* When a newer version is available, you can simply download all files from the repository again and replace them in the local program folder.
+* When a newer version is available, you can simply download all files from the repository's master branch again and replace them in the local program folder.
 
 * To always ensure full functionality, also repeat step 3. of the *Installation Guide*.
 
