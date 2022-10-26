@@ -26,7 +26,7 @@ Click then on **File**->**Save As...** to bring up the save dialog window
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/Save_dialog_gwyddion.png)
 
 Things to take care of:
-* Select the **XYZ text data (.xyz)** file format in the file type selection box in the bottom part of the window. As depicted in the above screenshot.
+* Select the **XYZ text data (.xyz)** file format in the file type selection box at the bottom part of the window. As depicted in the above screenshot.
 * Navigate to the desired save location via the folder tree window on the left side.
 * Enter the name of the file in the text edit field in the top location of the window. **Important:** End the file name with the file-ending .xyz -> Example: "name_of_xyz_map.xyz".
 <br>
@@ -42,11 +42,11 @@ When the software is started, the following GUI shows up
 
 The first thing to do now is to click on **Load file**, which is the first item in the menu bar. After clicking on that button you will face a select file dialog box where you choose the .xyz file you want to open.<br>
 
-After selecting the desired file and clicking the **Open** button you will be asked via a dialog box (see window a) in the figure below) if the loaded picture is either **Trace** or **Retrace**. If you choose **Trace** the image data will be loaded as it is. When you choose **Retrace** the x- and y-coordinates will also be the same, but the lateral deflection values (z-values of the map) will be multiplied by -1 to have higher lateral deflections are in the positive axis direction like it is in the trace image.
+After selecting the desired file and clicking the **Open** button you will be asked via a dialog box (see window a) in the figure below) if the loaded picture is either **Trace** or **Retrace**. If you choose **Trace** the image data will be loaded as it is. When you choose **Retrace** the x- and y-coordinates will also be the same, but the lateral deflection values (z-values of the map) will be multiplied by -1 to have higher lateral deflections in the positive axis direction like it is in the trace image.
 
 ![Image was not loaded!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/loading_dialogs.png)
 
-The second window (window b) in the figure above) asks you about the pixel number per line. This information is important to properly arrange the x-, y- and z-coordinates of the .xyz file to reconstruct the image since these information are lost due to the conversion with Gwyddion from the origin file format to the .xyz file.
+The second window (window b) in the figure above) asks you about the pixel number per line. This information is important to properly arrange the x-, y- and z-coordinates of the .xyz file to reconstruct the image since this information is lost due to the conversion with Gwyddion from the origin file format to the .xyz file.
 
 ***
 
@@ -80,23 +80,23 @@ When you click on this menu item, a popup window will appear where you can write
 This button is really useful if you already processed a part of the image and you want to continue your processing from the last previously processed line.<br>
 
 * **Help**<br>
-This button opens a PDF-file with a short manual for the software.<br>
+This button opens a PDF file with a short manual for the software.<br>
 
 * **Exit**<br>
-By clicking this button you can close the whole program. If an image is loaded a popup window will appear which asks you if you really want to close the GUI.
+By clicking this button you can close the whole program. If an image is loaded a popup window will appear that asks you if you really want to close the GUI.
 
 #### Lateral force image
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/lateral_force_image.png)
 
-This depicts the current loaded and processed lateral deflection image. The blue line in the image highlights the current line which is displayed the line plot at the bottom of the GUI.<br>
+This depicts the current loaded and processed lateral deflection image. The blue line in the image highlights the current line which is displayed in the line plot at the bottom of the GUI.<br>
 If you want to adjust the displayed colormap, you can adjust the **Colorbar multiplier** in the [Control panel](#control-panel).
 
 #### Plot of the current image line
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/current_line_plot.png)
 
-This plot displays the currently processed scan line of the lateral deflection image. The dimension of the x-axis is the same as the image x-axis and plotted in µm. The y-axis shows the lateral deflection in mV (z-axis of the image). In the legend of the line plot you can see the current line number and the corresponding y-coordinate of this line in the lateral deflection image.<br><br>Peaks that are detected in the current line are highlighted by a blue triangle and the corresponding peak number.<br>The peak number is important for the identification of this peak in the [peak table](#peak-table).<br>When too many peaks are detected which are rather noise than due to a rupture event, you can increase the **peak prominence factor** in the [control panel](#control-panel).
+This plot displays the currently processed scan line of the lateral deflection image. The dimension of the x-axis is the same as the image x-axis and plotted in µm. The y-axis shows the lateral deflection in mV (z-axis of the image). In the legend of the line plot, you can see the current line number and the corresponding y-coordinate of this line in the lateral deflection image.<br><br>Peaks that are detected in the current line are highlighted by a blue triangle and the corresponding peak number.<br>The peak number is important for the identification of this peak in the [peak table](#peak-table).<br>When too many peaks are detected which are rather a noise than due to a rupture event, you can increase the **peak prominence factor** in the [control panel](#control-panel).
 
 
 #### Control panel
@@ -131,7 +131,7 @@ For further information look [here](https://de.mathworks.com/help/signal/ref/fin
 In this table, the detected peaks are listed according to their peak number you can see in the line plot beside the blue triangle highlighting the peak.<br>
 The **Value** is the peak height in mV. The **Width** is the width of the peak in µm. More information about the peak width can be found [here](https://de.mathworks.com/help/signal/ref/findpeaks.html#bufbbs1-w).<br><br>
 If you identify one detected peak as a lateral rupture event, you can click the **Keep** checkbox of this peak to store the peak parameters in the results file.<br><br>
-When you are done with the current line, you can click on **Next Line** to go to the next line of the lateral deflection image. If you need to go a line backward, click on **Previous Line**. **Important:** When **Previous Line** is clicked the current saved peak parameters of the current line will be deleted. If you come back to this line you have to check the keep box of rupture event peaks again.<br>
+When you are done with the current line, you can click on **Next Line** to go to the next line of the lateral deflection image. If you need to go a line backwards, click on **Previous Line**. **Important:** When **Previous Line** is clicked the current saved peak parameters of the current line will be deleted. If you come back to this line you have to check the keep box of rupture event peaks again.<br>
 
 ***
 
@@ -159,7 +159,7 @@ test_file|line40|25.301|0.095414841456766
 ...|...|...|...
 <br>
 
-Like the names already indicate, the **peak values** are saved in **mV** and the **peak widths** are saved in **µm**.
+As the names already indicate, the **peak values** are saved in **mV** and the **peak widths** are saved in **µm**.
 <br>
 
 This file can be used for any further processing e.g. plotting a histogram showing the Peak-value distribution.

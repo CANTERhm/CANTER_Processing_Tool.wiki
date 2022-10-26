@@ -2,7 +2,7 @@
 
 This wiki provides information about the **CANTER Processing Toolbox** for IT-AFM data analysis, filtering and visualization.
 
-For a guide how to install and/or update the application, see the [Installation Guide](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide)
+For a guide on how to install and/or update the application, see the [Installation Guide](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide)
 
 If you want to know how to get started, go to [1. Start the CANTER Processing Toolbox](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool)
 
