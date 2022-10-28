@@ -1,5 +1,5 @@
 ![Sidebar Header Image](https://github.com/CANTERhm/Wiki_images/blob/master/General%20images/Sidebar-Header.png)
-
+***
 * <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki">**Home**</a>
 * <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide">**Installation Guide**</a>
 ***
