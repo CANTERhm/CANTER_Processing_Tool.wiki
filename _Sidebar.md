@@ -4,7 +4,7 @@
 * <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Installation-Guide">**Installation Guide**</a>
 ***
 1. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool">**Start the CANTER Processing Toolbox**</a>
-2. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2.-The-different-procedures">**The different Applications**</a><br>
+2. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2.-The-different-procedures">**Included Applications**</a><br>
    a. <a href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis">Force Curve Analysis</a><br>
    b. [R² Filtering Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/R²-Filtering-Tool)<br>
    c. [Result Filtering Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool)<br>
