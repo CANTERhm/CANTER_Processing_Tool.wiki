@@ -14,6 +14,6 @@
 3. **Supported file types**<br>
    a. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype>.jpk-force-map</a><br>
    b. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type>.ibw</a><br>
-   c. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Supported-.txt-files>.txt (JPK Force Curves & MACH-1 Force Curves)</a><br>
+   c. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Supported-.txt-files>.txt (JPK & MACH-1)</a><br>
    d. [.xyz](xyz-filetype)<br>
 
