@@ -16,7 +16,7 @@
    b. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type>.ibw</a><br>
    c. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Supported-.txt-files>.txt (JPK & MACH-1)</a><br>
    d. [.xyz](xyz-filetype)<br>
-4. **Special Topics
+4. **Special Topics**<br>
    a. [Hertz model](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Hertz-Fit-model)<br>
    b. [Baseline detection and correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Baseline-detection-and-correction)<br>
    c. [Contact point correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Contact-point-correction)<br>
