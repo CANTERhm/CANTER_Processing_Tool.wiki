@@ -166,7 +166,6 @@ An exemplary MACH-1 result file is shown below.
 </table> 
 <br>
 <br>
-<br>
 The first info header lines from **<INFO>** to **<END INFO>** contains general information about the date, time and MACH-1 setup used to conduct the measurement. In the example above, a multi axis load cell was used with mounted on a V500cs MACH-1 setup. This first header lines are always present in the result file independent of the saved function.
 
 After the info block, information of the saved function is saved. In the example above, the function used to generate the data was the **Move Absolute** function with the parameters **Position, mm: 0.8000** and **Velocity, mm/s: 0.1000**.<br>
