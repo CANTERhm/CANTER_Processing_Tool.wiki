@@ -8,10 +8,33 @@
 
 ## Introduction
 
-The automatic detection and correction of the baseline of a force-indentation curve is one of key features of o´our **Force Curve Analysis** application. Generally, the baseline correction is one of the most fundamental steps that has to be done for each force-indentation curve before a material model can be fitted to extract mechanical quantities.
+The automatic detection and correction of the baseline of a force-indentation curve are one of the key features of our **Force Curve Analysis** application. Generally, the baseline correction is one of the most fundamental steps that have to be done for each force-indentation curve before a material model can be fitted to extract mechanical quantities.
 
-The baseline of a force-indentation curve is the section of the curve where the probe is not in contact with the sample, but moves towards its surface. Thus, the characteristic of a baseline is that the probe-sample distance (on the x-axis) decreases, while the force (on the y-axis) shows (in theory) no change. An example curve is shown in the figure below. Here, the baseline is highlighted in red.
+The baseline of a force-indentation curve is the section of the curve where the probe is not in contact with the sample but moves toward its surface. Thus, the characteristic of a baseline is that the probe-sample distance (on the x-axis) decreases, while the force (on the y-axis) shows (in theory) no change. An example curve is shown in the figure below. Here, the baseline is highlighted in red.
 
 ![Image of exemplary force curve with highlighted baseline](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example_force_curve_not_corrected_baseline_red.png)
 
+As in the above example, the baseline of a curve recorded using an AFM is usually tilted and has an offset with respect to the zero deflection line (black dashed line). Therefore, before the actual curve analysis, baseline corrections are done. In the following sections, the automatic [baseline detection](#baseline-detection) and the different options for the [baseline correction](#baseline correction) are described in detail.
+
+## Baseline Detection
+
+One of the most important convenience features of our **Force Curve Analysis** application is the algorithm for automatic baseline detection. It enables the automatic batch processing of all force-indentation curves of a force map without the need of readjusting the baseline range, even when the length and quality of the baseline is varying greatly.
+
+In the following, we describe the algorithm logic behind the automatic baseline detection. The whole algorithm is implemented as the **BaselineFiner** function.<br>
+The general steps are:
+
+1. A definable percent fit window (default 20% of the force curve) is moved in 1% steps along the curve and the slope of each corresponding curve section is determined.
+2. The window with the lowest absolute slope is determined. To get the first baseline estimation.
+3. To refine the baseline estimation, now the force curve is fitted using polynomials with orders ranging from 3 to 50 in steps of 1.
+4. Of the polynomial giving the highest adjusted R² value, the second derivative is calculated.
+5. The roots of the second derivative are calculated to obtain the deflection points of the force curve.
+6. Starting from the previously determined baseline window (step 2), the left baseline edge is shifted to the deflection point closest to the contact point of the force curve.
+7. The right edge is either the first recorded point of the force curve or the deflection point (if it exists) closest to the previously determined right window edge from step 2.
+8. A linear function is fitted to the force curve between the determined left and right baseline edges and it is checked if the linear fit is in agreement with the force curve in the baseline range. If not, the range is slightly decreased until this criterion is fulfilled.
+9. Finally, the determined left and right edges of the baseline range are returned, respectively, by the **BaselineFinder** function as an index of the x vector of the force curve.
+
 > To be continued in &infin;&nbsp;h
+
+## Baseline Correction
+
+> To be continued in &infin;²&nbsp;h
