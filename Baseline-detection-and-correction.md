@@ -37,6 +37,13 @@ The general steps are:
 
 ![Automatic baseline detection Example 1](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example1_force_curve_detected_Baseline.png)
 
+This is the same force curve as already shown in the [Introduction](#introduction).<br>
+The green solid points indicate the left and right edge of the baseline, determined by our algorithm.
+
+### Example 2
+
+> To be continued in &infin;&nbsp;h
+
 ## Baseline Correction
 
 > To be continued in &infin;²&nbsp;h
