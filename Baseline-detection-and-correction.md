@@ -18,14 +18,14 @@ As in the above example, the baseline of a curve recorded using an AFM is usuall
 
 ## Baseline Detection
 
-One of the most important convenience features of our **Force Curve Analysis** application is the algorithm for automatic baseline detection. It enables the automatic batch processing of all force-indentation curves of a force map without the need of readjusting the baseline range, even when the length and quality of the baseline is varying greatly.
+One of the most important convenience features of our **Force Curve Analysis** application is the algorithm for automatic baseline detection. It enables the automatic batch processing of all force-indentation curves of a force map without the need of readjusting the baseline range, even when the length and quality of the baseline vary greatly.
 
 In the following, we describe the algorithm logic behind the automatic baseline detection. The whole algorithm is implemented as the **BaselineFiner** function.<br>
 The general steps are:
 
 1. A definable percent fit window (default 20% of the force curve) is moved in 1% steps along the curve and the slope of each corresponding curve section is determined.
 2. The window with the lowest absolute slope is determined. To get the first baseline estimation.
-3. To refine the baseline estimation, now the force curve is fitted using polynomials with orders ranging from 3 to 50 in steps of 1.
+3. To refine the baseline estimation, now the force curve is fitted using polynomials with orders ranging from 3 to 50 with a stepsize of 1.
 4. Of the polynomial giving the highest adjusted R² value, the second derivative is calculated.
 5. The roots of the second derivative are calculated to obtain the deflection points of the force curve.
 6. Starting from the previously determined baseline window (step 2), the left baseline edge is shifted to the deflection point closest to the contact point of the force curve.
@@ -33,7 +33,9 @@ The general steps are:
 8. A linear function is fitted to the force curve between the determined left and right baseline edges and it is checked if the linear fit is in agreement with the force curve in the baseline range. If not, the range is slightly decreased until this criterion is fulfilled.
 9. Finally, the determined left and right edges of the baseline range are returned, respectively, by the **BaselineFinder** function as an index of the x vector of the force curve.
 
-> To be continued in &infin;&nbsp;h
+### Example 1
+
+![Automatic baseline detection Example 1](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example1_force_curve_detected_Baseline.png)
 
 ## Baseline Correction
 
