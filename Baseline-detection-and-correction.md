@@ -55,7 +55,7 @@ The green dots and the red highlighted curve section, show the automatically det
 
 ![Automatic baseline detection example 3](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example3_force_curve.png)
 
-This example shows the automatic baseline detection for a comparably soft sample with a short baseline, which is one of the most challenging combinations for the automatic baseline detection algorithm. Here, the indentation depth is about 2&nbsp;µm at a deflection of 1&nbsp;V whereas the baseline is only about 1.5&nbsp;µm long. Even for this combination, the automatic baseline detection is successful.
+This example shows the automatic baseline detection for a comparably soft sample with a short baseline, which is one of the most challenging combinations for the automatic baseline detection algorithm. Here, the indentation depth is about 2&nbsp;µm at a deflection of 1&nbsp;V whereas the baseline is only about 1.5&nbsp;µm long. Even for this combination, the automatic baseline detection is successful (see red highlighted region).
 
 > **Note:** To always ensure an accurate baseline detection, the length of the baseline should be <u>equal to or greater than</u> 50% of the whole force curve.
 
