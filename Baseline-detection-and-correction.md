@@ -2,7 +2,8 @@
 ## Table of Content
 
 1. [Introduction](#introduction)<br>
-2. ...
+2. [Baseline Detection](#baseline-detection)<br>
+3. [Baseline Correction](#baseline-correction)<br>
 
 ***
 
@@ -14,11 +15,13 @@ The baseline of a force-indentation curve is the section of the curve where the 
 
 ![Image of exemplary force curve with highlighted baseline](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example_force_curve_not_corrected_baseline_red.png)
 
-As in the above example, the baseline of a curve recorded using an AFM is usually tilted and has an offset with respect to the zero deflection line (black dashed line). Therefore, before the actual curve analysis, baseline corrections are done. In the following sections, the automatic [baseline detection](#baseline-detection) and the different options for the [baseline correction](#baseline correction) are described in detail.
+As in the above example, the baseline of a curve recorded using an AFM is usually tilted and has an offset with respect to the zero deflection line (black dashed line). Therefore, before the actual curve analysis, baseline corrections are done. In the following sections, the automatic [baseline detection](#baseline-detection) and the different options for the [baseline correction](#baseline-correction) are described in detail.
 
 ## Baseline Detection
 
 One of the most important convenience features of our **Force Curve Analysis** application is the algorithm for automatic baseline detection. It enables the automatic batch processing of all force-indentation curves of a force map without the need of readjusting the baseline range, even when the length and quality of the baseline vary greatly.
+
+> **Note:** To always ensure an accurate baseline detection, the length of the baseline should be <u>equal to or greater than</u> 50% of the whole force curve.
 
 In the following, we describe the algorithm logic behind the automatic baseline detection. The whole algorithm is implemented as the **BaselineFiner** function.<br>
 The general steps are:
@@ -42,7 +45,19 @@ The green solid points indicate the left and right edge of the baseline, automat
 
 ### Example 2
 
-> To be continued in &infin;&nbsp;h
+![Automatic baseline detection example 2](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example2_force_curve.png)
+
+This example shows a curve that can occasionally be seen on samples having a very fibrillar surface, like cryosectioned articular cartilage. Fibrils sticking to the tip during the recording of the previous curve, cause a negative deflection of the cantilever when they are fully stretched. When the next curve is recorded, the deflection start first to increase until it reaches the real baseline (see right end of curve).
+
+The green dots and the red highlighted curve section, show the automatically detected baseline edges and the baseline, respectively.
+
+### Example 3
+
+![Automatic baseline detection example 3](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example3_force_curve.png)
+
+This example shows the automatic baseline detection for a comparably soft sample with a short baseline, which is one of the most challenging combinations for the automatic baseline detection algorithm. Here, the indentation depth is about 2&nbsp;µm at a deflection of 1&nbsp;V whereas the baseline is only about 1.5&nbsp;µm long. Even for this combination, the automatic baseline detection is successful.
+
+> **Note:** To always ensure an accurate baseline detection, the length of the baseline should be <u>equal to or greater than</u> 50% of the whole force curve.
 
 ## Baseline Correction
 
