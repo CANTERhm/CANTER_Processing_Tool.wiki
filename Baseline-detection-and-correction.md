@@ -3,6 +3,9 @@
 
 1. [Introduction](#introduction)<br>
 2. [Baseline Detection](#baseline-detection)<br>
+   1. [Example 1](#example-1)<br>
+   2. [Example 2](#example-2)<br>
+   3. [Example 3](#example-3)<br>
 3. [Baseline Correction](#baseline-correction)<br>
 
 ***
