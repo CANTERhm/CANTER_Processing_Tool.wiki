@@ -7,6 +7,9 @@
    2. [Example 2](#example-2)<br>
    3. [Example 3](#example-3)<br>
 3. [Baseline Correction](#baseline-correction)<br>
+   1. [None](#none)<br>
+   2. [Offset](#offset)<br>
+   3. [Offset + Tilt](#offset--tilt)<br>
 
 ***
 
@@ -50,7 +53,7 @@ The green solid points indicate the left and right edge of the baseline, automat
 
 ![Automatic baseline detection example 2](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example2_force_curve.png)
 
-This example shows a curve that can occasionally be seen on samples having a very fibrillar surface, like cryosectioned articular cartilage. Fibrils sticking to the tip during the recording of the previous curve, cause a negative deflection of the cantilever when they are fully stretched. When the next curve is recorded, the deflection start first to increase until it reaches the real baseline (see right end of curve).
+This example shows a curve that can occasionally be seen on samples having a very fibrillar surface, like cryosectioned articular cartilage. Fibrils sticking to the tip during the recording of the previous curve, cause a negative deflection of the cantilever when they are fully stretched. When the next curve is recorded, the deflection starts first to increase until it reaches the real baseline (see right end of the curve).
 
 The green dots and the red highlighted curve section, show the automatically detected baseline edges and the baseline, respectively.
 
@@ -63,5 +66,27 @@ This example shows the automatic baseline detection for a comparably soft sample
 > **Note:** To always ensure an accurate baseline detection, the length of the baseline should be <u>equal to or greater than</u> 50% of the whole force curve.
 
 ## Baseline Correction
+
+After the baseline has been detected, three options for the actual correction of the force curve are available:
+
+* [None](#none)
+* [Offset](#offset)
+* [Offset + Tilt](#offset--tilt)
+
+### None
+
+When this option is selected, no correction is done. Thus, the resulting force curve ([Example 1](#example-1)) after the correction is:
+
+![Example curve after 'none' correction](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example1_force_curve_detected_Baseline.png)
+
+### Offset
+
+When this option is selected, the y-mean value of all points belonging to the baseline is calculated. Subsequently, All points of the force curve are vertically shifted so the determined y-mean value is now at y&nbsp;=&nbsp;0&nbsp;V.
+
+After this correction, the resulting [Example 1](#example-1) force curve looks like:
+
+> To be continued ...
+
+### Offset + Tilt
 
 > To be continued in &infin;²&nbsp;h
