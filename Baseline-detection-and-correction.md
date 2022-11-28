@@ -77,7 +77,7 @@ After the baseline has been detected, three options for the actual correction of
 
 When this option is selected, no correction is done. Thus, the resulting force curve ([Example 1](#example-1)) after the correction is:
 
-![Example curve after 'none' correction](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example1_force_curve_detected_Baseline.png)
+![Example curve after 'none' correction](https://github.com/CANTERhm/Wiki_images/blob/master/Baseline_detection_and_correction/Example_force_curve_not_corrected_baseline_red.png)
 
 ### Offset
 
