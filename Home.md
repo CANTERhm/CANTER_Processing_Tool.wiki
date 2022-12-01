@@ -7,9 +7,18 @@ For a guide on how to install and/or update the application, see the [Installati
 If you want to know how to get started, go to [1. Start the CANTER Processing Toolbox](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/1.-Start-the-CANTER-Processing-Tool)
 
 Otherwise, you can use the right-handed Sidebar to navigate to any topic you are interested in.
+
 ***
 
-Latest software versions used to test the program:
+<u>Necessary MATLAB Toolboxes:</u>
+* Curve Fitting Toolbox
+* Image Processing Toolbox
+* Signal Processing Toolbox
+* Statistics and Machine Learning Toolbox
+
+***
+
+<u>Latest software versions used to test the program:</u>
 * MATLAB Release 2022a
 * JPK SPM Version 5.0.130 (Controlling software of the JPK NanoWizard I)
 * JPK Data Processing Version 6.1.102 (Text export of force curves)
