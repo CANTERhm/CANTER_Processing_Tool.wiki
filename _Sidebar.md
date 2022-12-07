@@ -20,5 +20,6 @@
    a. [Hertz model](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Hertz-Fit-model)<br>
    b. [Baseline detection and correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Baseline-detection-and-correction)<br>
    c. [Contact point correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Contact-point-correction)<br>
-   d. [Info panel data](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Info-panel-data-origin)<br>
-   e. [How to report an issue](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/How-to-report-an-issue)<br>
+   d. [Calculating vertical tip position](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Calculating-vertical-tip-position)<br>
+   e. [Info panel data](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Info-panel-data-origin)<br>
+   f. [How to report an issue](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/How-to-report-an-issue)<br>
