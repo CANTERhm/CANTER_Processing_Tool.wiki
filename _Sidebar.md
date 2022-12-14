@@ -17,9 +17,10 @@
    c. <a href=https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Supported-.txt-files>.txt (JPK & MACH-1)</a><br>
    d. [.xyz](xyz-filetype)<br>
 4. **Special Topics**<br>
-   a. [Hertz model](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Hertz-Fit-model)<br>
+   a. [Converting deflection to force](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Converting-deflection-to-force)<br>
+   b. [Calculating vertical tip position](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Calculating-vertical-tip-position)<br>
    b. [Baseline detection and correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Baseline-detection-and-correction)<br>
    c. [Contact point correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Contact-point-correction)<br>
-   d. [Calculating vertical tip position](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Calculating-vertical-tip-position)<br>
+   d. [Hertz model](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Hertz-Fit-model)<br>
    e. [Info panel data](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Info-panel-data-origin)<br>
    f. [How to report an issue](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/How-to-report-an-issue)<br>
