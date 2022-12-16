@@ -6,6 +6,7 @@
    a. [Via intersect](#via-intersect)<br>
    b. [Via Hertz model](#via-hertz-model)<br>
 3. [What's next?](#whats-next)<br>
+4. [References](#references)<br>
 
 ***
 ## Introduction
@@ -48,10 +49,21 @@ Finally, the x-value of the cross point is subtracted from the x-values of the f
 
 ### Via Hertz model
 
-> To be continued ...
+We developed this option for detecting the contact point (CP) to have a more robust and precise CP correction for nearly all kinds of force curves. The classical strategy [Via intersect](#via-intersect) works best for force curve of comparably stiff samples (*E* > 200&nbsp;kPa) because here the signal-to-noise ratio is usually high and the difference between the baseline and the indentation part is very sharp. The Young's modulus values of different tissue samples can be much lower than 200&nbsp;kPa (see the figure below from [1]).
+
+<img src="https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/StiffnessRangeOfTissues.png" alt="Figure of the E range of tissues" width="560"> 
+
+The indentation part of force curves originating from soft materials have a much more shallow rise from the baseline, thus, the [Via intersect](#via-intersect) ...
 
 ## What's next?
 
 > To be continued ...
 
+## References
 
+ <table>
+  <tr>
+    <td>[1]</td>
+    <td>Andrew M Handorf, Yaxian Zhou, Matthew A Halanski & Wan-Ju Li (2015) Tissue Stiffness Dictates Development, Homeostasis, and Disease Progression, Organogenesis, 11:1, 1-15, DOI: <a href=https://doi.org/10.1080/15476278.2015.1019687>10.1080/15476278.2015.1019687</a></td>
+  </tr>
+</table> 
