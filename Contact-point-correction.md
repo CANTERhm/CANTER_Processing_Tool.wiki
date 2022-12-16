@@ -10,15 +10,41 @@
 ***
 ## Introduction
 
-> To be continued ...
+After the baseline of the force curve has been corrected, the next step is to determine the contact point of the force curve. The contact point is the z-position where the tip first got in contact with the sample surface. Thus, it is the first point of the actual indentation of the sample.
+
+After the contact point has been determined, the corresponding value on the x-axis is set to 0. Thus, in our sign convention, the x-axis section of the force curve where the tip is not in contact with the sample (the baseline) has then positive digits. Whereas, the indentation part of the force curve is in the negative region of the x-axis.
 
 ## Contact Point Corrections
 
-> To be continued ...
+In our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application are two different options available for the determination and correction of the contact point.
+
+The available options are:
+* Via intersect
+* Via Hertz model
 
 ### Via intersect
 
-> To be continued ...
+Before the contact point (CP) can be determined, the baseline of the force curve has already been corrected. If you want to know more about [Baseline detection and correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Baseline-detection-and-correction), have a look at the corresponding wiki page about this topic.
+
+Thus, for the CP detection, we start with a force curve as shown below. The automatically detected baseline is highlighted in red.
+
+![Initial force curve without corrected CP](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/1_CurveDetectedBaseline.png)
+
+First, a linear function is fitted to the baseline (red highlighted region). The fit result is shown in the figure below as a green line.
+
+![Force curve with fitted baseline](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/2_CurveFittedBaseline.png)
+
+Next, The last point of the force curve below the fitted line is determined. The following figure shows a zoom-in of the contact area, with the last point below the baseline shown as a cyan solid circle.
+
+![Determined last point below baseline](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/3_LastPointOnBaseline.png)
+
+To get a better determination of the CP independent of the force curve data points, we take the next point of the force curve (one data point further to the right) and fit a new linear function between the last point below the baseline (cyan solid circle in the figure below) and this next point (blue solid circle in the figure below). The resulting linear function of these two points is indicated in the figure below as a black dashed line. Subsequently, the cross point between the baseline fit (green line) and the linear function of the two points (black dashed line) is calculated. In the figure below, the cross point is indicated as a black solid circle.
+
+![Refinement of determined CP](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/4_IntersectBaselineAndEstimation.png)
+
+Finally, the x-value of the cross point is subtracted from the x-values of the force curve, resulting in the force curve shown in the figure below where the determined cross point is now at x = 0.
+
+![Via intersect corrected force curve](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/5_ViaIntersectCorrectedCP.png)
 
 ### Via Hertz model
 
