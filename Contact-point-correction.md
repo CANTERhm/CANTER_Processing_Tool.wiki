@@ -53,7 +53,15 @@ We developed this option for detecting the contact point (CP) to have a more rob
 
 <img src="https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/StiffnessRangeOfTissues.png" alt="Figure of the E range of tissues" width="560"> 
 
-The indentation part of force curves originating from soft materials have a much more shallow rise from the baseline, thus, the [Via intersect](#via-intersect) ...
+The indentation part of force curves originating from soft materials have a much more shallow rise from the baseline, thus, the [Via intersect](#via-intersect) method is quite inaccurate in this situation.
+
+In our applications, before the CP is corrected 'Via Hertz model', the CP is always pre-defined using the 'Via intersect'. Thus, the initial force curve for the 'Via Hertz model' method is the output curve of the 'Via intersect' method (see previous [section](#via-intersect)).
+
+![Initial force curve for the 'Via Hertz model' CP correction method](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/5_ViaIntersectCorrectedCP.png)
+
+For a fast estimation of the Hertz CP, on a defined percentage of the indentation part. This value is defined in the [Processing info panel](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis#processing-info-panel) of the [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application in the edit field behind the 'Via Hertz fit' option. More precisely, this percentage value defines how much of the indentation depth with respect to the maximum indentation depth is used to estimate the Hertz model. For example, a value of 30% means that the last 30% of the indentation part of the force curve is used for the linear estimation (see gray area in the figure below).
+
+![Figure of linear fit range and point of revolution](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/6_LinearEstimationOfHertz.png)
 
 ## What's next?
 
