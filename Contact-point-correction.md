@@ -111,9 +111,15 @@ $$f(t_0) + \frac{f'(t_0)}{1!}(x-t_0)$$
 
 For the Hertz model of a quadratic pyramid, we get the following expressions:
 
-$$f(t_0) = \frac{1}{2} * \frac{E}{(1-\nu^2)} * tan(\alpha) * (t_0-d_0)^2$$
+$$f(t_0) = \frac{E*tan(\alpha)}{2(1-\nu^2)} * (t_0-d_0)^2$$
 
-$$f'(t_0) = $$
+$$ and $$
+
+$$f'(t_0) = \frac{E*tan(\alpha)}{(1-\nu^2)} * (t_0-d_0) $$
+
+Thus, the resulting linearized Hertz model function is:
+
+$$ F(d) = \frac{E * tan(\alpha)}{2(1-\nu^2)} * (t_0-d_0)^2 + \frac{E*tan(\alpha)}{(1-\nu^2)} * (t_0-d_0) * (d - t_0) $$
 
 ## What's next?
 
