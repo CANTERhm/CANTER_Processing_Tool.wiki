@@ -63,6 +63,58 @@ For a fast estimation of the Hertz CP, on a defined percentage of the indentatio
 
 ![Figure of linear fit range and point of revolution](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/6_LinearEstimationOfHertz.png)
 
+To estimate the contact point of the Hertz model, first the linearized model is derived using the [Taylor series](https://en.wikipedia.org/wiki/Taylor_series). Therefore, we start with the Hertz model corresponding to the used tip geometry - in this case for a quadratic pyramid[2]:
+
+$$ F(d) = \frac{1}{2} * \frac{E}{(1-\nu^2)} * tan(\alpha) * (d-d_0)^2 $$
+
+The parameters are:
+
+<table>
+  <tr>
+    <td>$F$</td>
+    <td>The applied force on the sample in dependency of the indentation depth $d$.</td>
+  </tr>
+
+  <tr>
+    <td>$d$</td>
+    <td>The indentation depth of the pyramidal indenter into the sample.</td>
+  </tr>
+
+  <tr>
+    <td>$E$</td>
+    <td>Young's modulus of the indented sample.</td>
+  </tr>
+
+  <tr>
+    <td>$\nu$</td>
+    <td>Poisson's ratio of the indented sample.</td>
+  </tr>
+
+  <tr>
+    <td>$\alpha$</td>
+    <td>The <b><u>half opening angle to an edge</u></b> of the four-sided quadratic pyramid.</td>
+  </tr>
+
+  <tr>
+    <td>$d_0$</td>
+    <td>Is the contact point where the tip starts to indent the sample.</td>
+  </tr>
+</table>
+
+The general sigma notation of the Taylor series of a function $f(x)$ at the evaluation point $t_0$ is:
+
+$$\sum_{n=0}^\inf \frac{f^{(n)}(t_0)}{n!}(x-t_0)^n$$
+
+To linearize the Hertz model, we calculate the first two terms of the Taylor series $n=0$ and $n=1$:
+
+$$f(t_0) + \frac{f'(t_0)}{1!}(x-t_0)$$
+
+For the Hertz model of a quadratic pyramid, we get the following expressions:
+
+$$f(t_0) = \frac{1}{2} * \frac{E}{(1-\nu^2)} * tan(\alpha) * (t_0-d_0)^2$$
+
+$$f'(t_0) = $$
+
 ## What's next?
 
 > To be continued ...
@@ -73,5 +125,9 @@ For a fast estimation of the Hertz CP, on a defined percentage of the indentatio
   <tr>
     <td>[1]</td>
     <td>Andrew M Handorf, Yaxian Zhou, Matthew A Halanski & Wan-Ju Li (2015) Tissue Stiffness Dictates Development, Homeostasis, and Disease Progression, Organogenesis, 11:1, 1-15, DOI: <a href=https://doi.org/10.1080/15476278.2015.1019687>10.1080/15476278.2015.1019687</a></td>
+  </tr>
+  <tr>
+    <td>[2]</td>
+    <td>Félix Rico, Pere Roca-Cusachs, Núria Gavara, Ramon Farré, Mar Rotger, and Daniel Navajas (2005), Probing mechanical properties of living cells by atomic force microscopy with blunted pyramidal cantilever tips, Phys. Rev. E, 72, 1-10, DOI: <a href=https://doi.org/10.1103/PhysRevE.72.021914>10.1103/PhysRevE.72.021914</a></td>
   </tr>
 </table> 
