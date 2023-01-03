@@ -147,6 +147,26 @@ If we now convert both equations (for $m$ and $t$) to C, equate them, and finall
 
 > <u>Note:</u> The evaluation point of the Tylor series is in our application set to the midpoint of the linear fit region (see above figure) for the calculation of the contact point!
 
+For our example curve, the linear fit on the last 30% gives:
+
+```math
+\begin{align*}
+m&=-0.0479\;\frac{\text{N}}{\text{m}}\\
+t&=-16.99\;\text{nN}\\
+t_0&=-0.5566\;\text{µm}\\
+\end{align*}
+```
+
+Thus, the Hertz contact point is calculated to be:
+
+```math
+\begin{align*}
+d_0&=-\frac{2 \cdot \left(-16.99\times10^{-9}\;\text{N}\right)}{-0.0479\;\frac{\text{N}}{\text{m}}}-\left(-0.5566\times10^{-6}\;\text{m}\right)=-1.528\times10^{-7}\;\text{m}\\
+\\
+\Rightarrow\quad d_0&=-0.1528\;\text{µm}
+\end{align*}
+```
+
 ## What's next?
 
 > To be continued ...
