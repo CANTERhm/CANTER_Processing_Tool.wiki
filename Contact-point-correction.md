@@ -283,4 +283,28 @@ c &= -mt_0^{\;\;2}-2tt_0\\
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to determine the solutions for $d_0$ 
 
-> To be continued ...
+```math
+\begin{align*}
+d_{0_{1,2}}&=\frac{-2t \pm \sqrt{4t^2-4m\left(-mt_0^{\;\;2}-2tt_0\right)}}{2m}\\
+\\
+&=\frac{-2t \pm \sqrt{4t^2+4m^2t_0^{\;\;2}+8mtt_0}}{2m}\\
+\\
+&=\frac{-t \pm \sqrt{t^2+2tmt_0+m^2t_0^{\;\;2}}}{m}\\
+\\
+&=\frac{-t \pm \sqrt{\left(t+mt_0\right)^2}}{m}\\
+\\
+&=\frac{-t \pm \left(t+mt_0\right)}{m}\\
+\\
+\Rightarrow d_0&=\left\{\begin{aligned}
+-\frac{t}{m}+\frac{t}{m}+t_0 &= t_0 & \color{Red} \to &\color{Red}\;\text{not reasonable solution!}\\
+\\
+-\frac{t}{m}-\frac{t}{m}-t_0 &= -\frac{2t}{m}-t_0 & \color{Green} \to&\color{Green}\;\text{reasonable solution!}
+\end{aligned}\right.
+\end{align*}
+```
+
+5. The result is a simple equation to determine the HErtz contact point from the linear fit:
+
+```math
+\boxed{d_0=-\frac{2t}{m}-t_0}
+```
