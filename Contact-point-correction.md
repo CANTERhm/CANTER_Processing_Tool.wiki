@@ -167,4 +167,52 @@ By transforming this equation ([see Appendix A](#appendix-a)) and comparing it t
 
 ## Appendix A
 
+To be able to compare the linearized Hertz model function to a standard linear function, we do the following transformation:
+
+1. Simplifying the equation by summarizing $E$, $\alpha$ and $\nu$ in $C$
+
+```math
+\begin{align*}
+F(d) &= \frac{E \cdot tan(\alpha)}{2(1-\nu^2)} \cdot (t_0-d_0)^2 + \frac{E \cdot tan(\alpha)}{(1-\nu^2)} \cdot (t_0-d_0) \cdot (d - t_0)\\
+\\
+&\qquad\qquad\text{with}\quad C=\frac{E\cdot tan(\alpha)}{(1-\nu^2)}\\
+\\
+\Rightarrow F(d) &= \frac{C}{2}\cdot (t_0 - d_0)^2 + C\cdot (t_0 - d_0)\cdot(d-t_0)
+\end{align*}
+```
+
+2. Transform to the form of $y=mx+t$
+
+```math
+\begin{align*}
+F(d) &= \frac{C}{2}\cdot \left(t_0 - d_0\right)^2 + C\cdot \left(t_0 - d_0 \right)\cdot\left(d-t_0 \right)\\
+&=\frac{C}{2}\cdot\left(t_0^{\;\;2}-2t_0d_0+d_0^{\;\;2}\right)+C\cdot\left(t_0 d-t_0^{\;\;2}-d_0d+t_0d_0\right)\\
+&=\frac{C}{2}\cdot\left(t_0^{\;\;2}-2t_0d_0+d_0^{\;\;2}\right)+\frac{C}{2}\cdot\left(2t_0 d-2t_0^{\;\;2}-2d_0d+2t_0d_0\right)\\
+&=\frac{C}{2}\cdot\left(2t_0d-2d_0d+{\color{Red}t_0^{\;\;2}-2t_0^{\;\;2}}+d_0^{\;\;2}{\color{Red}-2t_0d_0+2t_0d_0}\right)\\
+&=\frac{C}{2}\cdot\left(2t_0d-2d_0d-t_0^{\;\;2}+d_0^{\;\;2}\right)\\
+&=Ct_0d-Cd_0d-\frac{C\cdot\left(t_0^{\;\;2}-d_0^{\;\;2}\right)}{2}\\
+&=C\cdot\left( t_0-d_0 \right)\cdot d+\frac{C\cdot\left(d_0^{\;\;2}-t_0^{\;\;2}\right)}{2}\\
+\end{align*}
+```
+
+3. Extracting $m$ and $t$
+
+```math
+\begin{align*}
+F(d)=\underbrace{C\cdot\left( t_0-d_0 \right)\vphantom{\frac{a}{b}}}_\text{m}\cdot d\;+\; \underbrace{\frac{C\cdot\left(d_0^{\;\;2}-t_0^{\;\;2}\right)}{2}}_\text{t}\\
+\\
+\end{align*}
+```
+
+```math
+\Rightarrow\qquad \left.
+\begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\
+\phantom{a}\\
+t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
+\end{aligned}
+\right\}
+\quad\xrightarrow{with}\quad C=\frac{E\cdot \tan\left( \alpha \right)}{\left( 1-\nu^2 \right)}
+```
+
+
 > To be continued ...
