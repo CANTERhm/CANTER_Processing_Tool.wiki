@@ -9,6 +9,7 @@
 4. [References](#references)<br>
 
 * [Appendix A](#appendix-a)<br>
+* [Appendix B](#appendix-b)<br>
 
 ***
 ## Introduction
@@ -127,19 +128,24 @@ Thus, the resulting linearized Hertz model function is:
 
 $$ F(d) = \frac{E \cdot tan(\alpha)}{2(1-\nu^2)} \cdot (t_0-d_0)^2 + \frac{E \cdot tan(\alpha)}{(1-\nu^2)} \cdot (t_0-d_0) \cdot (d - t_0) $$
 
-By transforming this equation ([see Appendix A](#appendix-a)) and comparing it to a standard linear equation $y=m*x+t$ we can derive the relationship of the slope $m$ and the axis intercept $t$ to the parameters of the Hertz model:
+By transforming this equation ([see Appendix A](#appendix-a)) and comparing it to a standard linear equation $y=m*x+t$ we can derive the relationship between the slope $m$, the axis intercept $t$, and parameters of the Hertz model:
 
 ```math
-\begin{equation}
- \left.\begin{aligned}
-        m &= C \cdot (t_0-d_0)\\
-        t &= \frac{C \cdot (d_0^{\;\;2} - t_0^{\;\;2})}{2}
-       \end{aligned}
- \right\}
- \quad \xrightarrow{\text{with}}
- \quad C = \frac{E \cdot tan(\alpha)}{(1-\nu^2)}
-\end{equation}
+\left.\begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\
+\phantom{a}\\
+t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
+\end{aligned}
+\right\}
+\quad\xrightarrow{with}\quad C=\frac{E\cdot \tan\left( \alpha \right)}{\left( 1-\nu^2 \right)}
 ```
+
+If we now convert both equations (for $m$ and $t$) to C, equate them, and finally solve for $d_0$ ([see Appendix B](#appendix-b)), we get the following simple equation to calculate the Hertz contact point $d_0$ from the fitted slope $m$, the fitted axis intercept $t$, and the evaluation point of the Taylor series $t_0$:
+
+```math
+\boxed{d_0 = -\frac{2t}{m}-t_0}
+```
+
+> <u>Note:</u> The evaluation point of the Tylor series is in our application set to the midpoint of the linear fit region (see above figure) for the calculation of the contact point!
 
 ## What's next?
 
@@ -186,11 +192,17 @@ F(d) &= \frac{E \cdot tan(\alpha)}{2(1-\nu^2)} \cdot (t_0-d_0)^2 + \frac{E \cdot
 ```math
 \begin{align*}
 F(d) &= \frac{C}{2}\cdot \left(t_0 - d_0\right)^2 + C\cdot \left(t_0 - d_0 \right)\cdot\left(d-t_0 \right)\\
+\\
 &=\frac{C}{2}\cdot\left(t_0^{\;\;2}-2t_0d_0+d_0^{\;\;2}\right)+C\cdot\left(t_0 d-t_0^{\;\;2}-d_0d+t_0d_0\right)\\
+\\
 &=\frac{C}{2}\cdot\left(t_0^{\;\;2}-2t_0d_0+d_0^{\;\;2}\right)+\frac{C}{2}\cdot\left(2t_0 d-2t_0^{\;\;2}-2d_0d+2t_0d_0\right)\\
+\\
 &=\frac{C}{2}\cdot\left(2t_0d-2d_0d+{\color{Red}t_0^{\;\;2}-2t_0^{\;\;2}}+d_0^{\;\;2}{\color{Red}-2t_0d_0+2t_0d_0}\right)\\
+\\
 &=\frac{C}{2}\cdot\left(2t_0d-2d_0d-t_0^{\;\;2}+d_0^{\;\;2}\right)\\
+\\
 &=Ct_0d-Cd_0d-\frac{C\cdot\left(t_0^{\;\;2}-d_0^{\;\;2}\right)}{2}\\
+\\
 &=C\cdot\left( t_0-d_0 \right)\cdot d+\frac{C\cdot\left(d_0^{\;\;2}-t_0^{\;\;2}\right)}{2}\\
 \end{align*}
 ```
@@ -214,5 +226,61 @@ t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
 \quad\xrightarrow{with}\quad C=\frac{E\cdot \tan\left( \alpha \right)}{\left( 1-\nu^2 \right)}
 ```
 
+## Appendix B
+
+The derived equations for $m$ and $t$ are:
+
+```math
+\left.\begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\
+\phantom{a}\\
+t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
+\end{aligned}
+\right\}
+\quad\xrightarrow{with}\quad C=\frac{E\cdot \tan\left( \alpha \right)}{\left( 1-\nu^2 \right)}
+```
+
+To obtain an simple equation for the contact point $d_0$ we:
+
+1. Convert both equations to $C$
+
+```math
+\Rightarrow \qquad C=\frac{m}{\left( t_0-d_0 \right)} \qquad \& \qquad C=\frac{2t}{\left( d_0^{\;\;2} - t_0^{\;\;2}\right)}
+```
+
+2. Subsequently we can equate them resulting in:
+
+```math
+\frac{m}{\left( t_0-d_0 \right)} = \frac{2t}{\left( d_0^{\;\;2} - t_0^{\;\;2}\right)}
+```
+
+3. To solve for $d_0$, we first transform the equation to the quadratic standard form $ax^2+bx+c=0$
+
+```math
+\begin{align*}
+&\frac{m}{\left( t_0-d_0 \right)} = \frac{2t}{\left( d_0^{\;\;2} - t_0^{\;\;2}\right)}\\
+\\
+\Rightarrow\quad &m\left(d_0^{\;\;2} - t_0^{\;\;2}\right)=2t\left(t_0-d_0\right)\\
+\\
+\Rightarrow\quad &md_0^{\;\;2}-mt_0^{\;\;2}=2tt_0-2td_0\\
+\\
+\Rightarrow\quad &\underbrace{m}_\text{a}\cdot d_0^{\;\;2}+\underbrace{2t}_\text{b}\cdot d_0\,\underbrace{-\,mt_0^{\;\;2}-2tt_0}_\text{c}=0
+\end{align*}
+```
+
+4. Use the quadratic formula 
+
+$$ x_{1,2}=\frac{-b\pm \sqrt{b^2-4ac}}{2a} $$
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;with the determined coefficients
+
+```math
+\begin{align*}
+a &= m\\
+b &= 2t\\
+c &= -mt_0^{\;\;2}-2tt_0\\
+\end{align*}
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to determine the solutions for $d_0$ 
 
 > To be continued ...
