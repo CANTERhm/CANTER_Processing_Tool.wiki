@@ -8,6 +8,8 @@
 3. [What's next?](#whats-next)<br>
 4. [References](#references)<br>
 
+* [Appendix A](#appendix-a)<br>
+
 ***
 ## Introduction
 
@@ -49,7 +51,7 @@ Finally, the x-value of the cross point is subtracted from the x-values of the f
 
 ### Via Hertz model
 
-We developed this option for detecting the contact point (CP) to have a more robust and precise CP correction for nearly all kinds of force curves. The classical strategy [Via intersect](#via-intersect) works best for force curve of comparably stiff samples (*E* > 200&nbsp;kPa) because here the signal-to-noise ratio is usually high and the difference between the baseline and the indentation part is very sharp. The Young's modulus values of different tissue samples can be much lower than 200&nbsp;kPa (see the figure below from [1]).
+We developed this option for detecting the contact point (CP) to have a more robust and precise CP correction for nearly all kinds of force curves. The classical strategy [Via intersect](#via-intersect) works best for force curve of comparably stiff samples (*E* > 200&nbsp;kPa) because here the signal-to-noise ratio is usually high and the difference between the baseline and the indentation part is very sharp. The Young's modulus values of different tissue samples can be much lower than 200&nbsp;kPa (see the figure below from [[1](#references)]).
 
 <img src="https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/StiffnessRangeOfTissues.png" alt="Figure of the E range of tissues" width="560"> 
 
@@ -63,9 +65,9 @@ For a fast estimation of the Hertz CP, on a defined percentage of the indentatio
 
 ![Figure of linear fit range and point of revolution](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/6_LinearEstimationOfHertz.png)
 
-To estimate the contact point of the Hertz model, first the linearized model is derived using the [Taylor series](https://en.wikipedia.org/wiki/Taylor_series). Therefore, we start with the Hertz model corresponding to the used tip geometry - in this case for a quadratic pyramid[2]:
+To estimate the contact point of the Hertz model, first the linearized model is derived using the [Taylor series](https://en.wikipedia.org/wiki/Taylor_series). Therefore, we start with the Hertz model corresponding to the used tip geometry - in this case for a quadratic pyramid [[2](#references)]:
 
-$$ F(d) = \frac{1}{2} * \frac{E}{(1-\nu^2)} * tan(\alpha) * (d-d_0)^2 $$
+$$ F(d) = \frac{1}{2} \cdot \frac{E}{(1-\nu^2)} \cdot tan(\alpha) \cdot (d-d_0)^2 $$
 
 The parameters are:
 
@@ -101,9 +103,9 @@ The parameters are:
   </tr>
 </table>
 
-The general sigma notation of the Taylor series of a function $f(x)$ at the evaluation point $t_0$ is:
+The general sigma notation of the Taylor series of a function $f(x)$ at the evaluation point $t_0$ is [[3](#references)]:
 
-$$\sum_{n=0}^\inf \frac{f^{(n)}(t_0)}{n!}(x-t_0)^n$$
+$$\sum_{n=0}^\infty \frac{f^{(n)}(t_0)}{n!}(x-t_0)^n$$
 
 To linearize the Hertz model, we calculate the first two terms of the Taylor series $n=0$ and $n=1$:
 
@@ -111,15 +113,33 @@ $$f(t_0) + \frac{f'(t_0)}{1!}(x-t_0)$$
 
 For the Hertz model of a quadratic pyramid, we get the following expressions:
 
-$$f(t_0) = \frac{E*tan(\alpha)}{2(1-\nu^2)} * (t_0-d_0)^2$$
-
-$$ and $$
-
-$$f'(t_0) = \frac{E*tan(\alpha)}{(1-\nu^2)} * (t_0-d_0) $$
+```math
+\begin{align*}
+  f(t_0) = \frac{E \cdot tan(\alpha)}{2(1-\nu^2)}& \cdot (t_0-d_0)^2\\
+\\
+  \text{and}&\\
+\\
+  f'(t_0) = \frac{E \cdot tan(\alpha)}{(1-\nu^2)}& \cdot (t_0-d_0)
+\end{align*}
+```
 
 Thus, the resulting linearized Hertz model function is:
 
-$$ F(d) = \frac{E * tan(\alpha)}{2(1-\nu^2)} * (t_0-d_0)^2 + \frac{E*tan(\alpha)}{(1-\nu^2)} * (t_0-d_0) * (d - t_0) $$
+$$ F(d) = \frac{E \cdot tan(\alpha)}{2(1-\nu^2)} \cdot (t_0-d_0)^2 + \frac{E \cdot tan(\alpha)}{(1-\nu^2)} \cdot (t_0-d_0) \cdot (d - t_0) $$
+
+By transforming this equation ([see Appendix A](#appendix-a)) and comparing it to a standard linear equation $y=m*x+t$ we can derive the relationship of the slope $m$ and the axis intercept $t$ to the parameters of the Hertz model:
+
+```math
+\begin{equation}
+ \left.\begin{aligned}
+        m &= C \cdot (t_0-d_0)\\
+        t &= \frac{C \cdot (d_0^{\;\;2} - t_0^{\;\;2})}{2}
+       \end{aligned}
+ \right\}
+ \quad \xrightarrow{\text{with}}
+ \quad C = \frac{E \cdot tan(\alpha)}{(1-\nu^2)}
+\end{equation}
+```
 
 ## What's next?
 
@@ -136,4 +156,15 @@ $$ F(d) = \frac{E * tan(\alpha)}{2(1-\nu^2)} * (t_0-d_0)^2 + \frac{E*tan(\alpha)
     <td>[2]</td>
     <td>Félix Rico, Pere Roca-Cusachs, Núria Gavara, Ramon Farré, Mar Rotger, and Daniel Navajas (2005), Probing mechanical properties of living cells by atomic force microscopy with blunted pyramidal cantilever tips, Phys. Rev. E, 72, 1-10, DOI: <a href=https://doi.org/10.1103/PhysRevE.72.021914>10.1103/PhysRevE.72.021914</a></td>
   </tr>
+  <tr>
+    <td>[3]</td>
+    <td>Wikipedia contributors (2022, December 19), Taylor series, In <i>Wikipedia, The Free Encyclopedia</i>, accessed January 3, 2023, from <a href=https://en.wikipedia.org/w/index.php?title=Taylor_series&oldid=1128209087>https://en.wikipedia.org/w/index.php?title=Taylor_series&oldid=1128209087</a></td>
+  </tr>
 </table> 
+
+
+---
+
+## Appendix A
+
+> To be continued ...
