@@ -3,7 +3,8 @@
 
 1. [Introduction](#introduction)<br>
 2. [Determining the vertical deflection](#determining-the-vertical-deflection)<br>
-
+3. [Transforming the x-axis](#transforming-the-x-axis)<br>
+4. [References](#references)<br>
 
 ***
 
@@ -34,3 +35,27 @@ $$ d=z-VDefl $$
 
 ## Determining the vertical deflection
 
+To determine the vertical deflection of the cantilever in dependency of the current z-piezo position, we divide the applied force (y-axis) by the spring constant of the cantilever.
+
+> Note: The spring constant has to be determined for the used cantilever in each AFM experiment!
+
+The spring constant of the cantilever used to record the exemplary curve was determined to be $k = 0.1947\ \frac{\text{N}}{\text{m}}$ using the thermal noise method [[1]](#references).
+
+By dividing the force values of your exemplary curve by the spring constant, we obtain the following values for the cantilever deflection:
+
+![Curve - vertical deflection vs. piezo travel](https://github.com/CANTERhm/Wiki_images/blob/master/Calculating_vertical_tip_position/DeflectionCurve.png)
+
+This curve visualizes the upwards bending of the cantilever at each piezo position. Thus, before the contact point, no cantilever deflection occurs. At the lowest piezo position, the cantilever deflection was about $75\ \text{nm}$
+
+## Transforming the x-axis
+
+> To be continued ...
+
+## References
+
+<table>
+  <tr>
+    <td>[1]</td>
+    <td></td>
+  </tr>
+</table>
