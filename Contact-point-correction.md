@@ -167,9 +167,19 @@ d_0&=-\frac{2 \cdot \left(-16.99\times10^{-9}\;\text{N}\right)}{-0.0479\;\frac{\
 \end{align*}
 ```
 
+The figure below shows the determined CP ($d_0$=-0.1528\;\text{µm}) as a vertical dashed line. Additionally, the calculated theoretical Hertz function is shown as a green dashed line.
+
+![Example curve with detected CP via Hertz fit](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/7_ResultingHertzCP.png)
+
+To correct the CP the determined value for $d_0$ is subtracted from the x-values of the force curve. The result is shown in the figure below. The horizontal dashed line visualizes the baseline (zero force line) and the vertical dashed line the CP.
+
+![Force curve with corrected CP using the 'via Hertz fit' method](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/8_ViaHertzCorrectedCP.png)
+
 ## What's next?
 
-> To be continued ...
+Now that the contact point has been detected and set to zero, the next step in the force curve processing is to convert the z-piezo travel (x-values of the force curve) to the actual vertical tip position. This is necessary to have the actual indentation depth on the x-axis which is needed in order to be able to extract the Young's modulus of the sample by fitting the Hertz model on the curve. 
+
+To learn how the vertical tip position is calculated, see [here](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Calculating-vertical-tip-position).
 
 ## References
 
