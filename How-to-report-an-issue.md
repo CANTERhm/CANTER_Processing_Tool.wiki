@@ -11,10 +11,10 @@ The first step now is to click on **New issue** (green button in the top right).
 If you are not already logged (in that case you can jump to the next screenshot) in into Github this window will show up:
 ![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/pick_user_name.PNG)
 <br>
-Here you have three options:
+Here you have two options:
 1. If you don't already have one, you can create a new GitHub account.
 2. If you already have an account, you can click on "sign in" at the bottom of the window.
-3. You can use our canterstudent account (username and password must be requested).
+
 <br>
 The next window you will face is the following<br>
 
