@@ -9,7 +9,9 @@ When you click on the **Report Bug** button, a website similar to this will be s
 The first step now is to click on **New issue** (green button in the top right).<br>
 <br>
 If you are not already logged (in that case you can jump to the next screenshot) in into Github this window will show up:
+<br>
 ![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/pick_user_name.PNG)
+
 <br>
 Here you have two options:
 1. If you don't already have one, you can create a new GitHub account.
