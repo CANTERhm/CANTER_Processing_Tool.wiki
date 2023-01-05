@@ -4,7 +4,8 @@
 1. [Introduction](#introduction)<br>
 2. [Determining the vertical deflection](#determining-the-vertical-deflection)<br>
 3. [Transforming the x-axis](#transforming-the-x-axis)<br>
-4. [References](#references)<br>
+4. [What's next?](#whats-next)<br>
+5. [References](#references)<br>
 
 ***
 
@@ -37,6 +38,8 @@ $$ d=z-VDefl $$
 
 To determine the vertical deflection of the cantilever in dependency of the current z-piezo position, we divide the applied force (y-axis) by the spring constant of the cantilever.
 
+$$VDefl=\frac{F}{k}$$
+
 > Note: The spring constant has to be determined for the used cantilever in each AFM experiment!
 
 The spring constant of the cantilever used to record the exemplary curve was determined to be $k = 0.1947\ \frac{\text{N}}{\text{m}}$ using the thermal noise method [[1]](#references).
@@ -49,13 +52,25 @@ This curve visualizes the upwards bending of the cantilever at each piezo positi
 
 ## Transforming the x-axis
 
-> To be continued ...
+To transform the x-axis from z-piezo travel to the vertical tip position, we subtract the individual $VDefl$ values from the corresponding $z$ values for each data point $i$ of the force curve.
+
+$$ \text{Vertical Tip Position}(i) = z(i) - VDefl(i) $$
+
+The figure below shows the force curve with the corrected x values. Additionally, the original curve (Force vs. z-piezoe travel) is drawn as a red dashed line. This shows the reduction of the indentation depth compared to the original z-piezo position due to the subtraction of the cantilever deflection.
+
+![Force curve after the transformation of the x-axis](https://github.com/CANTERhm/Wiki_images/blob/master/Calculating_vertical_tip_position/VerticalTipCurve.png)
+
+## What's next?
+
+Now the force-indentation curve processing is finished. The next step is to fit a material model to the curve - like the [Hertz model](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Hertz-Fit-model) - to the force-indentation curve to determine sample properties like the Young's modulus.
+
+All of this (corrections and Hertz model fitting) can be done with our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application.
 
 ## References
 
 <table>
   <tr>
     <td>[1]</td>
-    <td></td>
+    <td>  Jeffrey L. Hutter and John Bechhoefer (1993), Calibration of atomic‐force microscope tips, Review of Scientific Instruments, 64, 1868-1873, DOI: <a href=https://doi.org/10.1063/1.1143970>10.1063/1.1143970</a></td>
   </tr>
 </table>
