@@ -8,21 +8,22 @@ When you click on the **Report Bug** button, a website similar to this will be s
 
 The first step now is to click on **New issue** (green button in the top right).<br>
 <br>
-If you are not already logged (in that case you can jump to the next screenshot) in into Github this window will show up:
+If you are not already logged (in that case you can jump to the next screenshot) in into GitHub, this window will show up:
 <br>
 ![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/pick_user_name.PNG)
-
 <br>
 Here you have two options:
+
 1. If you don't already have one, you can create a new GitHub account.
 2. If you already have an account, you can click on "sign in" at the bottom of the window.
-
 <br>
 The next window you will face is the following<br>
 <br>
+
 ![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/issue_window.PNG)
 <br>
 The steps to a perfect issue:
+
 1. First, you should enter a meaningful title into the upper input field.
 2. Second, describe your problem, issue, or desire for improvement in the large input field in the middle. To edit your text and to add for example headlines, bullet points or a numbered list, you can click on the corresponding icons located right above the input field.
 3. Finally, it is important that you set a label for your issue which fits its meaning best. To set a label, click on the little gear symbol beside "Labels" on the right side of the issue window. If you are not sure which label fits best, have a look at the table below.
