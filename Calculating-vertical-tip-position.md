@@ -3,7 +3,7 @@
 
 1. [Introduction](#introduction)<br>
 2. [Determining the vertical deflection](#determining-the-vertical-deflection)<br>
-3. [Transforming the x-axis](#transforming-the-x-axis)<br>
+3. [Transformation](#transformation)<br>
 4. [What's next?](#whats-next)<br>
 5. [References](#references)<br>
 
@@ -50,9 +50,9 @@ By dividing the force values of your exemplary curve by the spring constant, we 
 
 This curve visualizes the upwards bending of the cantilever at each piezo position. Thus, before the contact point, no cantilever deflection occurs. At the lowest piezo position, the cantilever deflection was about $75\ \text{nm}$
 
-## Transforming the x-axis
+## Transformation
 
-To transform the x-axis from z-piezo travel to the vertical tip position, we subtract the individual $VDefl$ values from the corresponding $z$ values for each data point $i$ of the force curve.
+To transform the x data from z-piezo travel to the vertical tip position, we subtract the individual $VDefl$ values from the corresponding $z$ values for each data point $i$ of the force curve.
 
 $$ \text{Vertical Tip Position}(i) = z(i) - VDefl(i) $$
 
