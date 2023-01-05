@@ -17,9 +17,8 @@ Here you have two options:
 
 <br>
 The next window you will face is the following<br>
-
-![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/issue_window.PNG)
 <br>
+![Image wasn't found!](https://github.com/CANTERhm/Wiki_images/blob/master/Bug_report/issue_window.PNG)
 <br>
 The steps to a perfect issue:
 1. First, you should enter a meaningful title into the upper input field.
