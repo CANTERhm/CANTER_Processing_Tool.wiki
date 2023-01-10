@@ -80,7 +80,7 @@ With our **R² Filtering Tool**, the results can be filtered to get rid of value
 
 The GUI of our **R² Filtering Tool** contains the following elements:
 
-![Figure of the GUI elements with markers](https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/GUI_with_markers.png)
+<img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/GUI_with_markers.png" alt="Figure of the GUI elements with markers" height="600">
 
 The numbered GUI elements are:
 
@@ -95,22 +95,60 @@ The menu bar enables the loading of a tsv result file by clicking on <kbd>Open</
 
 ![Open menu item](https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/menu_bar_open.png)
 
-To save filtered data to a new tsv file click on <kbd>Save</kbd> → 
+To save filtered data to a new tsv file, click on <kbd>Save</kbd> → <kbd>Save filtered data to tsv</kbd> (see below). Alternatively, when the application is in focus, you can save the filtered results using the shortcut <kbd>Ctrl</kbd>+<kbd>S</kbd>.
+
+<img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/menu_bar_save.png" alt="Save menu item" height="64">
 
 ### The original data axes
 
+The axes of the original data displays the unfiltered data as histograms. In the left axes, the Young's modulus is shown. The right axes show the corresponding R² values. The number of bin can be adjusted in both axes by right-clicking on a black white space and selecting <kbd>Change Bin Number</kbd>.
+
+For the x-axis of the original Young's modulus data, the order of magnitude is detected automatically and the unit of the axis label is adjusted accordantly to Pa, kPa, MPa, ... and so on.
+
+The x-axis range of the R² data is 0 to 1 when no negative values are in the data set. When negative R² values are in the data set, the x-axis range is from the lowest occurring value to 1.
+
 ### The filter cut-off value
+
+The value in the edit field defines the cut-off value for the data filtering. This means all results with an R² value lower than the set cut-off value are filtered out of the data.
 
 ### The filtered data axes
 
+The axes for the filtered data represent the data set after the result of filtering as histograms. To enable an easy visual comparison of the data before and after the filtering, the axes ranges are set to the same values as the corresponding axes of the original data.
+
 ## Loading a tsv file
 
-> To be continued ...
+The first step of the filtering procedure is to load a tsv result file. This can be done by clicking on the <kbd>Open tsv file</kbd> item in the <kbd>Open</kbd> entry of the [menu bar](The menu bar).
+
+Subsequently, the column name containing the Young's modulus data in the tsv file has to be selected in the first list dialog (see left figure below). The standard column name for result files created with our **Force Curve Analysis** application is **EModul**. After the first dialog box, a second dialog shows up (see right figure below). Here, you must select the column containing the corresponding R² value of the results. The default column name for tsv files of our **Force Curve Analysis** application is **rsquare_fit**.
+
+You can select a column by either highlight the column name and click on the <kbd>Submit</kbd> button at the dialog bottom, or you can double-click the column name.
+
+|First list dialog|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|Second list dialog|
+|:---------------:|:--------------:|:----------------:|
+|<img alt="First list dialog" src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/Select_data_EModul.png" height="500">| |<img alt="Second list dialog" src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/Select_data_rsquare.png" height="500">|
+
+After the selection of the columns, the data is loaded from the tsv file and displayed as histograms in the corresponding axes. An example is displayed in the figure below.
+
+<img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/GUI_only_original_data.png" alt="GUI after the loading of the original data" height="600">
 
 ## Filtering data
 
-> To be continued ...
+After loading data from a tsv result file, you should define the [cut-off value](#the-filter-cut-off-value) for the filtering in the edit field. To select a cut-off value, the histogram of the original R² value can be helpful.
+
+General suggestions:
+|Cut-off value|Interpretation|
+|:-:|:--|
+|$\le 0.6$|Only very bad fit results or results where the fitting algorithm could not converge are filtered out.|
+|$0.9$|Moderately strict filtering of the data.|
+|$0.95$|Strict filtering of the data.|
+|$\ge 0.98$|Very strict filtering of the data.|
+
+After setting a cut-off value, by either clicking on the <kbd>Filter Data</kbd> button or by pressing <kbd>Enter</kbd>, the filter is applied on the data and the filtered data is displayed in the lower area of the GUI, like the below example with a cut-off value of 0.95 shows.
+
+<img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/GUI_with_filtered_data.png" alt="GUI with original and filtered data" height="600">
 
 ## Saving filtered data
 
-> To be continued ...
+To save the filtered data for following processing or plotting procedures to a new tsv file, you can either select the <kbd>Save filtered data to tsv</kbd> item in the save option of the [menu bar](#the-menu-bar) or use the shortcut <kbd>Ctrl</kbd>+<kbd>S</kbd>.
+
+A save dialog box will appear with a suggested file name consisting of the original tsv file name and the cut-off value used to filter the data. After selecting the desired file location and (optionally) enter a different file name, a click on <kbd>Save</kbd> will save the filtered data to the new tsv file.
