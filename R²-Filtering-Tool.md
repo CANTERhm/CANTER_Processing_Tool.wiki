@@ -91,9 +91,11 @@ The numbered GUI elements are:
 
 ### The menu bar
 
-The menu bar enables the loading of a tsv result file by clicking on <kbd>Open</kbd> -> <kbd>Open tsv file</kbd>. Alternatively, you can use the shortcut <kbd>Ctrl</kbd>+<kbd>O<kbd>
+The menu bar enables the loading of a tsv result file by clicking on <kbd>Open</kbd> → <kbd>Open tsv file</kbd> (see below). Alternatively, you can use the shortcut <kbd>Ctrl</kbd>+<kbd>O</kbd> to load a tsv result file.
 
 ![Open menu item](https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/menu_bar_open.png)
+
+To save filtered data to a new tsv file click on <kbd>Save</kbd> → 
 
 ### The original data axes
 
