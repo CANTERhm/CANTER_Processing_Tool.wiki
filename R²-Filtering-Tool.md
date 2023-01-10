@@ -61,10 +61,10 @@ After force curve have been analyzed using our [Force Curve Analysis](https://gi
     <td>0.937580739114305</td>
   </tr>
   <tr>
+    <td>$\qquad\qquad\qquad\qquad\qquad\vdots$</td>
     <td>$\vdots$</td>
-    <td>$\vdots$</td>
-    <td>$\vdots$</td>
-    <td>$\vdots$</td>
+    <td>$\qquad\quad\vdots$</td>
+    <td>$\qquad\quad\vdots$</td>
   </tr>
 </table>
 
