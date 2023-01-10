@@ -139,9 +139,10 @@ General suggestions:
 |Cut-off value|Interpretation|
 |:-:|:--|
 |$\le 0.6$|Only very bad fit results or results where the fitting algorithm could not converge are filtered out.|
-|$0.9$|Moderately strict filtering of the data.|
-|$0.95$|Strict filtering of the data.|
-|$\ge 0.98$|Very strict filtering of the data.|
+|$0.8$|Most bad fit results are filtered out.|
+|$0.9$|Moderately strict filtering of the data that filters out nearly all bad fit results.|
+|$0.95$|Strict filtering of the data that only keeps good fit results.|
+|$\ge 0.98$|Very strict filtering of the data that only keeps very good fit results.|
 
 After setting a cut-off value, by either clicking on the <kbd>Filter Data</kbd> button or by pressing <kbd>Enter</kbd>, the filter is applied on the data and the filtered data is displayed in the lower area of the GUI, like the below example with a cut-off value of 0.95 shows. The red patch appearing in the axes of the original R² value highlights the values lower than the cut-off value that are filtered out.
 
