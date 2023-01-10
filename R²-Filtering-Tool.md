@@ -143,7 +143,7 @@ General suggestions:
 |$0.95$|Strict filtering of the data.|
 |$\ge 0.98$|Very strict filtering of the data.|
 
-After setting a cut-off value, by either clicking on the <kbd>Filter Data</kbd> button or by pressing <kbd>Enter</kbd>, the filter is applied on the data and the filtered data is displayed in the lower area of the GUI, like the below example with a cut-off value of 0.95 shows.
+After setting a cut-off value, by either clicking on the <kbd>Filter Data</kbd> button or by pressing <kbd>Enter</kbd>, the filter is applied on the data and the filtered data is displayed in the lower area of the GUI, like the below example with a cut-off value of 0.95 shows. The red patch appearing in the axes of the original R² value highlights the values lower than the cut-off value that are filtered out.
 
 <img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/GUI_with_filtered_data.png" alt="GUI with original and filtered data" height="600">
 
