@@ -5,7 +5,7 @@ This software was used to determine the lateral rupture forces in:<br>
 > Tanja D. Becke, Stefan Ness, Benedikt K. Kaufmann, Bastian Hartmann, Arndt F. Schilling, Stefanie Sudhop, Markus Hilleringmann, and Hauke Clausen-Schaumann, **Pilus-1 Backbone Protein RrgB of Streptococcus pneumoniae Binds Collagen I in a Force-Dependent Way**, <i>ACS Nano</i> 2019 13 (6), 7155-7165.<br>DOI: [10.1021/acsnano.9b02587](https://doi.org/10.1021/acsnano.9b02587)
 
 ***
-Table of content
+## Table of content
 * [Convert to .xyz file](#convert-to-xyz-file)
 * [Load file](#load-file)
 * [GUI elements and controls](#gui-elements-and-controls)
