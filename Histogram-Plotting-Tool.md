@@ -4,7 +4,7 @@
 
 1. [Introduction](#introduction)<br>
 2. [GUI elements](#gui-elements)<br>
-3. [Loading histogram data](#loading-plot-data)<br>
+3. [Loading histogram data](#loading-histogram-data)<br>
    * [Classic histogram](#classic-histogram)<br>
    * [Stacked histogram](#stacked-histogram)<br>
 4. [Customizing histogram and fit](#customizing-histogram-and-fit)<br>
