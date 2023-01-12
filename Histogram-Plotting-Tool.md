@@ -25,7 +25,7 @@ Our **Histogram Plotting Tool** enables an easy data visualization as a histogra
 
 The GUI of our **Histogram Plotting Tool** has the following elements:
 
-<img alt="Numbered GUI elements" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Default_GUI_with_Numbers.png" height="600">
+<img alt="Numbered GUI elements" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Default_GUI_with_Numbers.png">
 
 ## Loading histogram data
 
