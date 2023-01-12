@@ -12,9 +12,60 @@
    * [Customizing histogram plotting](#customizing-histogram-plotting)<br>
    * [Gauss1 and Gauss2 fits](#gauss1-and-gauss2-fits)<br>
    * [Export histogram plot](#export-histogram-plot)<br>
-   * [--()<br>
-
+   * [Context menu of histogram axes](#context-menu-of-histogram-axes)<br>
+5. [Merging loaded tsv files](#merging-loaded-tsv-files)<br>
+6. [Displaying detailed fit results](#displaying-detailed-fit-results)<br>
 
 ***
-## General description
-![Image wasn't found!!](https://github.com/CANTERhm/Wiki_images/blob/master/General%20images/under-construction.png)
+## Introduction
+
+> To be continued ...
+
+## GUI elements
+
+> To be continued ...
+
+## Loading histogram data
+
+> To be continued ...
+
+### Classic histogram
+
+> To be continued ...
+
+### Stacked histogram
+
+> To be continued ...
+
+## Customizing histogram and fit
+
+> To be continued ...
+
+### Customizing title and labels
+
+> To be continued ...
+
+### Customizing histogram plotting
+
+> To be continued ...
+
+### Gauss1 and Gauss2 fits
+
+> To be continued ...
+
+### Export histogram plot
+
+> To be continued ...
+
+### Context menu of histogram axes
+
+> To be continued ...
+
+## Merging loaded tsv files
+
+> To be continued ...
+
+## Displaying detailed fit results
+
+> To be continued ...
+
