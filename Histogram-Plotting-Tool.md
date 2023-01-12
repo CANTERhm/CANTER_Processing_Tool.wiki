@@ -19,11 +19,13 @@
 ***
 ## Introduction
 
-> To be continued ...
+Our **Histogram Plotting Tool** enables an easy data visualization as a histogram. Furthermore, using a fit of a single Gaussian distribution (Gauss1) or a bimodal distribution (Gauss2), statistical values (e.g. most probable value and standard deviation) of the data can be determined. To present the analyzed data, it is also possible to customize and export the histogram together with the results of the fitted function.
 
 ## GUI elements
 
-> To be continued ...
+The GUI of our **Histogram Plotting Tool** has the following elements:
+
+<img alt="Numbered GUI elements" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Default_GUI_with_Numbers.png" height="600">
 
 ## Loading histogram data
 
