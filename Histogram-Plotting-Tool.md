@@ -54,17 +54,21 @@ After the file selection, a list box pops up. Here, the names of the tsv file co
 
 Right after the list box, a dialog shows up asking if the data should be plotted as a [classic histogram](#classic-histogram) or a [stacked histogram](#stacked-histogram). 
 
-<img alt="Dialog for selecting if data should be plotted as a 'classic' or 'stacked' histogram" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Select_plot_style.png" width="500">
+<img alt="Dialog for selecting if data should be plotted as a 'classic' or 'stacked' histogram" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Select_plot_style.png" width="500"><br><br>
 
 ### Classic histogram
 
 When selecting a classic histogram by clicking the <kbd>Classic</kbd> button, the selected column of the three tsv files are summarized indistinguishable in a single-color histogram. If no specific plot range is defined by the user, the plot range (see [GUI element](#gui-elements) &#9313;) is set to from the smallest to the biggest value of the loaded dataset. All values are automatically displayed in the data's order of magnitude. In our example in MPa. Additionally, also the result of the default fit function "gauss2" and an annotation is added to the histogram axes.
 
-<img alt="Figure of the GUI after loading data" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_classic_gauss2.png">
+<img alt="Figure of the GUI after loading data" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_classic_gauss2.png"><br><br>
 
 ### Stacked histogram
 
-> To be continued ...
+If you select to plot a stacked histogram, the data from the individual tsv files is displayed in different colors. Thus, if you only lode one tsv file, there is no difference between a classic and a stacked histogram. But if you load multiple tsv files, the stacked histogram enables to visually identify the origin of the different datasets by color. In the figure below, the same three tsv files are loaded as in the figure above for the [classic histogram](#classic-histogram). But in contrast to the previous histogram, here it is visible how the three files individually contribute to the total histogram.
+
+<img alt="Figure of the GUI after loading data as a stacked histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_cstacked_gauss2.png">
+
+By default, the legend names the datasets Map 1, Map 2, ... Map x. But you can rename them when you open the graph in a [figure window](#export-histogram-plot). The order is the same as in the file selection window.<br><br>
 
 ## Customizing histogram and fit
 
