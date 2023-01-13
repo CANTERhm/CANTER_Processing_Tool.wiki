@@ -38,11 +38,29 @@ The main elements are:
 
 ## Loading histogram data
 
-> To be continued ...
+The first step is to load data you want to visualize from one or more tsv (*tab separated values*) files. It is not important, that the tsv files are a result file generated with one of our applications. Any tsv file that contains numeric tabular data with one header line containing the column names can be loaded.
+
+To load data, click on the <kbd>Open Files</kbd> button in the top left corner of the UI (see [GUI element](#gui-elements) &#9312;). This brings up a select file dialog, where you can select one or more tsv files. In the example below, three tsv files are selected.
+
+<img alt="Figure of the file dialog to select tsv files." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Dialog_select_tsv_files.png" width="700">
+<br><br>
+
+> <b>Note:</b> When selecting more than one file, it is important that all files contain the same named columns!!
+
+<br>
+After the file selection, a list box pops up. Here, the names of the tsv file columns containing numeric data are displayed. Select the column name of which you want the data to be plotted and click on the <kbd>OK</kbd> button.<br><br>
+
+<img alt="Figure of the list box to select a column." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/List_box_column.png" width="250"><br><br>
+
+Right after the list box, a dialog shows up asking if the data should be plotted as a [classic histogram](#classic-histogram) or a [stacked histogram](#stacked-histogram). 
+
+<img alt="Dialog for selecting if data should be plotted as a 'classic' or 'stacked' histogram" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Select_plot_style.png" width="500">
 
 ### Classic histogram
 
-> To be continued ...
+When selecting a classic histogram by clicking the <kbd>Classic</kbd> button, the selected column of the three tsv files are summarized indistinguishable in a single-color histogram. If no specific plot range is defined by the user, the plot range (see [GUI element](#gui-elements) &#9313;) is set to from the smallest to the biggest value of the loaded dataset. All values are automatically displayed in the data's order of magnitude. In our example in MPa. Additionally, also the result of the default fit function "gauss2" and an annotation is added to the histogram axes.
+
+<img alt="Figure of the GUI after loading data" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_classic_gauss2.png">
 
 ### Stacked histogram
 
