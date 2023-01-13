@@ -27,6 +27,15 @@ The GUI of our **Histogram Plotting Tool** has the following elements:
 
 <img alt="Numbered GUI elements" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Default_GUI_with_Numbers.png">
 
+<br><br>
+The main elements are:
+
+1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels and to define the SI unit of the data you load. It is important to only give the basic SI unit here, because prefixes for $10^3$ (k), $10^6$ (M), and so on, are added automatically to labels and annotations.
+2) The section for the plot settings is for [customizing the histogram appearance](#customizing-histogram-plotting).
+3) Here, the [fit function](#gauss1-and-gauss2-fits) (Gauss1 or Gauss2) can be selected and initial guesses for the fit parameters defined, if necessary.
+4) The axes for the histogram of the loaded data together with the corresponding fit. By right-click on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
+5) Buttons to [merge multiple selected data files](#merging-loaded-tsv-files) into one result file, and to open the content of the histogram axes in a figure window for further [customization and image export](#export-histogram-plot).
+
 ## Loading histogram data
 
 > To be continued ...
