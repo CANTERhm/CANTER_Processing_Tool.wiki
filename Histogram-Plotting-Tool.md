@@ -129,7 +129,7 @@ The unit for the edit fields $b1$, $c1$, $b2$, and $c2$ will be transformed to t
 
 The figure below should help you to determine good initial guesses for the **gauss1** fit function:
 
-
+> To be continued ...
 
 ### Export histogram plot
 
