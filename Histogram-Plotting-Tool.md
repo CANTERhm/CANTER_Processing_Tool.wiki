@@ -116,12 +116,12 @@ In detail:
 $\bullet$ <b>Fit-Function:</b> Using this drop-down menu, the distribution that is fitted on the histogram to extract statistical quantities can be selected. Two distributions are available:<br><br>
 $\qquad\bullet$ gauss1 $\rightarrow$ is the normal distribution in MATLAB's notation [[1]](#references):<br><br>
 $\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2}$<br><br>
-$\qquad$ In the legend, the fit result of $b1$ is given as the representative Young's modulus $E$ of the histogram. The width of the distribution $c1$<br>$\qquad$ is transformed into one standard deviation $\sigma$:<br><br>
+$\qquad$ In the legend, the fit result of $b1$ is given as the<br>$\qquad$ representative Young's modulus $E$ of the histogram. The width of the distribution $c1$<br>$\qquad$ is transformed into one standard deviation $\sigma$:<br><br>
 $\qquad\qquad\sigma=\frac{c1}{\sqrt{2}}\$<br><br>
 $\qquad\bullet$ gauss2 $\rightarrow$ is the linear combination of two normal distributions and thus represents a bimodal distribution.<br>
 $\qquad$ The fitted bimodal distribution in MATLAB notation [[1]](#references) is:<br><br>
 $\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2} + a2\cdot e^{-\left(\frac{x-b2}{c2}\right)^2}$<br><br>
-In the figure legend, the fit results $b1$ and $b2$ are given as the representative Young's modulus results $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c1$ and $c2$ are transformed (as described in the previous point **gauss1**) and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
+$\qquad$ In the figure legend, the fit results $b1$ and $b2$ are given as the representative Young's modulus results<br>$\qquad$ $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c1$ and $c2$ are transformed (as described in the previous point **gauss1**)<br>$\qquad$ and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
 
 ### Export histogram plot
 
