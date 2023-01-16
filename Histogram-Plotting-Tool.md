@@ -78,7 +78,7 @@ There are several options available to customize the histogram plotting, fit fun
 
 Beside the button <kbd>Open Files</kbd>, there are three edit fields allowing to customize the histogram plot labeling in [GUI element &#9312;](#gui-elements).<br>
 
-<img alt="GUI element 1" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_1.png" width="400" align="left">
+<img alt="GUI element 1" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_1.png" width="350" align="left">
 
 In detail, the three edit fields are:
 
