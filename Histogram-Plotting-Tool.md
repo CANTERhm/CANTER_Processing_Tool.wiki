@@ -30,7 +30,7 @@ The GUI of our **Histogram Plotting Tool** has the following elements:
 <br><br>
 The main elements are:
 
-1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels and to define the SI unit of the data you load. It is important to only give the basic SI unit here, because prefixes for $10^3$ (k), $10^6$ (M), and so on, are added automatically to labels and annotations.
+1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels and to define the SI unit of the data you load. It is important to only give the basic SI unit here, because prefixes for $10^3$ (<abbr title="kilo">k</abbr>), $10^6$ (<abbr title="Mega">M</abbr>), and so on, are added automatically to labels and annotations.
 2) The section for the plot settings is for [customizing the histogram appearance](#customizing-histogram-plotting).
 3) Here, the [fit function](#gauss1-and-gauss2-fits) (Gauss1 or Gauss2) can be selected and initial guesses for the fit parameters defined, if necessary.
 4) The axes for the histogram of the loaded data together with the corresponding fit. By right-click on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
@@ -90,7 +90,7 @@ $\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data
 
 ### Customizing histogram plotting
 
-In the [GUI element &#9313;](#gui-elements) <b>Plot-Settings</b> are several options available to customize the plotting of the histogram and the annotation (legend of the plot).
+In the [GUI element &#9313;](#gui-elements)-<b>Plot-Settings</b> are several options available to customize the plotting of the histogram and the annotation (legend of the plot).
 
 <img alt="GUI element 2" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_2.png" width="350" align="left">
 
