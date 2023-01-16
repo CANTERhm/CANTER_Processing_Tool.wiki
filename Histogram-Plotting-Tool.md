@@ -84,9 +84,10 @@ In detail, the three edit fields are:
 
 $<quad>\bullet$ <b>Title:</b> The string entered here is used as the title of the histogram axes. This is particularly useful if you want to create many histograms with the same title. If you want to remove the title, you can delete the string inside this edit field.
 
-$<quad>\bullet$ <b>x-Label:</b>The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
+$<quad>\bullet$ <b>x-Label:</b> The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
 
-$<quad>\bullet$ <b>SI-Unit</b>Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnetude of the loaded data.
+$<quad>\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used.<br>
+<u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnetude of the loaded data.
 
 ### Customizing histogram plotting
 
