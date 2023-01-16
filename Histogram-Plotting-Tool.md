@@ -82,15 +82,27 @@ Beside the button <kbd>Open Files</kbd>, there are three edit fields allowing to
 
 In detail, the three edit fields are:
 
-$<quad>\bullet$ <b>Title:</b> The string entered here is used as the title of the histogram axes. This is particularly useful if you want to create many histograms with the same title. If you want to remove the title, you can delete the string inside this edit field.
+$\bullet$ <b>Title:</b> The string entered here is used as the title of the histogram axes. This is particularly useful if you want to create many histograms with the same title. If you want to remove the title, you can delete the string inside this edit field.
 
-$<quad>\bullet$ <b>x-Label:</b> The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
+$\bullet$ <b>x-Label:</b> The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
 
-$<quad>\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnetude of the loaded data.
+$\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnetude of the loaded data.
 
 ### Customizing histogram plotting
 
-> To be continued ...
+In the [GUI element &#9313;](#gui-elements) <b>Plot-Settings</b> are several options available to customize the plotting of the histogram and the annotation (legend of the plot).
+
+<img alt="GUI element 2" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_2.png" width="350" align="left">
+
+The options in detail are:
+
+$\bullet$ <b>Plot-Range:<b> Here, a custom range of the histogram plot can be set. By default, the values are set to the minimum and maximum value of the loaded data. If the user entered values here, the range is not changed even new data is loaded. To restore the default min-max range, you can click on the button <kbd>Reset Range</kbd>. <u>Note:</u> This range is also used to calculate the bin width of the histogram by dividing it with the **Bin-Number**. Therefore, if you change the plot range, also the effective bin width of the histogram changes.
+
+$\bullet$ <b>Bin-Number</b> With this field, the number of histogram bins is defined.
+
+$\bullet$ <b>Annotation:</b> This checkbox controls if the figure legend is displayed in the histogram axes. By default, the annotation is acitvated.
+
+$\bullet$ <b>Unit:</b> The unit dropdown menu controls the order of magnitude the fit results are shown with in the figure legend. By default, an appropriate <abbr title="Order of Magnitude">OoM</abbr> this is determined when data is loaded. But if you want to have another <abbr title="Order of Magnitude">OoM</abbr> in the figure legend, you can change it here.
 
 ### Gauss1 and Gauss2 fits
 
