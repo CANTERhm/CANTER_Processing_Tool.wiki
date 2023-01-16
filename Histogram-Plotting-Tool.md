@@ -72,11 +72,21 @@ By default, the legend names the datasets Map 1, Map 2, ... Map x. But you can r
 
 ## Customizing histogram and fit
 
-> To be continued ...
+There are several options available to customize the histogram plotting, fit function and the annotation in the **Histogram Plotting Tool**. In the following sections, all options for customization are explained. 
 
 ### Customizing title and labels
 
-> To be continued ...
+Beside the button <kbd>Open Files</kbd>, there are three edit fields allowing to customize the histogram plot labeling in [GUI element &#9312;](#gui-elemts).<br>
+
+<img alt="GUI element 1" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_1.png" width="400" align="left">
+
+In detail, the three edit fields are:
+
+$<quad>\bullet$ <b>Title:</b> The string entered here is used as the title of the histogram axes. This is particularly useful if you want to create many histograms with the same title. If you want to remove the title, you can delete the string inside this edit field.
+
+$<quad>\bullet$ <b>x-Label:</b>The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
+
+$<quad>\bullet$ <b>SI-Unit</b>Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnetude of the loaded data.
 
 ### Customizing histogram plotting
 
