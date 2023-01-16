@@ -10,16 +10,17 @@
 4. [Customizing histogram and fit](#customizing-histogram-and-fit)<br>
    * [Customizing title and labels](#customizing-title-and-labels)<br>
    * [Customizing histogram plotting](#customizing-histogram-plotting)<br>
-   * [Gauss1 and Gauss2 fits](#gauss1-and-gauss2-fits)<br>
+   * [gauss1 and gauss2 fits](#gauss1-and-gauss2-fits)<br>
    * [Export histogram plot](#export-histogram-plot)<br>
    * [Context menu of histogram axes](#context-menu-of-histogram-axes)<br>
 5. [Merging loaded tsv files](#merging-loaded-tsv-files)<br>
 6. [Displaying detailed fit results](#displaying-detailed-fit-results)<br>
+7. [References](#references)<br>
 
 ***
 ## Introduction
 
-Our **Histogram Plotting Tool** enables an easy data visualization as a histogram. Furthermore, using a fit of a single Gaussian distribution (Gauss1) or a bimodal distribution (Gauss2), statistical values (e.g. most probable value and standard deviation) of the data can be determined. To present the analyzed data, it is also possible to customize and export the histogram together with the results of the fitted function.
+Our **Histogram Plotting Tool** enables an easy data visualization as a histogram. Furthermore, using a fit of a single Gaussian distribution (gauss1) or a bimodal distribution (gauss2), statistical values (e.g. most probable value and standard deviation) of the data can be determined. To present the analyzed data, it is also possible to customize and export the histogram together with the results of the fitted function.
 
 ## GUI elements
 
@@ -32,7 +33,7 @@ The main elements are:
 
 1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels and to define the SI unit of the data you load. It is important to only give the basic SI unit here, because prefixes for $10^3$ (<abbr title="kilo">k</abbr>), $10^6$ (<abbr title="Mega">M</abbr>), and so on, are added automatically to labels and annotations.
 2) The section for the plot settings is for [customizing the histogram appearance](#customizing-histogram-plotting).
-3) Here, the [fit function](#gauss1-and-gauss2-fits) (Gauss1 or Gauss2) can be selected and initial guesses for the fit parameters defined, if necessary.
+3) Here, the [fit function](#gauss1-and-gauss2-fits) (gauss1 or gauss2) can be selected and initial guesses for the fit parameters defined, if necessary.
 4) The axes for the histogram of the loaded data together with the corresponding fit. By right-click on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
 5) Buttons to [merge multiple selected data files](#merging-loaded-tsv-files) into one result file, and to open the content of the histogram axes in a figure window for further [customization and image export](#export-histogram-plot).
 
@@ -86,7 +87,7 @@ $\bullet$ <b>Title:</b> The string entered here is used as the title of the hist
 
 $\bullet$ <b>x-Label:</b> The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
 
-$\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnetude of the loaded data.
+$\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnitude of the loaded data.
 
 ### Customizing histogram plotting
 
@@ -100,13 +101,27 @@ $\bullet$ <b>Plot-Range:<b> Here, a custom range of the histogram plot can be se
 
 $\bullet$ <b>Bin-Number</b> With this field, the number of histogram bins is defined.
 
-$\bullet$ <b>Annotation:</b> This checkbox controls if the figure legend is displayed in the histogram axes. By default, the annotation is acitvated.
+$\bullet$ <b>Annotation:</b> This checkbox controls if the figure legend is displayed in the histogram axes. By default, the annotation is activated.
 
 $\bullet$ <b>Unit:</b> The unit dropdown menu controls the order of magnitude the fit results are shown with in the figure legend. By default, an appropriate <abbr title="Order of Magnitude">OoM</abbr> this is determined when data is loaded. But if you want to have another <abbr title="Order of Magnitude">OoM</abbr> in the figure legend, you can change it here.
 
-### Gauss1 and Gauss2 fits
+### gauss1 and gauss2 fits
 
-> To be continued ...
+[GUI element &#9314;](#gui-elements) is the **Fit-Settings** panel. Here, the fit function can be selected. And if necessary, initial guesses for the fit algorithm can be entered.
+
+<img alt="GUI element 3" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_3.png" width="350" align="left">
+
+In detail:
+
+$\bullet$ <b>Fit-Function:</b> Using this drop-down menu, the distribution that is fitted on the histogram to extract statistical quantities can be selected. Two distributions are available:<br><br>
+$\qquad\bullet$ gauss1 $\rightarrow$ is the normal distribution in MATLAB's notation [[1]](#references):<br><br>
+$\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2}$<br><br>
+$\qquad$ In the legend, the fit result of $b1$ is given as the representative Young's modulus $E$ of the histogram. The width of the distribution $c1$<br>$\qquad$ is transformed into one standard deviation $\sigma$:<br><br>
+$\qquad\qquad\sigma=\frac{c1}{\sqrt{2}}\$<br><br>
+$\qquad\bullet$ gauss2 $\rightarrow$ is the linear combination of two normal distributions and thus represents a bimodal distribution.<br>
+$\qquad$ The fitted bimodal distribution in MATLAB notation [[1]](#references) is:<br><br>
+$\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2} + a2\cdot e^{-\left(\frac{x-b2}{c2}\right)^2}$<br><br>
+In the figure legend, the fit results $b1$ and $b2$ are given as the representative Young's modulus results $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c1$ and $c2$ are transformed (as described in the previous point **gauss1**) and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
 
 ### Export histogram plot
 
@@ -124,3 +139,11 @@ $\bullet$ <b>Unit:</b> The unit dropdown menu controls the order of magnitude th
 
 > To be continued ...
 
+## References
+
+<table>
+  <tr>
+    <td>[1]</td>
+    <td>List of Library Models for Curve and Surface Fitting - MATLAB & Simulink - MathWorks, URL: <a href="https://de.mathworks.com/help/curvefit/list-of-library-models-for-curve-and-surface-fitting.html#btbcvnl">https://de.mathworks.com/help/curvefit/list-of-library-models-for-curve-and-surface-fitting.html#btbcvnl</a>, Data accessed: January 16, 2023.</td>
+  </tr>
+<table>
