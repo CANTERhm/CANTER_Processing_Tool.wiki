@@ -123,6 +123,14 @@ $\qquad$ The fitted bimodal distribution in MATLAB notation [[1]](#references) i
 $\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2} + a2\cdot e^{-\left(\frac{x-b2}{c2}\right)^2}$<br><br>
 $\qquad$ In the figure legend, the fit results $b1$ and $b2$ are given as the representative Young's modulus results<br>$\qquad$ $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c1$ and $c2$ are transformed (as described in the<br>$\qquad$ previous point **gauss1**) and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
 
+$\bullet$ <b>Initial Guesses:</b> With the two radio buttons, the user has the choice between **No Initial Guesses** and **Use Initial Guesses**. The default is the options **No Initial Guesses**. Here, the build in MATLAB fitting algorythm determines the starting values for the fit by itself. In most cases, this should perfecly work.<br>
+If the standard fitting procedure fails or does not result in a properly converged fit, the user can select the **Use Initial Guesses** to give the fitting algorythm initial starting values. If **gauss1** is selected as fit funciton, only initial guesses for $a1$, $b1$ and $c1$ can be given. For the fit function **gauss2**, all six parameters has to be inserted.<br>
+The unit for the edit fields $b1$, $c1$, $b2$, and $c2$ will be transformed to the <abbr title="Order of Magnitude">OoM</abbr> of the loaded data.
+
+The figure below should help you to determine good initial guesses for the **gauss1** fit function:
+
+
+
 ### Export histogram plot
 
 > To be continued ...
