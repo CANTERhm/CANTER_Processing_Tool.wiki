@@ -127,7 +127,7 @@ $\bullet$ <b>Initial Guesses:</b> With the two radio buttons, the user has the c
 If the standard fitting procedure fails or does not result in a properly converged fit, the user can select the **Use Initial Guesses** to give the fitting algorythm initial starting values. If **gauss1** is selected as fit funciton, only initial guesses for $a_1$, $b_1$ and $c_1$ can be given. For the fit function **gauss2**, all six parameters has to be inserted.<br>
 The unit for the edit fields $b_1$, $c_1$, $b_2$, and $c_2$ will be transformed to the <abbr title="Order of Magnitude">OoM</abbr> of the loaded data.
 
-The figures below should help you to determine good initial guesses for the **gauss1** fit function:
+The figures below should help you to determine good initial guesses for the **gauss1** fit function.<br><br>
 
 <img alt="Figure how the initial guesses for the 'gauss1' fit function can be estimated." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/FullFigGauss1.png"><br><br>
 
@@ -141,7 +141,7 @@ The red solid curve is the resulting normal distribution using the initial guess
 
 The right figure shows in addition to the initial guess curve (red solid line) the result curve of the **gauss1** fit and the determined coefficients.
 
-For help how estimate the six coefficients of the **gauss2** fit function $(a_1$, $b_1$, $c_1$, $a_2$, $b_2$, and $c_2)$ have a look at the figures below.
+For help how estimate the six coefficients of the **gauss2** fit function $(a_1$, $b_1$, $c_1$, $a_2$, $b_2$, and $c_2)$ have a look at the figures below.<br><br>
 
 <img alt="Figure how the initial guesses for the 'gauss2' fit function can be estimated." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/FullFigGauss2.png"><br><br>
 
@@ -158,7 +158,7 @@ The right figure shows the results for each coefficient after the acutal fit of 
 
 ### Export histogram plot
 
-With a click of the button <kbd>Open in Figure Window</kbd> or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a seperate figure window.
+With a click of the button <kbd>Open in Figure Window</kbd> (located in [GUI element &#9316;](#gui-elements)) or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a seperate figure window.
 
 The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabeling the full customizability and export of the plot that MATLAB offers.
 
