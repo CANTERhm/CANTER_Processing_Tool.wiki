@@ -115,25 +115,57 @@ In detail:
 
 $\bullet$ <b>Fit-Function:</b> Using this drop-down menu, the distribution that is fitted on the histogram to extract statistical quantities can be selected. Two distributions are available:<br><br>
 $\qquad\bullet$ gauss1 $\rightarrow$ is the normal distribution in MATLAB's notation [[1]](#references):<br><br>
-$\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2}$<br><br>
-$\qquad$ In the legend, the fit result of $b1$ is given as the<br>$\qquad$ representative Young's modulus $E$ of the histogram. The width of the distribution $c1$<br>$\qquad$ is transformed into one standard deviation $\sigma$:<br><br>
-$\qquad\qquad\sigma=\frac{c1}{\sqrt{2}}\$<br><br>
+$\qquad\qquad y(x)=a_1\cdot e^{-\left(\frac{x-b_1}{c_1}\right)^2}$<br><br>
+$\qquad$ In the legend, the fit result of $b1$ is given as the<br>$\qquad$ representative Young's modulus $E$ of the histogram. The width of the distribution $c_1$<br>$\qquad$ is transformed into one standard deviation $\sigma$:<br><br>
+$\qquad\qquad\sigma=\frac{c_1}{\sqrt{2}}\$<br><br>
 $\qquad\bullet$ gauss2 $\rightarrow$ is the linear combination of two normal distributions and thus represents a bimodal distribution.<br>
 $\qquad$ The fitted bimodal distribution in MATLAB notation [[1]](#references) is:<br><br>
-$\qquad\qquad y(x)=a1\cdot e^{-\left(\frac{x-b1}{c1}\right)^2} + a2\cdot e^{-\left(\frac{x-b2}{c2}\right)^2}$<br><br>
-$\qquad$ In the figure legend, the fit results $b1$ and $b2$ are given as the representative Young's modulus results<br>$\qquad$ $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c1$ and $c2$ are transformed (as described in the<br>$\qquad$ previous point **gauss1**) and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
+$\qquad\qquad y(x)=a_1\cdot e^{-\left(\frac{x-b_1}{c_1}\right)^2} + a_2\cdot e^{-\left(\frac{x-b_2}{c_2}\right)^2}$<br><br>
+$\qquad$ In the figure legend, the fit results $b_1$ and $b_2$ are given as the representative Young's modulus results<br>$\qquad$ $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c_1$ and $c_2$ are transformed (as described in the<br>$\qquad$ previous point **gauss1**) and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
 
 $\bullet$ <b>Initial Guesses:</b> With the two radio buttons, the user has the choice between **No Initial Guesses** and **Use Initial Guesses**. The default is the options **No Initial Guesses**. Here, the build in MATLAB fitting algorythm determines the starting values for the fit by itself. In most cases, this should perfecly work.<br>
-If the standard fitting procedure fails or does not result in a properly converged fit, the user can select the **Use Initial Guesses** to give the fitting algorythm initial starting values. If **gauss1** is selected as fit funciton, only initial guesses for $a1$, $b1$ and $c1$ can be given. For the fit function **gauss2**, all six parameters has to be inserted.<br>
-The unit for the edit fields $b1$, $c1$, $b2$, and $c2$ will be transformed to the <abbr title="Order of Magnitude">OoM</abbr> of the loaded data.
+If the standard fitting procedure fails or does not result in a properly converged fit, the user can select the **Use Initial Guesses** to give the fitting algorythm initial starting values. If **gauss1** is selected as fit funciton, only initial guesses for $a_1$, $b_1$ and $c_1$ can be given. For the fit function **gauss2**, all six parameters has to be inserted.<br>
+The unit for the edit fields $b_1$, $c_1$, $b_2$, and $c_2$ will be transformed to the <abbr title="Order of Magnitude">OoM</abbr> of the loaded data.
 
-The figure below should help you to determine good initial guesses for the **gauss1** fit function:
+The figures below should help you to determine good initial guesses for the **gauss1** fit function:
 
-> To be continued ...
+<img alt="Figure how the initial guesses for the 'gauss1' fit function can be estimated." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/FullFigGauss1.png"><br><br>
+
+The left figure above shows, how to estimate the coefficients of the **gauss1** function.<br>
+In general:<br>
+* $a_1$ is the peak height of the normal distribution on the y-axis. This parameter is here estimated to be around $500$.
+* $b_1$ is the poisiton of the peak on the x-axis. Here, this parameter is estimated to be around $2\ \text{MPa}$.
+* $c_1$ is roughly (not exactly) the half width of the distribution at half maximum. In this example, it is estimated to be around $0.5\ \text{MPa}$
+
+The red solid curve is the resulting normal distribution using the initial guesses for $a_1$, $b_1$, and $c_1$.
+
+The right figure shows in addition to the initial guess curve (red solid line) the result curve of the **gauss1** fit and the determined coefficients.
+
+For help how estimate the six coefficients of the **gauss2** fit function $(a_1$, $b_1$, $c_1$, $a_2$, $b_2$, and $c_2)$ have a look at the figures below.
+
+<img alt="Figure how the initial guesses for the 'gauss2' fit function can be estimated." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/FullFigGauss2.png"><br><br>
+
+In the case of a bimodal normal distribution (linear combination of two normal distributions) you have to estimate the peak heights $(a_1$ and $a_2)$, the peak positions $(b_1$ and $b_2)$, and the curve widths $(c_1$ and $c_2)$ individually for each of the two normal distributions.<br>
+In the example displayed in the left figure above, the coefficients were estimated to be:<br>
+* $a_1 = 1200$
+* $b_1 = 2\ \text{MPa}$
+* $c_1 = 0.5\ \text{MPa}$
+* $a_2 = 400$
+* $b_2 = 3\ \text{MPa}$
+* $c_2 = 1\ \text{MPa}$
+
+The right figure shows the results for each coefficient after the acutal fit of the **gauss2** function on the bimodal histogram. The dashed black lines are the two individual normal distribution and the solid black line the resulting linear combination of these two.
 
 ### Export histogram plot
 
-> To be continued ...
+With a click of the button <kbd>Open in Figure Window</kbd> or by using the [context menu of the histogram axes](#context menu of histogram axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a seperate figure window.
+
+The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabeling the full customizability and export of the plot that MATLAB offers.
+
+For more information, see the following topics of the MATLAB documentation:
+* [Print Figure from File Menu](https://de.mathworks.com/help/matlab/creating_plots/overview-of-printing-and-exporting.html)<br>
+* [Save Plot as Image or Vector Graphics File](https://de.mathworks.com/help/matlab/creating_plots/saving-your-work.html)<br>
+* [Customize Figure Before Saving](https://de.mathworks.com/help/matlab/creating_plots/customize-figure-before-saving.html)<br>
 
 ### Context menu of histogram axes
 
