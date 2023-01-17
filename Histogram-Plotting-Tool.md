@@ -169,7 +169,15 @@ For more information, see the following topics of the MATLAB documentation:
 
 ### Context menu of histogram axes
 
-> To be continued ...
+By right-clicking on an empty area of the histogram axes ([GUI element &#9315;](#gui-elements)) a context menu will appear (see red box in  he figure below), that allows andvanced options.
+
+<img alt="Context menu of the histogram axes" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Right_click_context_menu.png" width="700">
+<br>
+
+The options of the context menu are:
+* <b>Show Fit Results:</b> This option displys the fit results in more detail. You find more information about this option in the section [Displaying detailed fit results](#displaying-detailed-fit-results).
+* <b>Open in Figure:</b> This option does the same as the <kbd>Open in Figure Window</kbd> button in the [GUI element &#9316;](#gui-elements). For more information see the section [Export histogram plot](#export-histogram-plot).
+* <b>Merge tsv Files<:/b> This options does the same as the <kbd>Merge Loaded tsv Files</kbd> button in the [GUI element &#9316;](#gui-elements). More information can be found in the section [Merging loaded tsv files](#merging-loaded-tsv-files).
 
 ## Merging loaded tsv files
 
