@@ -158,7 +158,7 @@ The right figure shows the results for each coefficient after the acutal fit of 
 
 ### Export histogram plot
 
-With a click of the button <kbd>Open in Figure Window</kbd> or by using the [context menu of the histogram axes](#context menu of histogram axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a seperate figure window.
+With a click of the button <kbd>Open in Figure Window</kbd> or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a seperate figure window.
 
 The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabeling the full customizability and export of the plot that MATLAB offers.
 
