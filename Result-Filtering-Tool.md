@@ -26,7 +26,7 @@
 
 ## GUI Elements
 
-<img alt="GUI elements of the 'Result Filtering Tool'" src="https://github.com/CANTERhm/Wiki_images/tree/master/Result_filtering_tool/GUI_element.png">
+<img alt="GUI elements of the 'Result Filtering Tool'" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/GUI_element.png">
 
 > To be continued ...
 
