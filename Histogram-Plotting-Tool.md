@@ -189,7 +189,24 @@ Of course, this procedure is only useful, if more than one file is currently loa
 
 ## Displaying detailed fit results
 
-> To be continued ...
+By default, the figure legend only contains the determined results of $E$ and $\sigma$ for the **gauss1** fit function and the results of $E_1$, $\sigma_1$, $E_2$, and $\sigma_2$ for the **gauss2** fit function (see figure legend [here](#classic-histogram)).
+
+If you need the detailed fit results for the currently selected fit function, this is possible by the option <kbd>Show Fit Results</kbd> of the [context menu of the histogram axes](#context-menu-of-histogram-axes). When this is selected, the detailed fit results with their corresponding 95% confidence bounds are displayed in a pop-up window.
+
+<table>
+  <tr>
+    <th>Gauss1</th>
+    <th>Gauss2</th>
+  </tr>
+  <tr>
+    <td><img alt="Detailed fit results of the gauss1 fit function." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Fit_Results_Gauss1.png"></td>
+    <td><img alt="Detailed fit results of the gauss2 fit function." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Fit_Results_Gauss2.png"></td>
+  </tr>
+</table>
+<br><br>
+For more information about the fit coefficients see the section [gauss1 and gauss2 fits](#gauss1-and-gauss2-fits).
+
+The unit of the coefficients $b_i% and $c_i$ is indicated in the last line of the info window.
 
 ## References
 
