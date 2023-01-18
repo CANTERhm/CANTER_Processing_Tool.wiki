@@ -206,7 +206,7 @@ If you need the detailed fit results for the currently selected fit function, th
 
 For more information about the fit coefficients see the section [gauss1 and gauss2 fits](#gauss1-and-gauss2-fits).<br>
 <br>
-The unit of the coefficients $b_i% and $c_i$ is indicated in the last line of the info window.
+The unit of the coefficients $b_i$ and $c_i$ is indicated in the last line of the info window.
 
 ## References
 
