@@ -31,15 +31,15 @@ The GUI of our **Histogram Plotting Tool** has the following elements:
 <br><br>
 The main elements are:
 
-1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels and to define the SI unit of the data you load. It is important to only give the basic SI unit here, because prefixes for $10^3$ (<abbr title="kilo">k</abbr>), $10^6$ (<abbr title="Mega">M</abbr>), and so on, are added automatically to labels and annotations.
+1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels, and defining the SI unit of the data you load. It is important to only give the basic SI unit here because prefixes for $10^3$ (<abbr title="kilo">k</abbr>), $10^6$ (<abbr title="Mega">M</abbr>), and so on, are added automatically to labels and annotations.
 2) The section for the plot settings is for [customizing the histogram appearance](#customizing-histogram-plotting).
 3) Here, the [fit function](#gauss1-and-gauss2-fits) (gauss1 or gauss2) can be selected and initial guesses for the fit parameters defined, if necessary.
-4) The axes for the histogram of the loaded data together with the corresponding fit. By right-click on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
+4) The axes for the histogram of the loaded data together with the corresponding fit. By right-clicking on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
 5) Buttons to [merge multiple selected data files](#merging-loaded-tsv-files) into one result file, and to open the content of the histogram axes in a figure window for further [customization and image export](#export-histogram-plot).
 
 ## Loading histogram data
 
-The first step is to load data you want to visualize from one or more tsv (*tab separated values*) files. It is not important, that the tsv files are a result file generated with one of our applications. Any tsv file that contains numeric tabular data with one header line containing the column names can be loaded.
+The first step is to load the data you want to visualize from one or more tsv (*tab-separated values*) files. It is not important, that the tsv files are a result file generated with one of our applications. Any tsv file that contains numeric tabular data with one header line containing the column names can be loaded.
 
 To load data, click on the <kbd>Open Files</kbd> button in the top left corner of the UI (see [GUI element](#gui-elements) &#9312;). This brings up a select file dialog, where you can select one or more tsv files. In the example below, three tsv files are selected.
 
@@ -59,13 +59,13 @@ Right after the list box, a dialog shows up asking if the data should be plotted
 
 ### Classic histogram
 
-When selecting a classic histogram by clicking the <kbd>Classic</kbd> button, the selected column of the three tsv files are summarized indistinguishable in a single-color histogram. If no specific plot range is defined by the user, the plot range (see [GUI element](#gui-elements) &#9313;) is set to from the smallest to the biggest value of the loaded dataset. All values are automatically displayed in the data's order of magnitude. In our example in MPa. Additionally, also the result of the default fit function "gauss2" and an annotation is added to the histogram axes.
+When selecting a classic histogram by clicking the <kbd>Classic</kbd> button, the individual selected columns of the three tsv files are summarized indistinguishable in a single-color histogram. If no specific plot range is defined by the user, the plot range (see [GUI element](#gui-elements) &#9313;) is set from the smallest to the biggest value of the loaded dataset. All values are automatically displayed in the data's order of magnitude. In our example in MPa. Additionally, also the result of the default fit function "gauss2" and an annotation are added to the histogram axes.
 
 <img alt="Figure of the GUI after loading data" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_classic_gauss2.png"><br><br>
 
 ### Stacked histogram
 
-If you select to plot a stacked histogram, the data from the individual tsv files is displayed in different colors. Thus, if you only lode one tsv file, there is no difference between a classic and a stacked histogram. But if you load multiple tsv files, the stacked histogram enables to visually identify the origin of the different datasets by color. In the figure below, the same three tsv files are loaded as in the figure above for the [classic histogram](#classic-histogram). But in contrast to the previous histogram, here it is visible how the three files individually contribute to the total histogram.
+If you select to plot a stacked histogram, the data from the individual tsv files are displayed in different colors. Thus, if you only lode one tsv file, there is no difference between a classic and a stacked histogram. But if you load multiple tsv files, the stacked histogram enables you to visually identify the origin of the different datasets by color. In the figure below, the same three tsv files are loaded as in the figure above for the [classic histogram](#classic-histogram). But in contrast to the previous histogram, here it is visible how the three files individually contribute to the total histogram.
 
 <img alt="Figure of the GUI after loading data as a stacked histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_cstacked_gauss2.png">
 
@@ -73,11 +73,11 @@ By default, the legend names the datasets Map 1, Map 2, ... Map x. But you can r
 
 ## Customizing histogram and fit
 
-There are several options available to customize the histogram plotting, fit function and the annotation in the **Histogram Plotting Tool**. In the following sections, all options for customization are explained. 
+There are several options available to customize the histogram plotting, fit function, and annotation in the **Histogram Plotting Tool**. In the following sections, all options for customization are explained. 
 
 ### Customizing title and labels
 
-Beside the button <kbd>Open Files</kbd>, there are three edit fields allowing to customize the histogram plot labeling in [GUI element &#9312;](#gui-elements).<br>
+Beside the button <kbd>Open Files</kbd>, three edit fields are allowing to customize the histogram plot labeling in [GUI element &#9312;](#gui-elements).<br>
 
 <img alt="GUI element 1" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/GUI_element_1.png" width="350" align="left">
 
@@ -87,7 +87,7 @@ $\bullet$ <b>Title:</b> The string entered here is used as the title of the hist
 
 $\bullet$ <b>x-Label:</b> The string entered in this field is used as the label of the x-axis of the histogram axes. You do not have to enter the unit of the data here, because the unit with its prefix of the order of magnitude is added automatically.
 
-$\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency of the order of magnitude of the loaded data.
+$\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field, the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency on the order of magnitude of the loaded data.
 
 ### Customizing histogram plotting
 
@@ -97,13 +97,13 @@ In the [GUI element &#9313;](#gui-elements)-<b>Plot-Settings</b> are several opt
 
 The options in detail are:
 
-$\bullet$ <b>Plot-Range:<b> Here, a custom range of the histogram plot can be set. By default, the values are set to the minimum and maximum value of the loaded data. If the user entered values here, the range is not changed even new data is loaded. To restore the default min-max range, you can click on the button <kbd>Reset Range</kbd>. <u>Note:</u> This range is also used to calculate the bin width of the histogram by dividing it with the **Bin-Number**. Therefore, if you change the plot range, also the effective bin width of the histogram changes.
+$\bullet$ <b>Plot-Range:<b> Here, a custom range of the histogram plot can be set. By default, the values are set to the minimum and maximum values of the loaded data. If the user entered values here, the range is not changed even new data is loaded. To restore the default min-max range, you can click on the button <kbd>Reset Range</kbd>. <u>Note:</u> This range is also used to calculate the bin width of the histogram by dividing it with the **Bin-Number**. Therefore, if you change the plot range, also the effective bin width of the histogram changes.
 
 $\bullet$ <b>Bin-Number</b> With this field, the number of histogram bins is defined.
 
 $\bullet$ <b>Annotation:</b> This checkbox controls if the figure legend is displayed in the histogram axes. By default, the annotation is activated.
 
-$\bullet$ <b>Unit:</b> The unit dropdown menu controls the order of magnitude the fit results are shown with in the figure legend. By default, an appropriate <abbr title="Order of Magnitude">OoM</abbr> this is determined when data is loaded. But if you want to have another <abbr title="Order of Magnitude">OoM</abbr> in the figure legend, you can change it here.
+$\bullet$ <b>Unit:</b> The unit dropdown menu controls the order of magnitude the fit results are shown in the figure legend. By default, an appropriate <abbr title="Order of Magnitude">OoM</abbr> is determined when data is loaded. But if you want to have another <abbr title="Order of Magnitude">OoM</abbr> in the figure legend, you can change it here.
 
 ### gauss1 and gauss2 fits
 
@@ -123,8 +123,8 @@ $\qquad$ The fitted bimodal distribution in MATLAB notation [[1]](#references) i
 $\qquad\qquad y(x)=a_1\cdot e^{-\left(\frac{x-b_1}{c_1}\right)^2} + a_2\cdot e^{-\left(\frac{x-b_2}{c_2}\right)^2}$<br><br>
 $\qquad$ In the figure legend, the fit results $b_1$ and $b_2$ are given as the representative Young's modulus results<br>$\qquad$ $E_1$ and $E_2$, respectively. Additionally, the fit parameters $c_1$ and $c_2$ are transformed (as described in the<br>$\qquad$ previous point **gauss1**) and given as one standard deviation $\sigma_1$ and $\sigma_2$, respectively.
 
-$\bullet$ <b>Initial Guesses:</b> With the two radio buttons, the user has the choice between **No Initial Guesses** and **Use Initial Guesses**. The default is the options **No Initial Guesses**. Here, the build in MATLAB fitting algorythm determines the starting values for the fit by itself. In most cases, this should perfecly work.<br>
-If the standard fitting procedure fails or does not result in a properly converged fit, the user can select the **Use Initial Guesses** to give the fitting algorythm initial starting values. If **gauss1** is selected as fit funciton, only initial guesses for $a_1$, $b_1$ and $c_1$ can be given. For the fit function **gauss2**, all six parameters has to be inserted.<br>
+$\bullet$ <b>Initial Guesses:</b> With the two radio buttons, the user has the choice between **No Initial Guesses** and **Use Initial Guesses**. The default is the option **No Initial Guesses**. Here, the built-in MATLAB fitting algorithm determines the starting values for the fit by itself. In most cases, this should perfectly work.<br>
+If the standard fitting procedure fails or does not result in a properly converged fit, the user can select the **Use Initial Guesses** to give the fitting algorithm initial starting values. If **gauss1** is selected as the fit function, only initial guesses for $a_1$, $b_1$ and $c_1$ can be given. For the fit function **gauss2**, all six parameters have to be inserted.<br>
 The unit for the edit fields $b_1$, $c_1$, $b_2$, and $c_2$ will be transformed to the <abbr title="Order of Magnitude">OoM</abbr> of the loaded data.
 
 The figures below should help you to determine good initial guesses for the **gauss1** fit function.<br><br>
@@ -134,12 +134,12 @@ The figures below should help you to determine good initial guesses for the **ga
 The left figure above shows, how to estimate the coefficients of the **gauss1** function.<br>
 In general:<br>
 * $a_1$ is the peak height of the normal distribution on the y-axis. This parameter is here estimated to be around $500$.
-* $b_1$ is the poisiton of the peak on the x-axis. Here, this parameter is estimated to be around $2\ \text{MPa}$.
-* $c_1$ is roughly (not exactly) the half width of the distribution at half maximum. In this example, it is estimated to be around $0.5\ \text{MPa}$
+* $b_1$ is the position of the peak on the x-axis. Here, this parameter is estimated to be around $2\ \text{MPa}$.
+* $c_1$ is roughly (not exactly) the half-width of the distribution at half maximum. In this example, it is estimated to be around $0.5\ \text{MPa}$
 
 The red solid curve is the resulting normal distribution using the initial guesses for $a_1$, $b_1$, and $c_1$.
 
-The right figure shows in addition to the initial guess curve (red solid line) the result curve of the **gauss1** fit and the determined coefficients.
+The right figure shows in addition to the initial guess curve (red solid line) the resulting curve of the **gauss1** fit and the determined coefficients.
 
 For help how estimate the six coefficients of the **gauss2** fit function $(a_1$, $b_1$, $c_1$, $a_2$, $b_2$, and $c_2)$ have a look at the figures below.<br><br>
 
@@ -154,13 +154,13 @@ In the example displayed in the left figure above, the coefficients were estimat
 * $b_2 = 3\ \text{MPa}$
 * $c_2 = 1\ \text{MPa}$
 
-The right figure shows the results for each coefficient after the acutal fit of the **gauss2** function on the bimodal histogram. The dashed black lines are the two individual normal distribution and the solid black line the resulting linear combination of these two.
+The right figure shows the results for each coefficient after the actual fit of the **gauss2** function on the bimodal histogram. The dashed black lines are the two individual normal distributions and the solid black line is the resulting linear combination of these two.
 
 ### Export histogram plot
 
-With a click of the button <kbd>Open in Figure Window</kbd> (located in [GUI element &#9316;](#gui-elements)) or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a seperate figure window.
+With a click of the button <kbd>Open in Figure Window</kbd> (located in [GUI element &#9316;](#gui-elements)) or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a separate figure window.
 
-The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabeling the full customizability and export of the plot that MATLAB offers.
+The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabling the full customizability and export of the plot that MATLAB offers.
 
 For more information, see the following topics of the MATLAB documentation:
 * [Print Figure from File Menu](https://de.mathworks.com/help/matlab/creating_plots/overview-of-printing-and-exporting.html)<br>
@@ -169,7 +169,7 @@ For more information, see the following topics of the MATLAB documentation:
 
 ### Context menu of histogram axes
 
-By right-clicking on an empty area of the histogram axes ([GUI element &#9315;](#gui-elements)) a context menu will appear (see red box in  he figure below), that allows andvanced options.
+By right-clicking on an empty area of the histogram axes ([GUI element &#9315;](#gui-elements)) a context menu will appear (see red box in the figure below), that allows advanced options.
 
 <img alt="Context menu of the histogram axes" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Right_click_context_menu.png" width="700">
 <br>
@@ -181,7 +181,11 @@ The options of the context menu are:
 
 ## Merging loaded tsv files
 
-> To be continued ...
+With a click on the button <kbd>Merge Loaded tsv Files</kbd> (see [GUI element &#9316;](#gui-elements)), you can save all loaded result files into one single file. This can be very handy for any following analysis, where you want to handle the results of multiple experiments as one batch.
+
+A practical example of this is <abbr title="indentation-type atomic force microscopy">IT-AFM</abbr> force maps from multiple tissue sections derived from the same specimen. For subsequent analysis and comparison of different specimens, usually, the results of the maps are combined into one dataset representing all results from one specimen.
+
+Of course, this procedure is only useful, if more than one file is currently loaded. Otherwise, the new file will just be a replicate of the loaded file.
 
 ## Displaying detailed fit results
 
