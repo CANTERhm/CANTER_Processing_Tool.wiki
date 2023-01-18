@@ -21,6 +21,8 @@
 
 ## GUI Elements
 
+<img alt="GUI elements of the 'Sader-Method Calibration' application" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/GUI_elements.png">
+
 > To be continued ...
 
 ## Recording Amplitude Sweep
