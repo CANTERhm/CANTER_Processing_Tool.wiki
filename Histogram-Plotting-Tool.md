@@ -202,10 +202,10 @@ If you need the detailed fit results for the currently selected fit function, th
     <td><img alt="Detailed fit results of the gauss1 fit function." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Fit_Results_Gauss1.png"></td>
     <td><img alt="Detailed fit results of the gauss2 fit function." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Fit_Results_Gauss2.png"></td>
   </tr>
-</table>
-<br><br>
-For more information about the fit coefficients see the section [gauss1 and gauss2 fits](#gauss1-and-gauss2-fits).
+</table><br><br>
 
+For more information about the fit coefficients see the section [gauss1 and gauss2 fits](#gauss1-and-gauss2-fits).<br>
+<br>
 The unit of the coefficients $b_i% and $c_i$ is indicated in the last line of the info window.
 
 ## References
