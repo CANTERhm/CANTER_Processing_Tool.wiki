@@ -31,7 +31,7 @@ The GUI of our **Histogram Plotting Tool** has the following elements:
 <br><br>
 The main elements are:
 
-1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels, and defining the SI unit of the data you load. It is important to only give the basic SI unit here because prefixes for $10^3$ (<abbr title="kilo">k</abbr>), $10^6$ (<abbr title="Mega">M</abbr>), and so on, are added automatically to labels and annotations.
+1) In this general GUI section are basic operations for [loading data](#loading-histogram-data), setting labels, and defining the SI unit of the data you load. It is important only to give the basic SI unit here because prefixes for $10^3$ (<abbr title="kilo">k</abbr>), $10^6$ (<abbr title="Mega">M</abbr>), and so on, are added automatically to labels and annotations.
 2) The section for the plot settings is for [customizing the histogram appearance](#customizing-histogram-plotting).
 3) Here, the [fit function](#gauss1-and-gauss2-fits) (gauss1 or gauss2) can be selected and initial guesses for the fit parameters defined, if necessary.
 4) The axes for the histogram of the loaded data together with the corresponding fit. By right-clicking on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
@@ -46,7 +46,7 @@ To load data, click on the <kbd>Open Files</kbd> button in the top left corner o
 <img alt="Figure of the file dialog to select tsv files." src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Dialog_select_tsv_files.png" width="700">
 <br><br>
 
-> <b>Note:</b> When selecting more than one file, it is important that all files contain the same named columns!!
+> <b>Note:</b> When selecting more than one file, all files must contain the same named columns!!
 
 <br>
 After the file selection, a list box pops up. Here, the names of the tsv file columns containing numeric data are displayed. Select the column name of which you want the data to be plotted and click on the <kbd>OK</kbd> button.<br><br>
@@ -134,7 +134,7 @@ The figures below should help you to determine good initial guesses for the **ga
 The left figure above shows, how to estimate the coefficients of the **gauss1** function.<br>
 In general:<br>
 * $a_1$ is the peak height of the normal distribution on the y-axis. This parameter is here estimated to be around $500$.
-* $b_1$ is the position of the peak on the x-axis. Here, this parameter is estimated to be around $2\ \text{MPa}$.
+* $b_1$ is the position of the peak on the x-axis. This parameter is estimated to be around $2\ \text{MPa}$.
 * $c_1$ is roughly (not exactly) the half-width of the distribution at half maximum. In this example, it is estimated to be around $0.5\ \text{MPa}$
 
 The red solid curve is the resulting normal distribution using the initial guesses for $a_1$, $b_1$, and $c_1$.
@@ -160,7 +160,7 @@ The right figure shows the results for each coefficient after the actual fit of 
 
 With a click of the button <kbd>Open in Figure Window</kbd> (located in [GUI element &#9316;](#gui-elements)) or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a separate figure window.
 
-The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabling the full customizability and export of the plot that MATLAB offers.
+The figure window gives you the full interactivity of MATLAB with the plot.<br>Thus, enabling the complete customizability and export of the plot that MATLAB offers.
 
 For more information, see the following topics of the MATLAB documentation:
 * [Print Figure from File Menu](https://de.mathworks.com/help/matlab/creating_plots/overview-of-printing-and-exporting.html)<br>
