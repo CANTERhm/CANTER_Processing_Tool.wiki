@@ -1,24 +1,26 @@
 ***
+
 ## Table of content
 
-1. [Introduction](#introduction)<br>
-2. [Contact Point Corrections](#contact-point-corrections)<br>
-   a. [Via intersect](#via-intersect)<br>
-   b. [Via Hertz model](#via-hertz-model)<br>
-3. [What's next?](#whats-next)<br>
-4. [References](#references)<br>
+1. [Introduction](#1-introduction)<br>
+2. [Contact Point Corrections](#2-contact-point-corrections)<br>
+   2.1. [Via intersect](#21-via-intersect)<br>
+   2.2. [Via Hertz model](#22-via-hertz-model)<br>
+3. [What's next?](#3-whats-next)<br>
+4. [References](#4-references)<br>
 
 * [Appendix A](#appendix-a)<br>
 * [Appendix B](#appendix-b)<br>
 
 ***
-## Introduction
+
+## 1. Introduction
 
 After the baseline of the force curve has been corrected, the next step is to determine the contact point of the force curve. The contact point is the z-position where the tip first got in contact with the sample surface. Thus, it is the first point of the actual indentation of the sample.
 
 After the contact point has been determined, the corresponding value on the x-axis is set to 0. Thus, in our sign convention, the x-axis section of the force curve where the tip is not in contact with the sample (the baseline) has then positive digits. Whereas, the indentation part of the force curve is in the negative region of the x-axis.
 
-## Contact Point Corrections
+## 2. Contact Point Corrections
 
 In our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application are two different options available for the determination and correction of the contact point.
 
@@ -26,7 +28,7 @@ The available options are:
 * Via intersect
 * Via Hertz model
 
-### Via intersect
+### 2.1. Via intersect
 
 Before the contact point (CP) can be determined, the baseline of the force curve has already been corrected. If you want to know more about [Baseline detection and correction](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Baseline-detection-and-correction), have a look at the corresponding wiki page about this topic.
 
@@ -50,9 +52,9 @@ Finally, the x-value of the cross point is subtracted from the x-values of the f
 
 ![Via intersect corrected force curve](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/5_ViaIntersectCorrectedCP.png)
 
-### Via Hertz model
+### 2.2. Via Hertz model
 
-We developed this option for detecting the contact point (CP) to have a more robust and precise CP correction for nearly all kinds of force curves. The classical strategy [Via intersect](#via-intersect) works best for force curve of comparably stiff samples (*E* > 200&nbsp;kPa) because here the signal-to-noise ratio is usually high and the difference between the baseline and the indentation part is very sharp. The Young's modulus values of different tissue samples can be much lower than 200&nbsp;kPa (see the figure below from [[1](#references)]).
+We developed this option for detecting the contact point (CP) to have a more robust and precise CP correction for nearly all kinds of force curves. The classical strategy [Via intersect](#via-intersect) works best for force curves of comparably stiff samples (*E* > 200&nbsp;kPa) because here the signal-to-noise ratio is usually high and the difference between the baseline and the indentation part is very sharp. The Young's modulus values of different tissue samples can be much lower than 200&nbsp;kPa (see the figure below from [[1](#references)]).
 
 <img src="https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/StiffnessRangeOfTissues.png" alt="Figure of the E range of tissues" width="560"> 
 
@@ -66,7 +68,7 @@ For a fast estimation of the Hertz CP, on a defined percentage of the indentatio
 
 ![Figure of linear fit range and point of revolution](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/6_LinearEstimationOfHertz.png)
 
-To estimate the contact point of the Hertz model, first the linearized model is derived using the [Taylor series](https://en.wikipedia.org/wiki/Taylor_series). Therefore, we start with the Hertz model corresponding to the used tip geometry - in this case for a quadratic pyramid [[2](#references)]:
+To estimate the contact point of the Hertz model, first, the linearized model is derived using the [Taylor series](https://en.wikipedia.org/wiki/Taylor_series). Therefore, we start with the Hertz model corresponding to the used tip geometry - in this case for a quadratic pyramid [[2](#references)]:
 
 $$ F(d) = \frac{1}{2} \cdot \frac{E}{(1-\nu^2)} \cdot tan(\alpha) \cdot (d-d_0)^2 $$
 
@@ -175,13 +177,13 @@ To correct the CP the determined value for $d_0$ is subtracted from the x-values
 
 ![Force curve with corrected CP using the 'via Hertz fit' method](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/8_ViaHertzCorrectedCP.png)
 
-## What's next?
+## 3. What's next?
 
-Now that the contact point has been detected and set to zero, the next step in the force curve processing is to convert the z-piezo travel (x-values of the force curve) to the actual vertical tip position. This is necessary to have the actual indentation depth on the x-axis which is needed in order to be able to extract the Young's modulus of the sample by fitting the Hertz model on the curve. 
+Now that the contact point has been detected and set to zero, the next step in the force curve processing is to convert the z-piezo travel (x-values of the force curve) to the actual vertical tip position. This is necessary to have the actual indentation depth on the x-axis which is needed to be able to extract the Young's modulus of the sample by fitting the Hertz model on the curve. 
 
 To learn how the vertical tip position is calculated, see [here](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Calculating-vertical-tip-position).
 
-## References
+## 4. References
 
  <table>
   <tr>
@@ -269,7 +271,7 @@ t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
 \quad\xrightarrow{with}\quad C=\frac{E\cdot \tan\left( \alpha \right)}{\left( 1-\nu^2 \right)}
 ```
 
-To obtain an simple equation for the contact point $d_0$ we:
+To obtain a simple equation for the contact point $d_0$ we:
 
 1. Convert both equations to $C$
 
