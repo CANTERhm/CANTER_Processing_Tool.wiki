@@ -1,8 +1,8 @@
 ## Table of Content
 
 1. [Detailed Instructions](#1-detailed-instructions)
-2. [Starting the CANTER Processing Toolbox](#2-starting-the-canter-processing-tool)
-3. [Updating the CANTER Processing Toolbox](#3-updating-the-canter-processing-tool)
+2. [Starting the CANTER Processing Toolbox](#2-starting-the-canter-processing-toolbox)
+3. [Updating the CANTER Processing Toolbox](#3-updating-the-canter-processing-toolbox)
 
 ---
 
