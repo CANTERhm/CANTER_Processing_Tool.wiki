@@ -13,7 +13,7 @@ and select *Download ZIP* or by clicking on the latest release in the right side
 
 2. Put the downloaded zip file in a folder dedicated to the *CANTER Processing Toolbox* and unzip it.
 
-3. To enable MATLAB to find and use the scripts, functions and apps of the *CANTER Processing Toolbox* you must add its folder and subfolders 
+3. To enable MATLAB to find and use the scripts, functions, and apps of the *CANTER Processing Toolbox* you must add its folder and subfolders 
 to the MATLAB search path.<br>Therefore, go to the *HOME* tab of the MATLAB user interface and click on *Set Path*.
 In the *Set Path* window, click on *Add with Subfolders...* and select the folder where<br>all files of the *CANTER Processing Toolbox* are located.<br>
 **If you cloned the repository to a local folder (instead of downloading the code as a .zip file), make sure to remove all paths including the .git folder to avoid conflicts**
