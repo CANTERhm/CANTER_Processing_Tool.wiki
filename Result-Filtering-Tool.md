@@ -42,7 +42,11 @@ In this tool, two different filter logics are implemented:
 
 The first step is to load the force map and the corresponding result file.
 
-Therefore, click on the <kbd>Open</kbd> button in the menu bar located in the top left of the user interface. This brings up a loading window. First, you can select the tab of the force map type you want to load.<br>
+Therefore, click on the <kbd>Open</kbd> button in the menu bar located in the top left of the user interface. 
+
+<img alt="OPen button of the menu bar." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Menu_bar_open_button.png">
+
+This brings up a loading window. First, you can select the tab of the force map type you want to load.<br>
 At the moment you only have the choice between two options:
 * JPK Maps
 * MFP-3D Maps
