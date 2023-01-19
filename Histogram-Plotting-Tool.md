@@ -2,27 +2,27 @@
 ***
 ## Table of content
 
-1. [Introduction](#introduction)<br>
-2. [GUI elements](#gui-elements)<br>
-3. [Loading histogram data](#loading-histogram-data)<br>
-   * [Classic histogram](#classic-histogram)<br>
-   * [Stacked histogram](#stacked-histogram)<br>
-4. [Customizing histogram and fit](#customizing-histogram-and-fit)<br>
-   * [Customizing title and labels](#customizing-title-and-labels)<br>
-   * [Customizing histogram plotting](#customizing-histogram-plotting)<br>
-   * [gauss1 and gauss2 fits](#gauss1-and-gauss2-fits)<br>
-   * [Export histogram plot](#export-histogram-plot)<br>
-   * [Context menu of histogram axes](#context-menu-of-histogram-axes)<br>
-5. [Merging loaded tsv files](#merging-loaded-tsv-files)<br>
-6. [Displaying detailed fit results](#displaying-detailed-fit-results)<br>
-7. [References](#references)<br>
+1. [Introduction](#1-introduction)<br>
+2. [GUI elements](#2-gui-elements)<br>
+3. [Loading histogram data](#3-loading-histogram-data)<br>
+   3.1. [Classic histogram](#31-classic-histogram)<br>
+   3.2. [Stacked histogram](#32-stacked-histogram)<br>
+4. [Customizing histogram and fit](#4-customizing-histogram-and-fit)<br>
+   4.1. [Customizing title and labels](#41-customizing-title-and-labels)<br>
+   4.2. [Customizing histogram plotting](#42-customizing-histogram-plotting)<br>
+   4.3. [gauss1 and gauss2 fits](#43-gauss1-and-gauss2-fits)<br>
+   4.4. [Export histogram plot](#44-export-histogram-plot)<br>
+   4.5. [Context menu of histogram axes](#45-context-menu-of-histogram-axes)<br>
+5. [Merging loaded tsv files](#5-merging-loaded-tsv-files)<br>
+6. [Displaying detailed fit results](#6-displaying-detailed-fit-results)<br>
+7. [References](#7-references)<br>
 
 ***
-## Introduction
+## 1. Introduction
 
 Our **Histogram Plotting Tool** enables an easy data visualization as a histogram. Furthermore, using a fit of a single Gaussian distribution (gauss1) or a bimodal distribution (gauss2), statistical values (e.g. most probable value and standard deviation) of the data can be determined. To present the analyzed data, it is also possible to customize and export the histogram together with the results of the fitted function.
 
-## GUI elements
+## 2. GUI elements
 
 The GUI of our **Histogram Plotting Tool** has the following elements:
 
@@ -37,7 +37,7 @@ The main elements are:
 4) The axes for the histogram of the loaded data together with the corresponding fit. By right-clicking on the axes, a [context menu](#context-menu-of-histogram-axes) for further interactions is available.
 5) Buttons to [merge multiple selected data files](#merging-loaded-tsv-files) into one result file, and to open the content of the histogram axes in a figure window for further [customization and image export](#export-histogram-plot).
 
-## Loading histogram data
+## 3. Loading histogram data
 
 The first step is to load the data you want to visualize from one or more tsv (*tab-separated values*) files. It is not important, that the tsv files are a result file generated with one of our applications. Any tsv file that contains numeric tabular data with one header line containing the column names can be loaded.
 
@@ -57,13 +57,13 @@ Right after the list box, a dialog shows up asking if the data should be plotted
 
 <img alt="Dialog for selecting if data should be plotted as a 'classic' or 'stacked' histogram" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Select_plot_style.png" width="500"><br><br>
 
-### Classic histogram
+### 3.1. Classic histogram
 
 When selecting a classic histogram by clicking the <kbd>Classic</kbd> button, the individual selected columns of the three tsv files are summarized indistinguishable in a single-color histogram. If no specific plot range is defined by the user, the plot range (see [GUI element](#gui-elements) &#9313;) is set from the smallest to the biggest value of the loaded dataset. All values are automatically displayed in the data's order of magnitude. In our example in MPa. Additionally, also the result of the default fit function "gauss2" and an annotation are added to the histogram axes.
 
 <img alt="Figure of the GUI after loading data" src="https://github.com/CANTERhm/Wiki_images/blob/master/Histogram_plotting_tool/Loaded_data_classic_gauss2.png"><br><br>
 
-### Stacked histogram
+### 3.2. Stacked histogram
 
 If you select to plot a stacked histogram, the data from the individual tsv files are displayed in different colors. Thus, if you only lode one tsv file, there is no difference between a classic and a stacked histogram. But if you load multiple tsv files, the stacked histogram enables you to visually identify the origin of the different datasets by color. In the figure below, the same three tsv files are loaded as in the figure above for the [classic histogram](#classic-histogram). But in contrast to the previous histogram, here it is visible how the three files individually contribute to the total histogram.
 
@@ -71,11 +71,11 @@ If you select to plot a stacked histogram, the data from the individual tsv file
 
 By default, the legend names the datasets Map 1, Map 2, ... Map x. But you can rename them when you open the graph in a [figure window](#export-histogram-plot). The order is the same as in the file selection window.<br><br>
 
-## Customizing histogram and fit
+## 4. Customizing histogram and fit
 
 There are several options available to customize the histogram plotting, fit function, and annotation in the **Histogram Plotting Tool**. In the following sections, all options for customization are explained. 
 
-### Customizing title and labels
+### 4.1. Customizing title and labels
 
 Beside the button <kbd>Open Files</kbd>, three edit fields are allowing to customize the histogram plot labeling in [GUI element &#9312;](#gui-elements).<br>
 
@@ -89,7 +89,7 @@ $\bullet$ <b>x-Label:</b> The string entered in this field is used as the label 
 
 $\bullet$ <b>SI-Unit</b> Here, you should enter the *SI* unit of the loaded data. By default, in this edit field, the SI unit of the Young's modulus $Pa$ is used. <u>Note:</u> Only enter the SI unit here without any prefix. The prefix will be added automatically in dependency on the order of magnitude of the loaded data.
 
-### Customizing histogram plotting
+### 4.2. Customizing histogram plotting
 
 In the [GUI element &#9313;](#gui-elements)-<b>Plot-Settings</b> are several options available to customize the plotting of the histogram and the annotation (legend of the plot).
 
@@ -105,7 +105,7 @@ $\bullet$ <b>Annotation:</b> This checkbox controls if the figure legend is disp
 
 $\bullet$ <b>Unit:</b> The unit dropdown menu controls the order of magnitude the fit results are shown in the figure legend. By default, an appropriate <abbr title="Order of Magnitude">OoM</abbr> is determined when data is loaded. But if you want to have another <abbr title="Order of Magnitude">OoM</abbr> in the figure legend, you can change it here.
 
-### gauss1 and gauss2 fits
+### 4.3. gauss1 and gauss2 fits
 
 [GUI element &#9314;](#gui-elements) is the **Fit-Settings** panel. Here, the fit function can be selected. And if necessary, initial guesses for the fit algorithm can be entered.
 
@@ -156,7 +156,7 @@ In the example displayed in the left figure above, the coefficients were estimat
 
 The right figure shows the results for each coefficient after the actual fit of the **gauss2** function on the bimodal histogram. The dashed black lines are the two individual normal distributions and the solid black line is the resulting linear combination of these two.
 
-### Export histogram plot
+### 4.4. Export histogram plot
 
 With a click of the button <kbd>Open in Figure Window</kbd> (located in [GUI element &#9316;](#gui-elements)) or by using the [context menu of the histogram axes](#context-menu-of-histogram-axes) you can export the current plotted elements (histogram, fit, axes labels and annotation) to a separate figure window.
 
@@ -167,7 +167,7 @@ For more information, see the following topics of the MATLAB documentation:
 * [Save Plot as Image or Vector Graphics File](https://de.mathworks.com/help/matlab/creating_plots/saving-your-work.html)<br>
 * [Customize Figure Before Saving](https://de.mathworks.com/help/matlab/creating_plots/customize-figure-before-saving.html)<br>
 
-### Context menu of histogram axes
+### 4.5. Context menu of histogram axes
 
 By right-clicking on an empty area of the histogram axes ([GUI element &#9315;](#gui-elements)) a context menu will appear (see red box in the figure below), that allows advanced options.
 
@@ -179,7 +179,7 @@ The options of the context menu are:
 * <b>Open in Figure:</b> This option does the same as the <kbd>Open in Figure Window</kbd> button in the [GUI element &#9316;](#gui-elements). For more information see the section [Export histogram plot](#export-histogram-plot).
 * <b>Merge tsv Files:</b> This options does the same as the <kbd>Merge Loaded tsv Files</kbd> button in the [GUI element &#9316;](#gui-elements). More information can be found in the section [Merging loaded tsv files](#merging-loaded-tsv-files).
 
-## Merging loaded tsv files
+## 5. Merging loaded tsv files
 
 With a click on the button <kbd>Merge Loaded tsv Files</kbd> (see [GUI element &#9316;](#gui-elements)), you can save all loaded result files into one single file. This can be very handy for any following analysis, where you want to handle the results of multiple experiments as one batch.
 
@@ -187,7 +187,7 @@ A practical example of this is <abbr title="indentation-type atomic force micros
 
 Of course, this procedure is only useful, if more than one file is currently loaded. Otherwise, the new file will just be a replicate of the loaded file.
 
-## Displaying detailed fit results
+## 6. Displaying detailed fit results
 
 By default, the figure legend only contains the determined results of $E$ and $\sigma$ for the **gauss1** fit function and the results of $E_1$, $\sigma_1$, $E_2$, and $\sigma_2$ for the **gauss2** fit function (see figure legend [here](#classic-histogram)).
 
@@ -208,7 +208,7 @@ For more information about the fit coefficients see the section [gauss1 and gaus
 <br>
 The unit of the coefficients $b_i$ and $c_i$ is indicated in the last line of the info window.
 
-## References
+## 7. References
 
 <table>
   <tr>
