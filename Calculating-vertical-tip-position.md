@@ -1,19 +1,19 @@
 ***
 ## Table of content
 
-1. [Introduction](#introduction)<br>
-2. [Determining the vertical deflection](#determining-the-vertical-deflection)<br>
-3. [Transformation](#transformation)<br>
-4. [What's next?](#whats-next)<br>
-5. [References](#references)<br>
+1. [Introduction](#1-introduction)<br>
+2. [Determining the vertical deflection](#2-determining-the-vertical-deflection)<br>
+3. [Transformation](#3-transformation)<br>
+4. [What's next?](#4-whats-next)<br>
+5. [References](#5-references)<br>
 
 ***
 
-## Introduction
+## 1. Introduction
 
-This is the last processing step, before quantitative sample parameters can be extracted from a force curve. Preceding, already the following corrections have been made on the force curve.
+This is the last processing step before quantitative sample parameters can be extracted from a force curve. Preceding, already the following corrections have been made on the force curve.
 
-1. Using the AFM, curves has been recorded. The curve data consists of the travel distance of the z-piezo in meters (x-axis) and the vertical deflection signal of the segmented photo diode in volts (y-axis).
+1. Using the AFM, curves have been recorded. The curve data consists of the travel distance of the z-piezo in meters (x-axis) and the vertical deflection signal of the segmented photodiode in volts (y-axis).
 2. [The deflection was converted to a force in newton](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Converting-deflection-to-force)
 3. [The baseline has been detected and corrected](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Baseline-detection-and-correction)
 4. [The contact point has been detected and corrected](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Contact-point-correction)
@@ -34,9 +34,9 @@ It follows directly that to transform the x-axis to the so-called "Vertical Tip 
 
 $$ d=z-VDefl $$
 
-## Determining the vertical deflection
+## 2. Determining the vertical deflection
 
-To determine the vertical deflection of the cantilever in dependency of the current z-piezo position, we divide the applied force (y-axis) by the spring constant of the cantilever.
+To determine the vertical deflection of the cantilever in dependency on the current z-piezo position, we divide the applied force (y-axis) by the spring constant of the cantilever.
 
 $$VDefl=\frac{F}{k}$$
 
@@ -50,23 +50,23 @@ By dividing the force values of your exemplary curve by the spring constant, we 
 
 This curve visualizes the upwards bending of the cantilever at each piezo position. Thus, before the contact point, no cantilever deflection occurs. At the lowest piezo position, the cantilever deflection was about $75\ \text{nm}$
 
-## Transformation
+## 3. Transformation
 
 To transform the x data from z-piezo travel to the vertical tip position, we subtract the individual $VDefl$ values from the corresponding $z$ values for each data point $i$ of the force curve.
 
 $$ \text{Vertical Tip Position}(i) = z(i) - VDefl(i) $$
 
-The figure below shows the force curve with the corrected x values. Additionally, the original curve (Force vs. z-piezoe travel) is drawn as a red dashed line. This shows the reduction of the indentation depth compared to the original z-piezo position due to the subtraction of the cantilever deflection.
+The figure below shows the force curve with the corrected x values. Additionally, the original curve (Force vs. z-piezo travel) is drawn as a red dashed line. This shows the reduction of the indentation depth compared to the original z-piezo position due to the subtraction of the cantilever deflection.
 
 ![Force curve after the transformation of the x-axis](https://github.com/CANTERhm/Wiki_images/blob/master/Calculating_vertical_tip_position/VerticalTipCurve.png)
 
-## What's next?
+## 4. What's next?
 
 Now the force-indentation curve processing is finished. The next step is to fit a material model to the curve - like the [Hertz model](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Hertz-Fit-model) - to the force-indentation curve to determine sample properties like the Young's modulus.
 
 All of this (corrections and Hertz model fitting) can be done with our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application.
 
-## References
+## 5. References
 
 <table>
   <tr>
