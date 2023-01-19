@@ -1,11 +1,12 @@
 ## Table of Content
-* [Detailed Instructions](#detailed-instructions)
-* [Starting the CANTER Processing Toolbox](#starting-the-canter-processing-tool)
-* [Updating the CANTER Processing Toolbox](#updating-the-canter-processing-tool)
+
+1. [Detailed Instructions](#1-detailed-instructions)
+2. [Starting the CANTER Processing Toolbox](#2-starting-the-canter-processing-tool)
+3. [Updating the CANTER Processing Toolbox](#3-updating-the-canter-processing-tool)
 
 ---
 
-## Detailed Instructions
+## 1. Detailed Instructions
 
 1. First, download the latest release of the master branch. You can do this by either clicking on *Code* (green button in the top right corner)<br>
 and select *Download ZIP* or by clicking on the latest release in the right sidebar and select *download code (zip)* under *Assets*.
@@ -25,7 +26,7 @@ In the *Set Path* window, click on *Add with Subfolders...* and select the folde
 
 ---
 
-## Starting the CANTER Processing Toolbox
+## 2. Starting the CANTER Processing Toolbox
 
 You can start the *CANTER Processing Toolbox* by either:
 1. double-clicking on the *CANTER_Processing_Tool.mlapp* file located in the program folder.
@@ -34,7 +35,7 @@ You can start the *CANTER Processing Toolbox* by either:
 
 ---
 
-## Updating the CANTER Processing Toolbox
+## 3. Updating the CANTER Processing Toolbox
 
 * When a newer version is available, you can simply download all files from the repository's master branch again and replace them in the local program folder.<br>**You can check which version you have currently installed by clicking on _About_ in the menu bar of the application selection window!**
 
