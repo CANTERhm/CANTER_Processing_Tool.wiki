@@ -1,13 +1,13 @@
 
 The Hertz model is a model derived by Heinrich Hertz in 1881 for the penetration of two spheres with different Young's moduli [1]. Later, the model was modified for the penetration of an **infinite linear elastic half-space** by different **rigid punch** shapes by Sneddon [2]. The punch shapes Sneddon derived a relation between force and indentation depth were
-* [Flat cylinder](#flat-cylinder)
-* [Conical punch](#conical-punch)
-* [Parabolic punch](#parabolic-punch)
-* [Spherical punch](#spherical-punch)
+1. [Flat cylinder](#1-flat-cylinder)
+2. [Conical punch](#2-conical-punch)
+3. [Parabolic punch](#3-parabolic-punch)
+4. [Spherical punch](#4-spherical-punch)
 
-Later, formulas for a [quadratic pyramid](#quadratic-pyramid) as the punch were derived. The two most common relations for the quadratic pyramid are
-* [Model of Bilodeau](#model-of-bilodeau) [3]
-* [Model of Rico et al.](#model-of-rico-et-al) [4]
+Later, formulas for a [quadratic pyramid](#quadratic-pyramid) as the punch were derived. The two most common relations for the quadratic pyramid are<br>
+&nbsp;&nbsp;&nbsp;&nbsp;5.1. [Model of Bilodeau](#51-model-of-bilodeau) [3]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;5.2. [Model of Rico et al.](#52-model-of-rico-et-al) [4]<br>
 
 They only differ by the constant factor origin from different approaches of the model derivation.<br>
 **In our Software, we use the model of Rico et al.**
@@ -15,7 +15,7 @@ They only differ by the constant factor origin from different approaches of the 
 
 The corresponding formulas are as follows
 
-## Flat cylinder
+## 1. Flat cylinder
 
 $$ F\left(d\right)=\frac{2\cdot E}{\left(1-\nu^2\right)}\cdot R\cdot d $$
 
@@ -23,7 +23,7 @@ Here, _E_ is the Young's modulus of the penetrated linear elastic infinite half-
 <br>
 _Note_: In a linear elastic material, the force increases linearly with indentation depth. The contact area between the flat cylinder and the half-space is constant during indentation. In summary, this results in a linear relation for the force in the case of a flat cylindrical punch. 
 
-## Conical punch
+## 2. Conical punch
 
 $$ F\left(d\right)=\frac{E}{\left(1-\nu^2\right)}\cdot \frac{2\cdot\tan\left(\alpha\right)}{\pi}\cdot d^2 $$
 
@@ -31,7 +31,7 @@ Here, _E_ is the Young's modulus of the penetrated linear elastic infinite half-
 <br>
 _Note_: In a linear elastic material, the force increases linearly with indentation depth. The contact area between the conical punch and the half-space increases linearly with indentation depth as well. In summary, this results in a quadratic increase of the force in dependency on the indentation depth for a conical punch.
 
-## Parabolic punch
+## 3. Parabolic punch
 
 $$ F\left(d\right)=\frac{E}{\left(1-\nu^2\right)}\cdot \frac{4}{3}\cdot\sqrt{R}\cdot d^{3/2} $$
 
@@ -39,7 +39,7 @@ Here, _E_ is the Young's modulus of the penetrated linear elastic infinite half-
 <br>
 _Note_: In a linear elastic material, the force increases linearly with indentation depth. The contact area between the parabolic punch and the half-space increases with the square root. In summary, this results in a §/2 power relation of the force and the indentation depth for a parabolic punch.
 
-## Spherical punch
+## 4. Spherical punch
 
 $$ F\left(d\right)=\frac{E}{\left(1-\nu^2\right)}\cdot \left[\frac{a^2+R^2}{2}\cdot\ln\left(\frac{R+a}{R-a}\right)-a\cdot R\right] $$
 
@@ -49,16 +49,16 @@ _Note_: For a spherical punch, only the relation between the force _F_ and the r
 
 $$ d=\frac{a}{2}\cdot\ln\left(\frac{R+a}{R-a}\right) $$
 
-## Quadratic pyramid
+## 5. Quadratic pyramid
 In the following models, _E_ is the Young's modulus of the penetrated linear elastic infinite half-space, the greek letter _nu_ is Poisson's ratio of the half-space, _d_ is the indentation depth of the punch into the half-space, and _F_ is the resulting force.
 
-### Model of Bilodeau
+### 5.1. Model of Bilodeau
 
 $$ F\left(d\right)=0.7453\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha\right)\cdot d^2 $$
 
 Here, the angle _alpha_ is the **half opening angle to a face** of the quadratic pyramidal punch!
 
-### Model of Rico et al.
+### 5.2. Model of Rico et al.
 
 $$ F\left(d\right)=\frac{1}{2}\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha\right)\cdot d^2 $$
 
@@ -66,7 +66,8 @@ Here, the angle _alpha_ is the **half opening angle to an edge** of the quadrati
 
 
 ***
-## References
+
+## 6. References
 1. H. Hertz, Über die Berührung fester elastischer Körper, _Journal für die reine und angewandte Mathematik_, 156-171 (**1881**).
 2. I.N. Sneddon, The Relation Between Load and Penetration in Axisymmetric Boussinesq Problem for a Punch of Arbitrary Profile, _Int. J. Engng Sci._, 3, 47-57 (**1965**).
 3. G.G. Biloeau, Regular Pyramid Punch Problem, _Journal of Applied Mechanics_, 59, 519-523 (**1992**).
