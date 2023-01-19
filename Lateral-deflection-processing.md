@@ -5,20 +5,23 @@ This software was developed and used to determine the lateral rupture forces in:
 > Tanja D. Becke, Stefan Ness, Benedikt K. Kaufmann, Bastian Hartmann, Arndt F. Schilling, Stefanie Sudhop, Markus Hilleringmann, and Hauke Clausen-Schaumann, **Pilus-1 Backbone Protein RrgB of Streptococcus pneumoniae Binds Collagen I in a Force-Dependent Way**, <i>ACS Nano</i> 2019 13 (6), 7155-7165.<br>DOI: [10.1021/acsnano.9b02587](https://doi.org/10.1021/acsnano.9b02587)
 
 ***
+
 ## Table of content
-* [Convert to .xyz file](#convert-to-xyz-file)
-* [Load file](#load-file)
-* [GUI elements and controls](#gui-elements-and-controls)
-  * [The menu bar](#menu-bar)
-  * [The lateral force image](#lateral-force-image)
-  * [The plot of the current image line](#plot-of-the-current-image-line)
-  * [The control panel](#control-panel)
-  * [The peak table](#peak-table)
-* [Data processing](#data-processing)
-* [Results file](#results-file)
+
+1. [Convert to .xyz file](#1-convert-to-xyz-file)<br>
+2. [Load file](#2-load-file)<br>
+3. [GUI elements and controls](#3-gui-elements-and-controls)<br>
+   3.1. [The menu bar](#31-menu-bar)<br>
+   3.2. [The lateral force image](#32-lateral-force-image)<br>
+   3.3. [The plot of the current image line](#33-plot-of-the-current-image-line)<br>
+   3.4. [The control panel](#34-control-panel)<br>
+   3.5. [The peak table](#35-peak-table)<br>
+4. [Data processing](#4-data-processing)<br>
+5. [Results file](#5-results-file)<br>
 
 ***
-### Convert to .xyz file
+
+## 1. Convert to .xyz file
 
 First, you need to convert your lateral force image into the .xyz file format with [Gwyddion](http://gwyddion.net/).<br>
 Any corrections like baseline correction or subtraction of the polynomial background should be done forehand in the data processing software of your AFM manufacturer. For .jpk files, this is the JPK Data Processing software.<br>
@@ -41,7 +44,7 @@ When the software is started, the following GUI shows up
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/initial_GUI_nothing_loaded.png)
 
-### Load file
+## 2. Load file
 
 The first thing to do now is to click on **Load file**, which is the first item in the menu bar. After clicking on that button you will face a select file dialog box where you choose the .xyz file you want to open.<br>
 
@@ -53,7 +56,7 @@ The second window (window b) in the figure above) asks you about the pixel numbe
 
 ***
 
-### GUI elements and controls
+## 3. GUI elements and controls
 
 When the .xyz file is loaded successfully, the GUI looks similar to the following figure
 
@@ -68,7 +71,7 @@ The main GUI components are:
 <br>
 <br>
 
-#### Menu bar
+### 3.1. Menu bar
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/menu_bar.png)
 
@@ -88,21 +91,21 @@ This button opens a PDF file with a short manual for the software.<br>
 * **Exit**<br>
 By clicking this button you can close the whole program. If an image is loaded a popup window will appear that asks you if you really want to close the GUI.
 
-#### Lateral force image
+### 3.2. Lateral force image
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/lateral_force_image.png)
 
 This depicts the current loaded and processed lateral deflection image. The blue line in the image highlights the current line which is displayed in the line plot at the bottom of the GUI.<br>
 If you want to adjust the displayed colormap, you can adjust the **Colorbar multiplier** in the [Control panel](#control-panel).
 
-#### Plot of the current image line
+### 3.3. Plot of the current image line
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/current_line_plot.png)
 
 This plot displays the currently processed scan line of the lateral deflection image. The dimension of the x-axis is the same as the image x-axis and plotted in µm. The y-axis shows the lateral deflection in mV (z-axis of the image). In the legend of the line plot, you can see the current line number and the corresponding y-coordinate of this line in the lateral deflection image.<br><br>Peaks that are detected in the current line are highlighted by a blue triangle and the corresponding peak number.<br>The peak number is important for the identification of this peak in the [peak table](#peak-table).<br>When too many peaks are detected which are rather a noise than due to a rupture event, you can increase the **peak prominence factor** in the [control panel](#control-panel).
 
 
-#### Control panel
+### 3.4. Control panel
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/control_panel_parameters.png)
 
@@ -127,7 +130,7 @@ _max = cbar_middle + cbar_range_<br><br>
 This factor controls how prominent a peak must be, compared to the noise level of the line, to be detected as a peak.<br>
 For further information look [here](https://de.mathworks.com/help/signal/ref/findpeaks.html#buhd30k).<br>
 
-#### Peak table
+### 3.5. Peak table
 
 ![Image was not found!!](https://github.com/CANTERhm/Wiki_images/blob/master/Lateral_deflection_processing/peak_table.png)
 
@@ -138,7 +141,7 @@ When you are done with the current line, you can click on **Next Line** to go to
 
 ***
 
-### Data processing
+## 4. Data processing
 
 The general data processing procedure is:
 1. Load the .xyz file of the lateral deflection image. ([Load file](#load-file))
@@ -148,7 +151,7 @@ The general data processing procedure is:
 
 ***
 
-### Results file
+## 5. Results file
 
 The results file contains the peak results as tab-separated values (.tsv-file). The results file contains the following exemplary information:<br>
 
