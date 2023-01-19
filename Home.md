@@ -29,7 +29,7 @@ Otherwise, you can use the right-handed Sidebar to navigate to any topic you are
 ### License contribution:
 
      CANTER Processing Toolbox: A tool for the data processing of force-indentation curves and more ...
-     Copyright (C) 2018-2023 Bastian Hartmann and Lutz Fleischhauer
+     Copyright (C) since 2018 Bastian Hartmann and Lutz Fleischhauer
  
      This program is free software: you can redistribute it and/or modify
      it under the terms of the GNU General Public License as published by
