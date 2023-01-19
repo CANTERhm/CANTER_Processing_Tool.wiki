@@ -74,6 +74,8 @@ Finally, to start the loading procedure, click on the <kbd>Submit</kbd> button.
 
 ## 4. Map Channels
 
+After loading the force-map data, different map channels can be displayed in the two axes on the left of the <abbr title="User Interface">UI</abbr> (see [GUI Element &#x2460;](#2-gui-elements)).
+
 > To be continued ...
 
 ### 4.1 JPK Force Maps
