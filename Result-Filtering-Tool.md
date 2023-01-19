@@ -2,7 +2,7 @@
 ***
 ## Table of content
 
-1. [Introduction](#introdcution)<br>
+1. [Introduction](#1-introdcution)<br>
 2. [GUI Elements](#gui-elements)<br>
 3. [Load Data](#load-data)<br>
 4. [Map Channels](#map-channels)<br>
@@ -20,7 +20,7 @@
 ***
 
 
-## Introduction
+## 1. Introduction
 
 > To be continued ...
 
