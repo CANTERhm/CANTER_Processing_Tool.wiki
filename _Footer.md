@@ -1,1 +1,1 @@
-CANTER Processing Toolbox: Copyright (C) 2018-2023  Bastian Hartmann and Lutz Fleischhauer
+CANTER Processing Toolbox: Copyright (C) since 2018  Bastian Hartmann and Lutz Fleischhauer
