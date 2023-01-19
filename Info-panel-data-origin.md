@@ -1,12 +1,12 @@
 ***
 ## Table of Content
 
-1. [Data for jpk-force-map files](#data-for-jpk-force-map-files)
+1. [Data for jpk-force-map files](#1-data-for-jpk-force-map-files)
 2. ...
 
 ***
 
-### Data for jpk-force-map files
+## 1. Data for jpk-force-map files
 
 File origin: the hierarchical highest *header.properties* text file in the force-map zip folder
 
