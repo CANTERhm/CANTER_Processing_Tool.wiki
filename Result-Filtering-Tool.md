@@ -2,74 +2,108 @@
 ***
 ## Table of content
 
-1. [Introduction](#1-introdcution)<br>
-2. [GUI Elements](#gui-elements)<br>
-3. [Load Data](#load-data)<br>
-4. [Map Channels](#map-channels)<br>
-   * [JPK Force Maps](#jpk-force-maps)<br>
-   * [MFP-3D Force Maps](#mpf-3d-force-maps)<br>
-5. [Histogram Plotting](#histogram-plotting)<br>
-   * [Histogram Axes](#histogram-axes)<br>
-   * [Histogram Options](#histogram-options)<br>
-6. [Manipulation Flow](#manipulation-flow)<br>
-   * [Histogram Filtering](#histogram-filtering)<br>
-   * [Image Filtering](#image-filtering)<br>
-7. [Save Filtered Data](#save-filtered-data)<br>
-
+1. [Introduction](#1-introduction)<br>
+2. [GUI Elements](#2-gui-elements)<br>
+3. [Load Data](#3-load-data)<br>
+4. [Map Channels](#4-map-channels)<br>
+   4.1 [JPK Force Maps](#41-jpk-force-maps)<br>
+   4.2 [MFP-3D Force Maps](#42-mfp-3d-force-maps)<br>
+5. [Histogram Plotting](#5-histogram-plotting)<br>
+   5.1 [Histogram Axes](#51-histogram-axes)<br>
+   5.2 [Histogram Options](#52-histogram-options)<br>
+6. [Manipulation Flow](#6-manipulation-flow)<br>
+   6.1 [Histogram Filtering](#61-histogram-filtering)<br>
+   6.2 [Image Filtering](#62-image-filtering)<br>
+7. [Save Filtered Data](#7-save-filtered-data)<br>
 
 ***
 
 
 ## 1. Introduction
 
-> To be continued ...
+Our **Result Filtering Tool** enables advanced filtering of the force map results generated using our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application.
 
-## GUI Elements
+In this tool, two different filter logics are implemented:
+1. A visual filter to identify the origin of specific histogram data from the force map ([Histogram Filtering](#61-histogram-filtering)).
+2. A spatial filtering of the force map, which only displays results in the histogram originating from defined map areas ([Image Filtering](#62-image-filtering)).
+
+## 2. GUI Elements
 
 <img alt="GUI elements of the 'Result Filtering Tool'" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/GUI_element.png">
 
+<br>The main GUI elements are:
+* &#x2460; Axes to display different [Map Channels](#4-map-channels).
+* &#x2461; Button to change the [Manipulation Flow](#6-manipulation-flow) - meaning to switch between [Histogram Filtering](#61-histogram-filtering) and [Image Filtering](#62-image-filtering).
+* &#x2462; Panel to set and adjust filter properties of the currently used filter type (see [Histogram Filtering](#61-histogram-filtering) and [Image Filtering](#62-image-filtering)).
+* &#x2463; Axes to plot the full or filtered result data ([Histogram Axes](#51-histogram-axes)).
+* &#x2464; Options to change and adjust the plotting of the results in the histogram axes ([Histogram Options](#52-histogram-options)).
+
+## 3. Load Data
+
+The first step is to load the force map and the corresponding result file.
+
+Therefore, click on the <kbd>Open</kbd> button in the menu bar located in the top left of the user interface. This brings up a loading window. First, you can select the tab of the force map type you want to load.<br>
+At the moment you only have the choice between two options:
+* JPK Maps
+* MFP-3D Maps
+
+The corresponding loading windows are shown below.
+
+<table>
+  <tr>
+    <th>JPK Maps</th>
+    <th>MFP-3D Maps</th>
+  <tr>
+  <tr>
+    <td><img alt="Loading window for JPK Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_JPK.png"></td>
+    <td><img alt="Loading window for MFP-3D Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_MFP.png"></td>
+  </tr>
+</table
+
+The third tab **.bhlf File** is currently not functional. But it will probably be added in a future release to offer an easier and faster way of loading the force-map results (the result data & the force-map channels) with one file.<br><br>
+
+In both tabs, you can select the <abbr title="tab-separated values">tsv</abbr> files containing the force curve analysis results obtained using our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application, by clicking on the first <kbd>Set</kbd> button. Subsequently, you can select the map file(s) corresponding to the selected <abbr title="tab-separated values">tsv</abbr> file with a click on the second <kbd>Set</kbd> button.<br> 
+If you are in the **JPK Maps** tab, you have to select the corresponding [JPK-Force-Map](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype) file.<br>
+For **MFP-3D Maps**, select the folder containing the corresponding [IBW](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type) files of the force map.
+
+Finally, to start the loading procedure, click on the <kbd>Submit</kbd> button.
+
+## 4. Map Channels
+
 > To be continued ...
 
-## Load Data
+### 4.1 JPK Force Maps
 
 > To be continued ...
 
-## Map Channels
+### 4.2 MFP-3D Force Maps
 
 > To be continued ...
 
-### JPK Force Maps
+## 5. Histogram Plotting
 
 > To be continued ...
 
-### MFP-3D Force Maps
+### 5.1 Histogram Axes
 
 > To be continued ...
 
-## Histogram Plotting
+### 5.2 Histogram Options
 
 > To be continued ...
 
-### Histogram Axes
+## 6. Manipulation Flow
 
 > To be continued ...
 
-### Histogram Options
+### 6.1 Histogram Filtering
 
 > To be continued ...
 
-## Manipulation Flow
+### 6.2 Image Filtering
 
 > To be continued ...
 
-### Histogram Filtering
-
-> To be continued ...
-
-### Image Filtering
-
-> To be continued ...
-
-## Save Filtered Data
+## 7. Save Filtered Data
 
 > To be continued ...
