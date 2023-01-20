@@ -74,15 +74,29 @@ Finally, to start the loading procedure, click on the <kbd>Submit</kbd> button.
 
 ## 4. Map Channels
 
-After loading the force-map data, different map channels can be displayed in the two axes on the left of the <abbr title="User Interface">UI</abbr> (see [GUI Element &#x2460;](#2-gui-elements)).
+After loading the force-map data, different map channels can be displayed in the two axes on the left of the <abbr title="User Interface">UI</abbr> (see [GUI Element &#x2460;](#2-gui-elements)). The displayed channel can be changed with the drop-down menu above the corresponding axes.
 
-> To be continued ...
+Depending on the loaded map type ([JPK Force Map](#41-jpk-force-maps) or [MFP-3D Force Map](#42-mfp-3d-force-maps)), different channels are available.
 
 ### 4.1 JPK Force Maps
 
-> To be continued ...
+After loading a JPK force map, usually, the following channels are available from the JPK-Force-Map file:
+
+* slope
+* adhesion
+* height
+* vDeflection
+
+Additionally, the data columns of the loaded TSV result file are available as channels. If the map was analyzed using our **Force Curve Analysis** application these channels are:
+
+* EModul
+* rsquare_fit
 
 ### 4.2 MFP-3D Force Maps
+
+After loading an MFP-3D map, usually, the following channels are available derived from the IBW files:
+
+* 
 
 > To be continued ...
 
