@@ -106,7 +106,9 @@ Additionally, the data columns of the loaded TSV result file are available as ch
 
 ## 5. Histogram Plotting
 
-> To be continued ...
+After loading a TSV result file, the numeric data columns of the file are available for plotting as a histogram in the [histogram axes](#51-histogram-axes). If the column *EModul* is present in the result file, this column will be displayed after the loading. Otherwise, the first numeric column is plotted.
+
+For customizing the histogram appearance, selecting a fit function, and adding an annotation, there are several options available underneath the histogram plot in the [histogram options](#52-histogram-options) panel.
 
 ### 5.1 Histogram Axes
 
