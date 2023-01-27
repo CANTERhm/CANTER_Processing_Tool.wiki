@@ -130,7 +130,7 @@ Several options to customize the histogram plotting and fitting are available. F
 
 ### 5.2 Histogram Options
 
-<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png"><br><br>
+<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png" width="450"><br><br>
 
 
 #### 5.2.1 Color
