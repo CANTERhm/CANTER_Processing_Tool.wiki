@@ -122,11 +122,16 @@ For customizing the histogram appearance, selecting a fit function, and adding a
 
 The axes for plotting the result file data as a histogram are located in the middle of the left UI side (see [GUI Element &#x2463;](#2-gui-elements)). After loading the result data, the default histogram looks as shown in the figure below.
 
-<img alt="Exemplary default histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram1_default.png">
+<img alt="Exemplary default histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram1_default.png"><br><br>
+
+By default, the channel *EModul* (if contained in the result file) is plotted. The range is set to the minimum and maximum values of the data set. The default number of bins is 50 and a bimodal distribution is fitted on the histogram.
+
+Several options to customize the histogram plotting and fitting are available. For more information see the next section [Histogram Options](#52-histogram-options).
 
 ### 5.2 Histogram Options
 
-<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png">
+<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png"><br><br>
+
 
 #### 5.2.1 Color
 
