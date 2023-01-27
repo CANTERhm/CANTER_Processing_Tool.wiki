@@ -11,6 +11,14 @@
 5. [Histogram Plotting](#5-histogram-plotting)<br>
    5.1 [Histogram Axes](#51-histogram-axes)<br>
    5.2 [Histogram Options](#52-histogram-options)<br>
+$\quad \\,$ 5.2.1 [Color](#521-color)<br>
+$\quad \\,$ 5.2.2 [Data channel](#522-data-channel)<br>
+$\quad \\,$ 5.2.3 [Plot range](#523-plot-range)<br>
+$\quad \\,$ 5.2.4 [Number of bins](#524-number-of-bins)<br>
+$\quad \\,$ 5.2.5 [Fit type](#525-fit-type)<br>
+$\quad \\,$ 5.2.6 [Show single Gaussians](#526-show-single-gaussians)<br>
+$\quad \\,$ 5.2.7 [Show initial guess](#527-show-initial-guess)<br>
+$\quad \\,$ 5.2.8 [Add Annotation](#528-add-annotation)<br>
 6. [Manipulation Flow](#6-manipulation-flow)<br>
    6.1 [Histogram Filtering](#61-histogram-filtering)<br>
    6.2 [Image Filtering](#62-image-filtering)<br>
@@ -112,9 +120,43 @@ For customizing the histogram appearance, selecting a fit function, and adding a
 
 ### 5.1 Histogram Axes
 
-> To be continued ...
+The axes for plotting the result file data as a histogram are located in the middle of the left UI side (see [GUI Element &#x2463;](#2-gui-elements)). After loading the result data, the default histogram looks as shown in the figure below.
+
+<img alt="Exemplary default histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram1_default.png">
 
 ### 5.2 Histogram Options
+
+<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png">
+
+#### 5.2.1 Color
+
+> To be continued ...
+
+#### 5.2.2 Data channel
+
+> To be continued ...
+
+#### 5.2.3 Plot range
+
+> To be continued ...
+
+#### 5.2.4 Number of bins
+
+> To be continued ...
+
+#### 5.2.5 Fit type
+
+> To be continued ...
+
+#### 5.2.6 Show single Gaussians
+
+> To be continued ...
+
+#### 5.2.7 Show initial guess
+
+> To be continued ...
+
+#### 5.2.8 Add Annotation
 
 > To be continued ...
 
