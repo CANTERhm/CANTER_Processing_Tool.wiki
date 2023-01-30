@@ -152,8 +152,18 @@ Several options to customize the histogram plotting and fitting are available. F
 The panel below the [histogram axes](#51-histogram-axes) allows various customization options for the histogram plotting and fitting. The whole panel is shown below.
 
 <figure>
-<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png" width="450"><br>
+<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png" width="450" usemap="#optionsMap"><br>
 <figcaption><i>Overview of the available histogram custimization options.</i></figcaption>
+<map name="optionsMap">
+  <area shape="rect" coords="0,0,450,28" alt="Color option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#521-color">
+  <area shape="rect" coords="0,29,450,56" alt="Data channel option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#522-data-channel">
+  <area shape="rect" coords="0,57,450,84" alt="Plot range option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#523-plot-range">
+  <area shape="rect" coords="0,85,450,112" alt="Bin number option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit##524-number-of-bins">
+  <area shape="rect" coords="0,113,450,154" alt="Fit type option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#525-fit-type">
+  <area shape="rect" coords="0,155,450,182" alt="Show single gauss option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#526-show-single-gaussians">
+  <area shape="rect" coords="0,183,450,210" alt="Show initial guess option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#527-show-initial-guess">
+  <area shape="rect" coords="0,211,450,238" alt="Add annotation option" href="https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Result-Filtering-Tool/_edit#528-add-annotation">
+</map>
 </figure><br><br>
 
 In the following sections, the options are explained in detail.
@@ -196,7 +206,7 @@ The default color of the histogram is blue. To change the color, click on the co
       <figcaption><i>Selection dialog for a custom color.</i></figcaption>
     </td>
   </tr>
-</table><br><br>
+</table><br>
 
 As direct options the four colors:
 * blue
