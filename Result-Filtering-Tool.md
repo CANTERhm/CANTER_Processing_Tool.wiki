@@ -37,9 +37,12 @@ In this tool, two different filter logics are implemented:
 
 ## 2. GUI Elements
 
-<img alt="GUI elements of the 'Result Filtering Tool'" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/GUI_element.png">
+<figure>
+<img alt="GUI elements of the 'Result Filtering Tool'" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/GUI_element.png"><br>
+<figcaption s><i>Default GUI of the <b>Result Filtering Tool</b> with the GUI elements numbered from &#x2460; to &#x2464;</i></figcaption>
+</figure><br><br>
 
-<br>The main GUI elements are:
+The main GUI elements are:
 * &#x2460; Axes to display different [Map Channels](#4-map-channels).
 * &#x2461; Button to change the [Manipulation Flow](#6-manipulation-flow) - meaning to switch between [Histogram Filtering](#61-histogram-filtering) and [Image Filtering](#62-image-filtering).
 * &#x2462; Panel to set and adjust filter properties of the currently used filter type (see [Histogram Filtering](#61-histogram-filtering) and [Image Filtering](#62-image-filtering)).
@@ -52,7 +55,10 @@ The first step is to load the force map and the corresponding result file.
 
 Therefore, click on the <kbd>Open</kbd> button in the menu bar located in the top left of the user interface. 
 
-<img alt="OPen button of the menu bar." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Menu_bar_open_button.png">
+<figure>
+<img alt="Open button of the menu bar." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Menu_bar_open_button.png"><br>
+<figcaption><i>Open button of the menu bar.</i></figcaption>
+</figure><br><br>
 
 This brings up a loading window. First, you can select the tab of the force map type you want to load.<br>
 At the moment you only have the choice between two options:
@@ -67,10 +73,20 @@ The corresponding loading windows are shown below.
     <th>MFP-3D Maps</th>
   <tr>
   <tr>
-    <td><img alt="Loading window for JPK Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_JPK.png"></td>
-    <td><img alt="Loading window for MFP-3D Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_MFP.png"></td>
+    <td>
+      <figure>
+      <img alt="Loading window for JPK Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_JPK.png"><br>
+      <figcaption><i>Loading window for JPK force map results.</i></figcaption>
+      </figure>
+    </td>
+    <td>
+      <figure>
+      <img alt="Loading window for MFP-3D Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_MFP.png"><br>
+      <figcaption><i>Loading window for MFP-3D force map results.</i></figcaption>
+      </figure>
+    </td>
   </tr>
-</table
+</table><br>
 
 The third tab **.bhlf File** is currently not functional. But it will probably be added in a future release to offer an easier and faster way of loading the force-map results (the result data & the force-map channels) with one file.<br><br>
 
@@ -122,7 +138,10 @@ For customizing the histogram appearance, selecting a fit function, and adding a
 
 The axes for plotting the result file data as a histogram are located in the middle of the left UI side (see [GUI Element &#x2463;](#2-gui-elements)). After loading the result data, the default histogram looks as shown in the figure below.
 
-<img alt="Exemplary default histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram1_default.png"><br><br>
+<figure>
+<img alt="Exemplary default histogram." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram1_default.png"><br>
+<figcaption><i>Histogram axes with exemplary loaded data.</i></figcaption>
+</figure><br><br>
 
 By default, the channel *EModul* (if contained in the result file) is plotted. The range is set to the minimum and maximum values of the data set (in this example $\sim 7.9e5$ and $\sim 1.9e6$). The default number of bins is $50$ and a bimodal distribution is fitted on the histogram.
 
@@ -130,12 +149,76 @@ Several options to customize the histogram plotting and fitting are available. F
 
 ### 5.2 Histogram Options
 
-<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png" width="450"><br><br>
+The panel below the [histogram axes](#51-histogram-axes) allows various customization options for the histogram plotting and fitting. The whole panel is shown below.
 
+<figure>
+<img alt="Overview of the available histogram options." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/All_Histogram_Options.png" width="450"><br>
+<figcaption><i>Overview of the available histogram custimization options.</i></figcaption>
+</figure><br><br>
+
+In the following sections, the options are explained in detail.
 
 #### 5.2.1 Color
 
-> To be continued ...
+The default color of the histogram is blue. To change the color, click on the color drop-down menu. The available options can be seen in the figure below (see figure A).
+
+<table>
+  <tr>
+    <th>A</th>
+    <th>B</th>
+    <th>C</th>
+  </tr>
+  <tr>
+    <td>
+      <figure>
+      <img alt="Color drop-down menu figure" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram_Options_Color_Selection.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+      <img alt="Standard color selection figure" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Color_selection_Standard_Colors.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+      <img alt="Custom color selection figure" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Color_selection_Custom_Colors.png">
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption><i>Available options of the color drop-down menu.</i></figcaption>
+    </td>
+    <td>
+      <figcaption><i>Selection dialog for a standard color.</i></figcaption>
+    </td>
+    <td>
+      <figcaption><i>Selection dialog for a custom color.</i></figcaption>
+    </td>
+  </tr>
+</table><br><br>
+
+As direct options the four colors:
+* blue
+* red
+* yellow
+* green
+are available in the color drop-down menu.
+
+When the option **custom** is selected, a color-selection dialog is opened with much more color options. By default, the dialog tab for the standard colors is opened (see figure B above). Here, a color can be selected and applied by clicking on the <kbd>OK</kbd> button.
+
+With a click on the custom color tab (top right corner of the color-selection dialog), the dialog window shown in figure C above is displayed. Here, the color can freely be selected using the color-gradient selection. Alternatively, the color can be defined by entering the corresponding values for <abbr title="Red">R</abbr>, <abbr title="Green">G</abbr>, and <abbr title="Blue">B</abbr> in the MATLAB notation (values between 0 and 1). Additional options for entering the RBG values can be selected with the drop-down menu in the middle of the window. The available options are:
+* RGB [0-1] (default)
+* RGB [0-255]
+* [Hex](https://en.wikipedia.org/wiki/Web_colors#Hex_triplet)
+* [HSV](https://en.wikipedia.org/wiki/HSL_and_HSV)
+
+Thus, any desired color can be specified using the custom option. In the example shown below, the default color **red** was selected from the color drop-down menu.
+
+<figure>
+<img alt="Histogram red figure" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram2_color_changed.png"><br>
+<figcaption><i>Exemplary histogram with color changed to red using the color drop-down menu.</i></figcaption>
+</figure><br><br>
 
 #### 5.2.2 Data channel
 
