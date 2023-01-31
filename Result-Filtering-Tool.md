@@ -303,7 +303,32 @@ Which distribution is chosen depends on the composition of the probed sample (on
 
 #### 5.2.6 Show single Gaussians
 
-> To be continued ...
+Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear combination of two normal distributions, it can be helpful to visualize these. When this option is turned on, the two single Gaussian distributions are shown as black dashed lines. Wheather the single distributions are shown or not has no effect on the fitting results. In the figure below, an exemplary histogram with a fitted bimodal distribution is shown with (A) and without (B) the single Gaussian distributions.
+
+<table>
+  <tr>
+    <th>A</th>
+    <th>B</th>
+  </tr>
+  <tr>
+    <td>
+      <img alt="Show single Gaussians turned on" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram5_bihertz_with_annotation.png" />
+  </td>
+  <td>
+    <img lat="Show single Gaussians turned off" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram7_bihertz_no_single_dists.png" />
+  </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption><i>Exemplary histogram with a fitted bimodal distribution and with the visualization of the single Gaussian distributions.</i></figcaption>
+    </td>
+    <td>
+      <figcaption><i>Exemplary histogram with a fitted bimodal distribution but without the visualization of the single Gaussian distributions.</i></figcaption>
+    </td>
+  </tr>
+</table><br>
+
+<u>Note:</u> When only a single Gaussian distribution is fitted on the histogram, this options has no effect.
 
 #### 5.2.7 Show initial guess
 
