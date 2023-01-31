@@ -236,7 +236,23 @@ The drop-down menu for the data channel defines which numeric column of the TSV 
 
 #### 5.2.3 Plot range
 
-> To be continued ...
+The values of the plot range define the minimum and maximum values of the x-axis of the histogram. After loading data, the range is set to the minimum and maximum values of the loaded dataset. In the example shown below, the minimum and maximum values of the dataset are $7.9e^5$ and $1.9e^6$. The default number of bins is $50$.
+
+<figure>
+  <img alt="Histogram with default plot range" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram1_default.png" />
+  <figcaption><i>Histogram with the default plot range after loading of the TSV file.</i></figcaption>
+</figure><br><br>
+
+The plot range $\left(x_{max}-x_{min}\right)$ together with the number of bins $\left(N\right)$ defines the width $\left(w\right)$ of a bin of the histogram:
+
+$$w=\frac{x_{max}-x_{min}}{N}$$
+
+Thus, changing the plot range has an effect on the bin width and can affect the accuracy and convergence of a model fitted on the histogram. In the figure below, the same histogram data is plotted as in the figure above. But the plot range has been set to $0.5e^5$ - $2.5e^6$. The number of bins was not changed and is therefore still $50$.
+
+<figure>
+  <img alt="Histogram with changed plot range." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram3_range_changed.png" />
+  <figcaption><i>Histogram with a user defined plot range of 0.5e<sup>5</sup> - 2.5e<sup>6</sup>$.</i></figcaption>
+</figure><br><br>
 
 #### 5.2.4 Number of bins
 
