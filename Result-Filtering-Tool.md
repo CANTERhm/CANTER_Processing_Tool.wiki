@@ -248,7 +248,7 @@ The plot range $\left(x_{max}-x_{min}\right)$ together with the number of bins $
 
 $$w=\frac{x_{max}-x_{min}}{N}$$
 
-Thus, changing the plot range has an effect on the bin width and bin counts which can affect the accuracy and convergence of a model fitted on the histogram. In the figure below, the same histogram data is plotted as in the figure above. But the plot range has been set to $0.5e^5$ - $2.5e^6$. The number of bins was not changed and is therefore still $50$.
+Thus, changing the plot range affects the bin width and bin counts which can affect the accuracy and convergence of a model fitted on the histogram. In the figure below, the same histogram data is plotted as in the figure above. But the plot range has been set to $0.5e^5$ - $2.5e^6$. The number of bins was not changed and is therefore still $50$.
 
 <figure>
   <img alt="Histogram with changed plot range." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram3_range_changed.png" />
@@ -257,7 +257,7 @@ Thus, changing the plot range has an effect on the bin width and bin counts whic
 
 #### 5.2.4 Number of bins
 
-This number controls in how many count-bins the x-axis range is divided to create the histogram. The default value is $50$ as in the example histogram shown in the previous section ([Plot range](#523-plot-range)).
+This number controls how many count-bins the x-axis range is divided to create the histogram. The default value is $50$ as in the example histogram shown in the previous section ([Plot range](#523-plot-range)).
 
 In the example below, the number of bins is set to $150$.
 
@@ -303,7 +303,7 @@ Which distribution is chosen depends on the composition of the probed sample (on
 
 #### 5.2.6 Show single Gaussians
 
-Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear combination of two normal distributions, it can be helpful to visualize these. When this option is turned on, the two single Gaussian distributions are shown as black dashed lines. Wheather the single distributions are shown or not has no effect on the fitting results. In the figure below, an exemplary histogram with a fitted bimodal distribution is shown with (A) and without (B) the single Gaussian distributions.
+Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear combination of two normal distributions, it can be helpful to visualize these. When this option is turned on, the two single Gaussian distributions are shown as black dashed lines. Whether the single distributions are shown or not does not effect the fitting results. In the figure below, an exemplary histogram with a fitted bimodal distribution is shown with (A) and without (B) the single Gaussian distributions.
 
 <table>
   <tr>
@@ -328,11 +328,16 @@ Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear com
   </tr>
 </table><br>
 
-<u>Note:</u> When only a single Gaussian distribution is fitted on the histogram, this options has no effect.
+<u>Note:</u> When only a single Gaussian distribution is fitted on the histogram, this option has no effect.
 
 #### 5.2.7 Show initial guess
 
-> To be continued ...
+When this option is activated and the start parameters of the fit are defined by the user (see [here](#529-user-defined-initial-guesses)), the function resulting from the initially guessed values is displayed as a red solid line in the histogram axes (see figure below). This is particularly useful for checking if the entered initial guesses are suitable for the histogram. In the figure below, the shown initial guess origins from the values given in the figure of the section [User defined initial guesses](#529-user-defined-initial-guesses).
+
+<figure>
+  <img alt="Histogram fit result and initial guess" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram8_bihertz_initial_guesses.png" />
+  <figcaption><i>Histogram with a visualized initial fit guess (red lines) and the corresponding fit result (black lines).</i></figcaption>
+</figure><br><br>
 
 #### 5.2.8 Add Annotation
 
