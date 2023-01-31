@@ -256,7 +256,14 @@ Thus, changing the plot range has an effect on the bin width and bin counts whic
 
 #### 5.2.4 Number of bins
 
-> To be continued ...
+This number controls in how many count-bins the x-axis range is divided to create the histogram. The default value is $50$ as in the example histogram shown in the previous section ([Plot range](#523-plot-range)).
+
+In the example below, the number of bins is set to $150$.
+
+<figure>
+  <img alt="Histgoram with 150 bins" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram4_bin-num_changed.png" />
+  <figcaption><i>Histgoram with number of bins set to 150.</i></figcaption>
+</figure><br><br>
 
 #### 5.2.5 Fit type
 
