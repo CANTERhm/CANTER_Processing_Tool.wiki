@@ -350,7 +350,7 @@ In some cases, the MATLAB fitting algorithm fails to converge correctly. Thus, t
 When **user defined** is selected, only when all necessary initial guesses are entered they are used in the fitting algorithm. As long as values are missing, the fitting algorithm still tries to calculate initial guesses automatically.
 
 <figure>
-  <img alt="Table for entering initial guesses" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram_Options_user_defined_guesses.png" />
+  <img alt="Table for entering initial guesses" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram_Options_user_defined_guesses.png" width="450" />
   <figcaption><i>Table for entering initial guesses for the fit coefficients corresponding to the selected fit type. Here, a bimodal distribution is selected as the fit type.</i></figcaption>
 </figure><br><br>
 
