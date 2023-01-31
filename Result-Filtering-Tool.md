@@ -247,7 +247,7 @@ The plot range $\left(x_{max}-x_{min}\right)$ together with the number of bins $
 
 $$w=\frac{x_{max}-x_{min}}{N}$$
 
-Thus, changing the plot range has an effect on the bin width and can affect the accuracy and convergence of a model fitted on the histogram. In the figure below, the same histogram data is plotted as in the figure above. But the plot range has been set to $0.5e^5$ - $2.5e^6$. The number of bins was not changed and is therefore still $50$.
+Thus, changing the plot range has an effect on the bin width and bin counts which can affect the accuracy and convergence of a model fitted on the histogram. In the figure below, the same histogram data is plotted as in the figure above. But the plot range has been set to $0.5e^5$ - $2.5e^6$. The number of bins was not changed and is therefore still $50$.
 
 <figure>
   <img alt="Histogram with changed plot range." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram3_range_changed.png" />
