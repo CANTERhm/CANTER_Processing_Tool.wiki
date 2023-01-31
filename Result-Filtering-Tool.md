@@ -303,7 +303,7 @@ Which distribution is chosen depends on the composition of the probed sample (on
 
 #### 5.2.6 Show single Gaussians
 
-Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear combination of two normal distributions, it can be helpful to visualize these. When this option is turned on, the two single Gaussian distributions are shown as black dashed lines. Whether the single distributions are shown or not does not effect the fitting results. In the figure below, an exemplary histogram with a fitted bimodal distribution is shown with (A) and without (B) the single Gaussian distributions.
+Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear combination of two normal distributions, it can be helpful to visualize these. When this option is turned on, the two single Gaussian distributions are shown as black dashed lines. Whether the single distributions are shown or not does not affect the fitting results. In the figure below, an exemplary histogram with a fitted bimodal distribution is shown with (A) and without (B) the single Gaussian distributions.
 
 <table>
   <tr>
@@ -332,7 +332,7 @@ Because the bimodal distribution (see [Fit type](#525-fit-type)) is a linear com
 
 #### 5.2.7 Show initial guess
 
-When this option is activated and the start parameters of the fit are defined by the user (see [here](#529-user-defined-initial-guesses)), the function resulting from the initially guessed values is displayed as a red solid line in the histogram axes (see figure below). This is particularly useful for checking if the entered initial guesses are suitable for the histogram. In the figure below, the shown initial guess origins from the values given in the figure of the section [User defined initial guesses](#529-user-defined-initial-guesses).
+When this option is activated and the start parameters of the fit are defined by the user (see [here](#529-user-defined-initial-guesses)), the function resulting from the initially guessed values is displayed as a red solid line in the histogram axes (see figure below). This is particularly useful for checking if the entered initial guesses are suitable for the histogram. In the figure below, the shown initial guess origins from the values given in the table on the bottom right of the figure.
 
 <figure>
   <img alt="Histogram fit result and initial guess" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram8_bihertz_initial_guesses.png" />
@@ -341,9 +341,11 @@ When this option is activated and the start parameters of the fit are defined by
 
 #### 5.2.8 Add Annotation
 
-> To be continued ...
+With this switch, the annotation containing the fit results in the histogram axes can be displayed or hidden. In dependency of the selected fit type - bimodal or Gaussian - the annotation indicates six or three resulting fit coefficients.
 
 #### 5.2.9 User-defined initial guesses
+
+> To be continued ...
 
 ## 6. Manipulation Flow
 
