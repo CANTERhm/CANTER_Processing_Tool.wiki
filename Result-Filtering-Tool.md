@@ -232,7 +232,7 @@ Thus, any desired color can be specified using the custom option. In the example
 
 #### 5.2.2 Data channel
 
-> To be continued ...
+The drop-down menu for the data channel defines which numeric column of the TSV result file is plotted in the histogram axes. The usually available channels depending on the force map type (JPK or MFP) are listed in the section [Map Channels](#4-map-channels). As default the channel **EModul** is plotted - if the TSV file contains this column.
 
 #### 5.2.3 Plot range
 
