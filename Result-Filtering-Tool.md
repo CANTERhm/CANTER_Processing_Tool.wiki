@@ -251,7 +251,7 @@ Thus, changing the plot range has an effect on the bin width and can affect the 
 
 <figure>
   <img alt="Histogram with changed plot range." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram3_range_changed.png" />
-  <figcaption><i>Histogram with a user defined plot range of 0.5e<sup>5</sup> - 2.5e<sup>6</sup>$.</i></figcaption>
+  <figcaption><i>Histogram with a user defined plot range of 0.5e<sup>5</sup> - 2.5e<sup>6</sup>.</i></figcaption>
 </figure><br><br>
 
 #### 5.2.4 Number of bins
