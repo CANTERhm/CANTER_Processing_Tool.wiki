@@ -385,6 +385,15 @@ The manipulation flow defines the kind of filtering that is applied. The manipul
 
 ### 6.1 Histogram Filtering
 
+The histogram filtering manipulation flow is active when the arrow button ([GUI element &#x2461;](#2-gui-elements)) is pointing from the right to the left. The arrow visualizes the logic (histogram $\rightarrow$ channel images) behind the histogram filtering. Thus, in this manipulation flow an interval is defined in the histogram and the corresponding pixels where the result values in this interval originate from are highlighted by a color mask (positive filter). Alternatively, all value origins NOT in the defined interval can be highlighted (negative filter).
+
+When this manipulation flow is active, the panel of the filter options in the top right area of the GUI ([GUI element &#x2462;](#2-gui-elements)) offers the following options. After turning the filter on with the **Filter** toggle button, the panel looks like shown in the figure below.
+
+<figure>
+  <img alt="Histogram filtering panel" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram_filtering_panel.png" /><br>
+  <figcaption><i>Panel for the histogram filtering.</i></figcaption>
+</figure><br><br>
+
 > To be continued ...
 
 ### 6.2 Image Filtering
