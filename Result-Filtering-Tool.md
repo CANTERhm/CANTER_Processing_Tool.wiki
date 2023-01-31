@@ -354,7 +354,7 @@ When **user defined** is selected, only when all necessary initial guesses are e
   <figcaption><i>Table for entering initial guesses for the fit coefficients corresponding to the selected fit type. Here, a bimodal distribution is selected as the fit type.</i></figcaption>
 </figure><br><br>
 
-For detailed information on how the fit functions look like and how you can find a suitable initial guess for each parameter, read the [gauss1 and gauss2 fits](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool#43-gauss1-and-gauss2-fits) section of the wiki page for our [Histogram Plotting Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool).
+For detailed information on how the fit functions look like and how you can find a suitable initial guess for each parameter, read the [gauss1 and gauss2 fits](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool#43-gauss1-and-gauss2-fits) section of the wiki page for our [Histogram Plotting Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool). <u>Note:</u> In the referenced wiki page, the fit functions are named **gauss1** (Gaussian distribution) and **gauss2** (bimodal distribution). Also, the parameters $E_1$ and $E_2$ are referred to as $b_1$ and $b_2$.
 
 ## 6. Manipulation Flow
 
