@@ -358,7 +358,30 @@ For detailed information on how the fit functions look like and how you can find
 
 ## 6. Manipulation Flow
 
-> To be continued ...
+The manipulation flow defines the kind of filtering that is applied. The manipulation flow is indicated by the arrow button in the middle of the GUI (see [GUI element &#x2461;](#2-gui-elements)). The manipulation flow from the right (histogram) to the left (channel images) is called [Histogram Filtering](#61-histogram-filtering) (see figure (A) below). The manipulation from the left (channel images) to the right (histogram) is called [Image Filtering](#62-image-filtering) (see figure (B) below). To switch between the manipulation flow, click on the arrow button.
+
+<table>
+  <tr>
+    <th>A</th>
+    <th>B</th>
+  </tr>
+  <tr>
+    <td>
+      <img alt="Manipulation flow: Histogram Filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Manipulation_Flow_Histogram_Filtering.png" width="280"/>
+  </td>
+  <td>
+    <img lat="Manipulation flow: Image Filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Manipulation_Flow_Image_Filtering.png" width="280"/>
+  </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption><i>Manipulation flow: Histogram Filtering.</i></figcaption>
+    </td>
+    <td>
+      <figcaption><i>Manipulation flow: Image Filtering.</i></figcaption>
+    </td>
+  </tr>
+</table><br>
 
 ### 6.1 Histogram Filtering
 
