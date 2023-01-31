@@ -345,7 +345,16 @@ With this switch, the annotation containing the fit results in the histogram axe
 
 #### 5.2.9 User-defined initial guesses
 
-> To be continued ...
+In some cases, the MATLAB fitting algorithm fails to converge correctly. Thus, the fit results are wrong and do not match the histogram data. In such situations, it can help to give estimates for the fitting coefficients. This can be done by using the **find start parameter** drop-down menu located above the parameter table (see figure below) and selecting **user defined**. By default, the fitting algorithm tries to determine initial guesses automatically. Thus, the drop-down menu indicates **auto** by default.
+
+When **user defined** is selected, only when all necessary initial guesses are entered they are used in the fitting algorithm. As long as values are missing, the fitting algorithm still tries to calculate initial guesses automatically.
+
+<figure>
+  <img alt="Table for entering initial guesses" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram_Options_user_defined_guesses.png" />
+  <figcaption><i>Table for entering initial guesses for the fit coefficients corresponding to the selected fit type. Here, a bimodal distribution is selected as the fit type.</i></figcaption>
+</figure><br><br>
+
+For detailed information on how the fit functions look like and how you can find a suitable initial guess for each parameter, read the [gauss1 and gauss2 fits](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool#43-gauss1-and-gauss2-fits) section of the wiki page for our [Histogram Plotting Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool).
 
 ## 6. Manipulation Flow
 
