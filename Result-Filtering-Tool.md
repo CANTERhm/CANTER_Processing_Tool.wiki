@@ -19,6 +19,7 @@ $\quad \\,$ 5.2.5 [Fit type](#525-fit-type)<br>
 $\quad \\,$ 5.2.6 [Show single Gaussians](#526-show-single-gaussians)<br>
 $\quad \\,$ 5.2.7 [Show initial guess](#527-show-initial-guess)<br>
 $\quad \\,$ 5.2.8 [Add Annotation](#528-add-annotation)<br>
+$\quad \\,$ 5.2.9 [User defined initial guesses](#529-user-defined-initial-guesses)<br>
 6. [Manipulation Flow](#6-manipulation-flow)<br>
    6.1 [Histogram Filtering](#61-histogram-filtering)<br>
    6.2 [Image Filtering](#62-image-filtering)<br>
@@ -267,7 +268,38 @@ In the example below, the number of bins is set to $150$.
 
 #### 5.2.5 Fit type
 
-> To be continued ...
+The fit-type radio buttons let you choose between two options (*bimodal distribution* and *Gaussian distribution*) defining which distribution is fitted on the histogram data. A bimodal distribution is fitted by default, which extracts statistics of a linear combination of two Gaussian distributions.
+
+To read more about the two available distributions, refer to the [gauss1 and gauss2 fits](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool#43-gauss1-and-gauss2-fits) section of the [Histogram Plotting Tool](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/Histogram-Plotting-Tool). Here, **gauss1** is the same as **Gaussian distribution** and **gauss2** is the **bimodal distribution**.
+
+To show the resulting fit coefficients in the histogram axes, turn on the annotation using the [Add annotation](#528-add-annotatio) switch.
+
+In the figure below, the exemplary histogram from the previous section is shown with a fitted bimodal distribution (A) and a Gaussian distribution (B). Additionally, the annotation is added to show the fit results.
+
+<table>
+  <tr>
+    <th>A</th>
+    <th>B</th>
+  </tr>
+  <tr>
+    <td>
+      <img alt="Histogram with fitted bimodal distribution" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram5_bihertz_with_annotation.png" />
+  </td>
+  <td>
+    <img lat="Histogram with fitted Gaussian distribution" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Histogram6_Gauss_with_annotation.png" />
+  </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption><i>Exemplary histogram with a fitted bimodal distribution.</i></figcaption>
+    </td>
+    <td>
+      <figcaption><i>Exemplary histogram with a fitted Gaussian distribution.</i></figcaption>
+    </td>
+  </tr>
+</table><br>
+
+Which distribution is chosen depends on the composition of the probed sample (one or two main mechanical components) and the statistical quantities you want to extract from the data.
 
 #### 5.2.6 Show single Gaussians
 
@@ -280,6 +312,8 @@ In the example below, the number of bins is set to $150$.
 #### 5.2.8 Add Annotation
 
 > To be continued ...
+
+#### 5.2.9 User-defined initial guesses
 
 ## 6. Manipulation Flow
 
