@@ -399,7 +399,7 @@ In this panel, the **filter type** can be changed (positive or negative). Furthe
 To start filtering, data has to be loaded. In the figure below an exemplary JPK force map has been loaded and the map channels **Emodul** and **height** are selected. Additionally, the **EModul** data is also plotted as a histogram.
 
 <figure>
-  <img alt="Exemplary map data for histogram filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Deactivated_Histogram_Filter.png" /><br>
+  <img alt="Exemplary map data for histogram filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Data_for_Histogram_Filter.png" /><br>
   <figcaption><i>Exemplary map data for histogram filtering.</i></figcaption>
 </figure><br><br>
 
