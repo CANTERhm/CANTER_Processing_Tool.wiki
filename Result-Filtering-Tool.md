@@ -394,7 +394,14 @@ When this manipulation flow is active, the panel of the filter options in the to
   <figcaption><i>Panel for the histogram filtering.</i></figcaption>
 </figure><br><br>
 
-> To be continued ...
+In this panel, the **filter type** can be changed (positive or negative). Furthermore, the **color** (default: green) and **transparency** (default: 0.5) of the mask highlight the origins of the marked values. The values **left edge** and **right edge** define the start and end values of the filter interval. These values can either simply be entered in the corresponding edit field or interactively defined by clicking the button <kbd>set filter edges</kbd>.
+
+To start filtering, data has to be loaded. In the figure below an exemplary JPK force map has been loaded and the map channels **Emodul** and **height** are selected. Additionally, the **EModul** data is also plotted as a histogram.
+
+<figure>
+  <img alt="Exemplary map data for histogram filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Deactivated_Histogram_Filter.png" /><br>
+  <figcaption><i>Exemplary map data for histogram filtering.</i></figcaption>
+</figure><br><br>
 
 ### 6.2 Image Filtering
 
