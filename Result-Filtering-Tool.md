@@ -24,6 +24,7 @@ $\quad \\,$ 5.2.9 [User defined initial guesses](#529-user-defined-initial-guess
    6.1 [Histogram Filtering](#61-histogram-filtering)<br>
    6.2 [Image Filtering](#62-image-filtering)<br>
 7. [Save Filtered Data](#7-save-filtered-data)<br>
+8. [Save Images](#8-save-images)<br>
 
 ***
 
@@ -446,8 +447,19 @@ Alternatively, by switching the filter type to **negative**, origins of the valu
 
 ### 6.2 Image Filtering
 
-> To be continued ...
+The image filtering manipulation flow is active when the arrow button ([GUI element &#x2461;](#2-gui-elements)) is pointing from the left to the right. The arrow visualizes the logic (channel image $\rightarrow$ histogram) behind the image filtering. Thus, in this manipulation flow a filter mask can be drawn on the top channel image. Only data values originating from map pixels highlighted by the mask are subsequently plotted in the histogram.
+
+This offers an easy way for spatial map filtering. Meaning only data from specified regions of the map are plotted. After loading data, changing the manipulation flow to image filtering, and turning the filter on, the image filtering panel ([GUI element &#x2462;](#2-gui-elements)) offers the following options.
+
+<figure>
+  <img alt="Image filtering panel" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Image_filtering_panel.png" /><br>
+  <figcaption>Options of the image filtering panel.<i></i></figcaption>
+</figure><br><br>
 
 ## 7. Save Filtered Data
+
+> To be continued ...
+
+## 8. Save Images
 
 > To be continued ...
