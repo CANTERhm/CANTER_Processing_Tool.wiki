@@ -457,6 +457,14 @@ This offers an easy way for spatial map filtering. Meaning only data from specif
   <figcaption>Options of the image filtering panel.<i></i></figcaption>
 </figure><br><br>
 
+The options **Color** and **Transparency** can be used to control the appearance of the filter masks in the channel images. The default values here are **green** (color) and $0.5$ (transparency). The **Filter geometry** drop-down menu offers the following filter masks geometries:
+
+<figure>
+  <img alt="Filter geometry dowp-down menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Filter_geometry_drop-down.png" width="400" /><br>
+  <figcaption><i>Drop-down menu to select a filter geometry.</i></figcaption>
+</figure><br><br>
+
+
 ## 7. Save Options
 
 > To be continued ...
