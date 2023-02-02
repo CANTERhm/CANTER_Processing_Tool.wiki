@@ -466,7 +466,14 @@ The options **Color** and **Transparency** can be used to control the appearance
 
 After selecting the desired geometry, the filter mask can be set with a click on the button <kbd>Add</kbd>. When you already defined a filter geometry, with the button <kbd>Substract</kbd> you can also subtract any selected geometry from it with the button <kbd>Subtract</kbd>. With the button <kbd>Reset</kbd> an already set filter mask can be removed.
 
-The figure below shows the process of setting a rectangular filter mask. After defining the mask, it still can be adjusted using the solid dots. Submitting the filter mask can be done with a double-click of the left mouse key.
+The figure below shows the process of setting a rectangular filter mask. After defining the mask, it still can be adjusted using the solid dots. 
+
+<figure>
+  <img alt="Setting rectangular filter mask." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Adding_Rectangle_Filter_geometry.png" /><br>
+  <figcaption><i>Applying a rectangular filter mask to the loaded force map data.</i></figcaption>
+</figure><br><br>
+
+Submitting the filter mask can be done with a double-click of the left mouse key. This applies the filter to the plotted histogram data. Thus, only data originating from masked map areas are now contained in the plotted histogram (compare the histogram of the above and below figure).
 
 <figure>
   <img alt="Active image filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Active_Image_Filtering.png" /><br>
