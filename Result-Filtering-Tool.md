@@ -403,6 +403,47 @@ To start filtering, data has to be loaded. In the figure below an exemplary JPK 
   <figcaption><i>Exemplary map data for histogram filtering.</i></figcaption>
 </figure><br><br>
 
+Now, the edge values of the filter interval can simply be entered in the corresponding edit files, or interactively set by clicking on the <kbd>set filter edges</kbd>. A click on this button opens an additional histogram window to select the left filter edge value. By left-clicking on the histogram, a cross marker indicates the selected x-axis value (see figure (A) below). If you want to refine the position, you can drag the marker to the desired position. To confirm the current position, double-click with the left mouse button. Proceed in the same way for the right filter value (see figure (B) below).
+
+<table>
+  <tr>
+    <th rowspan="2">A</th>
+    <td>
+      <img alt="Selection of left edge" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Select_left_filter_edge.png" width="700"/><br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption><i>Selection of the left (lower) value for the histogram filter.</i></figcaption>
+    </td>
+  </tr>
+  <tr>
+    <th rowspan="2">B</th>
+    <td>
+      <img alt="Selection of right edge" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Select_right_filter_edge.png" width="700"/><br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption><i>Selection of the left (lower) value for the histogram filter.</i></figcaption>
+    </td>
+  </tr>
+</table><br>
+
+In the example above, the left and right edges of the filter interval have been set to $1.1e^6$ and $1.2e^6$. Thus, in both displayed map channels, the origins of the values laying in this interval are highlighted (positive filter type).
+
+<figure>
+  <img alt="Positive gistogram filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Active_Histogram_Filtering.png" /><br>
+  <figcaption><i></i></figcaption>
+</figure><br><br>
+
+Alternatively, by switching the filter type to **negative**, origins of the values **NOT** laying in the defined interval are highlighted in both image channels.
+
+<figure>
+  <img alt="Positive gistogram filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Active_Histogram_Filter_negative.png" /><br>
+  <figcaption><i></i></figcaption>
+</figure><br><br>
+
 ### 6.2 Image Filtering
 
 > To be continued ...
