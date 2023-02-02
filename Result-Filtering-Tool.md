@@ -466,7 +466,8 @@ The options **Color** and **Transparency** can be used to control the appearance
 
 After selecting the desired geometry, the filter mask can be set with a click on the button <kbd>Add</kbd>. When you already defined a filter geometry, with the button <kbd>Substract</kbd> you can also subtract any selected geometry from it with the button <kbd>Subtract</kbd>. With the button <kbd>Reset</kbd> an already set filter mask can be removed.
 
-The figure below shows the process of setting a rectangular filter mask. After defining the mask, it still can be adjusted using the solid dots. 
+The figure below shows the process of setting a rectangular filter mask. After defining the mask, it still can be adjusted using the solid dots.<br>
+<u>Note:</u> The mask can only be added to the top channel image!
 
 <figure>
   <img alt="Setting rectangular filter mask." src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Adding_Rectangle_Filter_geometry.png" /><br>
