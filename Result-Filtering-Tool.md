@@ -464,6 +464,16 @@ The options **Color** and **Transparency** can be used to control the appearance
   <figcaption><i>Drop-down menu to select a filter geometry.</i></figcaption>
 </figure><br><br>
 
+After selecting the desired geometry, the filter mask can be set with a click on the button <kbd>Add</kbd>. When you already defined a filter geometry, with the button <kbd>Substract</kbd> you can also subtract any selected geometry from it with the button <kbd>Subtract</kbd>. With the button <kbd>Reset</kbd> an already set filter mask can be removed.
+
+The figure below shows the process of setting a rectangular filter mask. After defining the mask, it still can be adjusted using the solid dots. Submitting the filter mask can be done with a double-click of the left mouse key.
+
+<figure>
+  <img alt="Active image filtering" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Active_Image_Filtering.png" /><br>
+  <figcaption><i>Image filtering of the example data. With the defined filter mask, the histogram only contains results of the lower half of the force map.</i></figcaption>
+</figure><br><br>
+
+If you want to know how to save the filtered data to a new TSV file, see the section [Save Filtered Data](#71-save-filtered-data).
 
 ## 7. Save Options
 
