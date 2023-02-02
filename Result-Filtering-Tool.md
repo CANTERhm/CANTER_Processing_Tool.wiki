@@ -23,8 +23,9 @@ $\quad \\,$ 5.2.9 [User defined initial guesses](#529-user-defined-initial-guess
 6. [Manipulation Flow](#6-manipulation-flow)<br>
    6.1 [Histogram Filtering](#61-histogram-filtering)<br>
    6.2 [Image Filtering](#62-image-filtering)<br>
-7. [Save Filtered Data](#7-save-filtered-data)<br>
-8. [Save Images](#8-save-images)<br>
+7. [Save Options](#7-save-options)<br> 
+   7.1 [Save Filtered Data](#71-save-filtered-data)<br>
+   7.2 [Save Images](#72-save-images)<br>
 
 ***
 
@@ -456,10 +457,14 @@ This offers an easy way for spatial map filtering. Meaning only data from specif
   <figcaption>Options of the image filtering panel.<i></i></figcaption>
 </figure><br><br>
 
-## 7. Save Filtered Data
+## 7. Save Options
 
 > To be continued ...
 
-## 8. Save Images
+### 7.1 Save Filtered Data
+
+> To be continued ...
+
+### 7.2 Save Images
 
 > To be continued ...
