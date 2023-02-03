@@ -485,11 +485,50 @@ If you want to know how to save the filtered data to a new TSV file, see the sec
 
 ## 7. Save Options
 
-> To be continued ...
+The filtering application offers different save options for data and images. These can be found in the <kbd>Save</kbd> menu item of the menu bar.
+
+<table>
+  <tr>
+    <th>A</th>
+    <th>B</th>
+  </tr>
+  <tr>
+    <td>
+      <img alt="Save menu item" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Menu_bar_save_button.png" /><br>
+    </td>
+    <td>
+      <img alt="Full save menu options" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_Menu_Items.png" /><br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption>Open item of the menu bar.<i></i></figcaption>
+    </td>
+    <td>
+      <figcaption>All available options of the save menu.<i></i></figcaption>
+    </td>
+  </tr>
+</table><br>
+
+Alternatively, the save options available for the corresponding GUI element (Histogram axes, top channel image, and bottom channel image) can be reached by right-clicking on it.
 
 ### 7.1 Save Filtered Data
 
-> To be continued ...
+To save the data filtered using [Image Filtering](#62-image-filtering), you have to click on <kbd>Save</kbd> $\rightarrow$ <kbd>Save histogram</kbd> $\rightarrow$ <kbd>Save data</kbd>.
+
+<figure>
+  <img alt="Save data option" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_Menu_Save_data.png" /><br>
+  <figcaption><i>Option to save the filtered data.</i></figcaption>
+</figure><br><br>
+
+After selecting the <kbd>Save data</kbd> option, a list dialog (see figure below) is shown where the columns have to be selected that you want to include in the new result file. If you want to select more than one, hold the <kbd>Ctrl</kbd> key while selecting the columns. Usually, the best strategy is to include all columns in the new file. This can quickly be done by clicking the button <kbd>Select all</kbd> below the list of column names.
+
+<figure>
+  <img alt="Select results list dialog" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Select_results_dialog.png" height="500"/><br>
+  <figcaption><i>List dialog for selecting the result columns the new result file should contain.</i></figcaption>
+</figure><br><br>
+
+After selecting the columns, you can continue by clicking the <kbd>OK</kbd> button. Subsequently, you can select the location and name of the new result file in a **Save file** dialog.
 
 ### 7.2 Save Images
 
