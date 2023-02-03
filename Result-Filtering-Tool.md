@@ -531,5 +531,16 @@ After selecting the <kbd>Save data</kbd> option, a list dialog (see figure below
 After selecting the columns, you can continue by clicking the <kbd>OK</kbd> button. Subsequently, you can select the location and name of the new result file in a **Save file** dialog.
 
 ### 7.2 Save Images
+The channel images and the histogram together with applied filter masks can be saved as images. Therefore you can either right-click on the image you want to save or use the <kbd>Save</kbd> item in the menu bar. The three options are numbered in the figure below.
 
-> To be continued ...
+<figure>
+  <img alt="save image options" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_Menu_Image_Items.png" /><br>
+  <figcaption><i>Options for image saving in the save menu.</i></figcaption>
+</figure><br><br>
+
+With options &#x2460; and &#x2461;, the top or the bottom channel image can be saved. With option &#x2462; the plotted histogram can be saved. If a filter mask is applied, it will also be saved. When you click on any of these options, the corresponding axes are opened in a separate figure window (see figure below). Here, all kinds of customizations MATLAB offers are available. Finally, the figure can be saved in any desired image format by clicking on <kbd>File</kbd> $\rightarrow$ <kbd>Save As</kbd>.
+https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_top_Channel_Example.png
+<figure>
+  <img alt="Example save image" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_top_Channel_Example.png" /><br>
+  <figcaption><i>Exemplary figure window for saving an image channel. By default, in the title of the axes, the displayed force map channel is printed.</i></figcaption>
+</figure><br><br>
