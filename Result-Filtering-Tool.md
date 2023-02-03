@@ -539,8 +539,8 @@ The channel images and the histogram together with applied filter masks can be s
 </figure><br><br>
 
 With options &#x2460; and &#x2461;, the top or the bottom channel image can be saved. With option &#x2462; the plotted histogram can be saved. If a filter mask is applied, it will also be saved. When you click on any of these options, the corresponding axes are opened in a separate figure window (see figure below). Here, all kinds of customizations MATLAB offers are available. Finally, the figure can be saved in any desired image format by clicking on <kbd>File</kbd> $\rightarrow$ <kbd>Save As</kbd>.
-https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_top_Channel_Example.png
+
 <figure>
-  <img alt="Example save image" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_top_Channel_Example.png" /><br>
+  <img alt="Example save image" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Save_top_Channel_Example.png" width="600"/><br>
   <figcaption><i>Exemplary figure window for saving an image channel. By default, in the title of the axes, the displayed force map channel is printed.</i></figcaption>
 </figure><br><br>
