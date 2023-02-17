@@ -23,7 +23,7 @@ For example, the NanoWizard I AFM system from JPK Instruments can record the the
 
 Therefore, we used the Sader method to determine the spring constant from the amplitude spectrum recorded in the cantilever tuning procedure of the intermittent contact imaging mode of the NanoWizard I using this **Sader Method Calibration** application.
 
-<u>Note:</u> Newer AFMs like the NanoWizard 4 from JPK Instruments can record the thermal power spectrum up to a much higher frequency. Thus, this approach may only be interesting for users of older devices.
+<u>Note:</u> Newer <abbr title="Atomic Force Microscope">AFM</abbr>s like the NanoWizard 4 from JPK Instruments can record the thermal power spectrum up to a much higher frequency. Thus, this approach may only be interesting for users of older devices.
 
 ## 2. GUI Elements
 
