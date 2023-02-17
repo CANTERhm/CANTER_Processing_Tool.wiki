@@ -21,7 +21,7 @@ The Sader method [[1](#8-references)] is a contactless calibration method to det
 
 For example, the NanoWizard I AFM system from JPK Instruments can record the thermal noise power spectrum of a cantilever up to a maximum frequency of $f_{maxAFM} = 40\ \text{kHz}$. If one wants to use the tapping cantilever OMCL AC160TS with a nominal resonance frequency of $f_{resC} = 300\ kHz$ for indentation experiments, the cantilever's spring constant can not be determined with the thermal noise method because $f_{resC} > f_{maxAFM}$.
 
-Therefore, we used the Sader method with this application to determine the spring constant from the amplitude spectrum recorded in the cantilever tuning procedure of the intermittent contact imaging mode of the NanoWizard I.
+Therefore, we used the Sader method to determine the spring constant from the amplitude spectrum recorded in the cantilever tuning procedure of the intermittent contact imaging mode of the NanoWizard I using this **Sader Method Calibration** application.
 
 <u>Note:</u> Newer AFMs like the NanoWizard 4 from JPK Instruments can record the thermal power spectrum up to a much higher frequency. Thus, this approach may only be interesting for users of older devices.
 
