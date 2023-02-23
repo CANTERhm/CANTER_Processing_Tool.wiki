@@ -17,7 +17,7 @@
 
 ## 1. Introduction
 
-The Sader method [[1](#8-references)] is a contactless calibration method to determine the spring constant of a rectangular <abbr title="Atomic Force Microscope">AFM</abbr> cantilever published in 1992. Usually, the thermal noise method [[2](#8-references)] is more commonly used for contactless spring constant determination. Nevertheless, the Sader method offers an alternative for stiff cantilevers with a resonance frequency higher than the range of the thermal noise spectrum acquired by your AFM setup.
+The Sader method [[1](#8-references)] is a contactless calibration method to determine the spring constant of a rectangular <abbr title="Atomic Force Microscope">AFM</abbr> cantilever. Usually, the thermal noise method [[2](#8-references)] is more commonly used for contactless spring constant determination. Nevertheless, the Sader method offers an alternative for stiff cantilevers with a resonance frequency higher than the range of the thermal noise spectrum acquired by your AFM setup.
 
 For example, the NanoWizard I AFM system from JPK Instruments can record the thermal noise power spectrum of a cantilever up to a maximum frequency of $f_{maxAFM} = 40\ \text{kHz}$. If one wants to use the tapping cantilever OMCL AC160TS with a nominal resonance frequency of $f_{resC} = 300\ kHz$ for indentation experiments, the cantilever's spring constant can not be determined with the thermal noise method because $f_{resC} > f_{maxAFM}$.
 
@@ -27,7 +27,81 @@ Therefore, we used the Sader method to determine the spring constant from the am
 
 ## 2. GUI Elements
 
-<img alt="GUI elements of the 'Sader-Method Calibration' application" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/GUI_elements.png">
+<img alt="GUI elements of the 'Sader-Method Calibration' application" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/GUI_elements.png"><br><br>
+
+The <abbr title="Graphical User Interface">GUI</abbr> of the **Sader Method Calibration** application consists of five main elements:<br>
+&#x2780; Load Button<br>
+&#x2781; Parameters Panel<br>
+&#x2782; Calculate Button<br>
+&#x2783; Amplitude Sweep Axes<br>
+&#x2784; Results Panel<br>
+
+The following sections describe how the application can be used to determine the spring constant of a (more or less) rectangular cantilever using the <a href="https://probe.olympus-global.com/en/product/omcl_ac160ts_r3/spec.html">OMCL AC160TS</a> as an example.
+
+The nominal specifications of this cantilever are [[3](#8-references)]:
+
+<table>
+  <tr>
+    <th align="left">Specification</th>
+    <th align="center">Unit</th>
+    <th align="center">Nominal Value</th>
+    <th align="center">Typical Range</th>
+  </tr>
+  <tr>
+    <th align="left">Resonance Frequency</th>
+    <td align="center">$\text{kHz}$</td>
+    <td align="center">$300$</td>
+    <td align="center">$200 - 400$</td>
+  </tr>
+  <tr>
+    <th align="left">Spring Constant</th>
+    <td align="center">$\text{N/m}$</td>
+    <td align="center">$26$</td>
+    <td align="center">$8.4 - 57$</td>
+  </tr>
+  <tr>
+    <th align="left">Length</th>
+    <td align="center">\text{µm}</td>
+    <td align="center">$60$</td>
+    <td align="center">$-$</td>
+  </tr>
+  <tr>
+    <th align="left">Width</th>
+    <td align="center">\text{µm}</td>
+    <td align="center">$40$</td>
+    <td align="center">$-$</td>
+  </tr>
+  <tr>
+    <th align="left">Thickness</th>
+    <td align="center">\text{µm}</td>
+    <td align="center">$3.7$</td>
+    <td align="center">$-$</td>
+  </tr>
+  <tr>
+    <th align="left">Shape</th>
+    <td align="center" colspan=3>Tetrahedral</td>
+  </tr>
+  <tr>
+    <th align="left">Tip Length</th>
+    <td align="center">\text{µm}</td>
+    <td align="center">$14$</td>
+    <td align="center">$-$</td>
+  </tr>
+  <tr>
+    <th align="left">Tip Radius</th>
+    <td align="center">\text{µm}</td>
+    <td align="center">$7$</td>
+    <td align="center">$-$</td>
+  </tr>
+  <tr>
+    <th align="left">Lever Material</th>
+    <td align="center" colspan=3>Silicon (N type doped)</td>
+  </tr>
+  <tr>
+    <th align="left">Reflex Side Coating</th>
+    <td align="center" colspan=3>Aluminum</td>
+  </tr>
+</table>
 
 > To be continued ...
 
@@ -56,7 +130,7 @@ Therefore, we used the Sader method to determine the spring constant from the am
 <table>
   <tr>
     <td>[1]</td>
-    <td>Sader, J. E., Chon, J. W. M. & Mulvaney, P. Calibration of rectangular atomic force microscope cantilevers. <i>Review of Scientific Instruments</i> <b>70</b>, 3967-3969, DOI: <a href="https://doi.org/10.1063/1.1150021">10.1063/1.1150021</a> (1999)</td>
+    <td>Sader, J. E., Chon, J. W. M. & Mulvaney, P. Calibration of rectangular atomic force microscope cantilevers. <i>Review of Scientific Instruments</i> <b>70</b>, 3967-3969, DOI: <a href="https://doi.org/10.1063/1.1150021" target="_blank">10.1063/1.1150021</a> (1999)</td>
   </tr>
   <tr>
     <td>[2]</td>
@@ -64,7 +138,12 @@ Therefore, we used the Sader method to determine the spring constant from the am
   </tr>
   <tr>
     <td>[3]</td>
-    <td></td>
+    <td>OLYMPUS, (2023, Feb 23) <i>Olympus Micro Cantilevers - OMCL-AC160TS</i>, URL: <a href="https://probe.olympus-global.com/en/product/omcl_ac160ts_r3/spec.html">https://probe.olympus-global.com/en/product/omcl_ac160ts_r3/spec.html</a></td>
+  </tr>
+  </tr>
+  <tr>
+    <td>[4]</td>
+    <td></a></td>
   </tr>
 </table>
 
