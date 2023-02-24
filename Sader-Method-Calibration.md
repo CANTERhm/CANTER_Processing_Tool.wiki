@@ -103,7 +103,24 @@ The nominal specifications of this cantilever are [[3](#8-references)]:
   </tr>
 </table>
 
-> To be continued ...
+In the figure below, <abbr title="Scanning Electron Microscopy">SEM</abbr> images (from [[3](#8-references)]) showing the cantilever shape together with two views of the tip are displayed.
+
+<table>
+  <tr>
+    <td align="center">
+      <img alt="SEM cantilever image" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/SEM_Cantilever.png" height="100"/><br>
+      <figcaption>SEM image showing the cantilever shape.</figcaption>
+    </td>
+    <td align="center">
+      <img alt="SEM cantilever tip front image" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/SEM_Tip_Front.png" height="100"/><br>
+      <figcaption>SEM image showing the tip front view.</figcaption>
+    </td>
+    <td align="center">
+      <img alt="SEM cantilever tip side image" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/SEM_Tip_Side.png" height="100"/><br>
+      <figcaption>SEM image showing the tip side view.</figcaption>
+    </td>
+  </tr>
+</table><br>
 
 ## 3. Recording Amplitude Sweep
 
