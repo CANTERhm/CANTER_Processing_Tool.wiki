@@ -62,7 +62,7 @@ The nominal specifications of this cantilever are [[3](#8-references)]:
   <tr>
     <th align="left">Length</th>
     <td align="center">\text{µm}</td>
-    <td align="center">$60$</td>
+    <td align="center">$160$</td>
     <td align="center">$-$</td>
   </tr>
   <tr>
@@ -126,13 +126,19 @@ In the figure below, <abbr title="Scanning Electron Microscopy">SEM</abbr> image
 
 > To be continued ...
 
+Besides the amplitude sweep, also the cantilever length and width (see [Parameters](#5-parameters)) are needed for the calibration. These two parameters should also be measured for every single used cantilever.
+
 ## 4. Loading of Amplitude Sweep
 
-> To be continued ...
+After saving the amplitude sweep of the cantilever's fundamental resonance to a **SWEEP** file, it can be loaded by clicking on the button **Load Amplitude Sweep** ([GUI element &#x2780;](#2-gui-elements)). Select the **Sweep** file in the select file dialog. After the loading procedure has finished, the amplitude sweep is drawn in the **Amplitude Sweep Axes** ([GUI element &#x2783;](#2-gui-elements)). In the figure below, an amplitude sweep of the cantilever **OMCL AC160TS** is shown.
+
+<img alt="Loaded amplitude sweep" src="https://github.com/CANTERhm/Wiki_images/blob/master/Sader_method_calibration/Loaded_Amplitude_Sweep.png" width="600"/><br>
+<figcaption>Loaded amplitude sweep of the fundamental resonance of a <b>OMCL AC160TS</b> cantilever.</figcaption><br><br>
 
 ## 5. Parameters
 
-> To be continued ...
+After loading the amplitude sweep, you must enter the parameters needed for the spring constant calculation in the **Parameters Panel** (see [GUI element &#x2781;](#2-gui-elements).
+
 
 ## 6. Calculation
 
