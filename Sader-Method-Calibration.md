@@ -61,19 +61,19 @@ The nominal specifications of this cantilever are [[3](#8-references)]:
   </tr>
   <tr>
     <th align="left">Length</th>
-    <td align="center">\text{µm}</td>
+    <td align="center">$\text{µm}$</td>
     <td align="center">$160$</td>
     <td align="center">$-$</td>
   </tr>
   <tr>
     <th align="left">Width</th>
-    <td align="center">\text{µm}</td>
+    <td align="center">$\text{µm}$</td>
     <td align="center">$40$</td>
     <td align="center">$-$</td>
   </tr>
   <tr>
     <th align="left">Thickness</th>
-    <td align="center">\text{µm}</td>
+    <td align="center">$\text{µm}$</td>
     <td align="center">$3.7$</td>
     <td align="center">$-$</td>
   </tr>
@@ -83,13 +83,13 @@ The nominal specifications of this cantilever are [[3](#8-references)]:
   </tr>
   <tr>
     <th align="left">Tip Length</th>
-    <td align="center">\text{µm}</td>
+    <td align="center">$\text{µm}$</td>
     <td align="center">$14$</td>
     <td align="center">$-$</td>
   </tr>
   <tr>
     <th align="left">Tip Radius</th>
-    <td align="center">\text{µm}</td>
+    <td align="center">$\text{µm}$</td>
     <td align="center">$7$</td>
     <td align="center">$-$</td>
   </tr>
