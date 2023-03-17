@@ -19,7 +19,7 @@ Otherwise, you can use the right-handed Sidebar to navigate to any topic you are
 ***
 
 <u>Latest software versions used to test the program:</u>
-* MATLAB Release 2022a
+* MATLAB Release 2023a
 * JPK SPM Version 5.0.130 (Controlling software of the JPK NanoWizard I)
 * JPK Data Processing Version 6.1.102 (Text export of force curves)
 * Igor Asylum Research Version 6.3.7.2 (Controlling software of the Asylum Research MFP-3D-BIO)
