@@ -69,6 +69,16 @@ $$ F\left(d\right)=\frac{1}{2}\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(
 
 Here, the angle _alpha_ is the **half opening angle to an edge** of the quadratic pyramidal punch!
 
+## 6. Three-sided pyramid punch
+
+The relation of the force $F$ in dependency of the indentation depth $d$ for a three-sided pyramid punch is:
+
+$$ F\left(d\right)=0.8887\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha\right)\cdot d^2 $$
+
+With the following parameters:
+* $E$ = Young's modulus of the indented sample
+* $\nu$ = Poisson's ratio of the indented sample
+* $\alpha$ = Half opening angle to a face of the pyramid
 
 ***
 
