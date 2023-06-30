@@ -12,6 +12,11 @@ Later, formulas for a [quadratic pyramid](#quadratic-pyramid) as the punch were 
 They only differ by the constant factor origin from different approaches of the model derivation.<br>
 **In our Software, we use the model of Rico et al.**
 
+Additionally, from Bilodeau [3] the formula for a <br>
+
+6. [three-sided pyramid punch](#6-three-sided-pyramid-punch) <br>
+
+can be obtained as well.<br>
 
 The corresponding formulas are as follows
 
