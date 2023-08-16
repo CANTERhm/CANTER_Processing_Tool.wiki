@@ -59,15 +59,19 @@ In the following models, _E_ is the Young's modulus of the penetrated linear ela
 
 ### 5.1. Model of Bilodeau
 
-$$ F\left(d\right)=0.7453\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha\right)\cdot d^2 $$
+$$ F\left(d\right)=0.7453\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha_{f}\right)\cdot d^2 $$
 
-Here, the angle _alpha_ is the **half opening angle to a face** of the quadratic pyramidal punch!
+Here, the angle $\alpha_{f}$ is the **half opening angle to a face** of the quadratic pyramidal punch!
 
 ### 5.2. Model of Rico et al.
 
-$$ F\left(d\right)=\frac{1}{2}\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha\right)\cdot d^2 $$
+$$ F\left(d\right)=\frac{1}{2}\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha_{e}\right)\cdot d^2 $$
 
-Here, the angle _alpha_ is the **half opening angle to an edge** of the quadratic pyramidal punch!
+Here, the angle $\alpha_{e}$ is the **half opening angle to an edge** of the quadratic pyramidal punch!
+
+For a quadratic pyramid, the angle $\alpha_{f}$ can be transformed to $\alpha_{e}$ with the following equation:
+
+$$ \tan\left(\alpha_{e}\right)=\sqrt{2}\cdot\tan\left(\alpha_{f}\right) $$
 
 ## 6. Three-sided pyramid punch
 
