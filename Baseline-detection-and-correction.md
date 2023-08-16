@@ -90,7 +90,7 @@ After this correction, the resulting [Example 1](#example-1) force curve looks l
 
 ### 3.3. Offset + Tilt
 
-This option corrects both, first the tilt and offset of the detected baseline. Therefore, the tilt is corrected by subtracting a first-order polynomial fitted on the detected baseline. Subsequently, the offset is corrected by shifting the whole curve, so the mean of the baseline is at 0&nbsp;V.
+This option corrects both, first the tilt and offset of the detected baseline. Therefore, the tilt is corrected by subtracting a first-order polynomial fitted on the detected baseline. Subsequently, the offset is corrected by shifting the whole curve, so the mean of the baseline is at 0&nbsp;N.
 
 This is the default option for the baseline correction because in nearly all cases it is necessary to correct both, tilt and offset, to ensure a correct determination of sample properties like the Young's modulus from the force-indentation curve in the following processing steps.
 
