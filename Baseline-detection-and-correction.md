@@ -82,7 +82,7 @@ When this option is selected, no correction is done. Thus, the resulting force c
 
 ### 3.2. Offset
 
-When this option is selected, the y-mean value of all points belonging to the baseline is calculated. Subsequently, All points of the force curve are vertically shifted so the determined y-mean value is now at y&nbsp;=&nbsp;0&nbsp;V.
+When this option is selected, the y-mean value of all points belonging to the baseline is calculated. Subsequently, All points of the force curve are vertically shifted so the determined y-mean value is now at y&nbsp;=&nbsp;0&nbsp;N.
 
 After this correction, the resulting [Example 1](#example-1) force curve looks like:
 
