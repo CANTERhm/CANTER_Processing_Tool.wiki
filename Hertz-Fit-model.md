@@ -77,12 +77,12 @@ $$ \tan\left(\alpha_{e}\right)=\sqrt{2}\cdot\tan\left(\alpha_{f}\right) $$
 
 The relation of the force $F$ in dependency of the indentation depth $d$ for a three-sided pyramid punch is:
 
-$$ F\left(d\right)=0.8887\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha\right)\cdot d^2 $$
+$$ F\left(d\right)=0.8887\cdot\frac{E}{\left(1-\nu^2\right)}\cdot\tan\left(\alpha_{f}\right)\cdot d^2 $$
 
 With the following parameters:
 * $E$ = Young's modulus of the indented sample
 * $\nu$ = Poisson's ratio of the indented sample
-* $\alpha$ = Half opening angle to a face of the pyramid
+* $\alpha_{f}$ = Half opening angle to a face of the pyramid
 
 ***
 
