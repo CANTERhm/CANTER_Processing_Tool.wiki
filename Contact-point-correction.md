@@ -133,8 +133,8 @@ $$ F(d) = \frac{E \cdot tan(\alpha)}{2(1-\nu^2)} \cdot (t_0-d_0)^2 + \frac{E \cd
 By transforming this equation ([see Appendix A](#appendix-a)) and comparing it to a standard linear equation $y=m*x+t$ we can derive the relationship between the slope $m$, the axis intercept $t$, and parameters of the Hertz model:
 
 ```math
-\left.\begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\
-\phantom{a}\\
+\left.\begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\\
+\text{ }\\
 t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
 \end{aligned}
 \right\}
@@ -243,7 +243,7 @@ F(d) &= \frac{C}{2}\cdot \left(t_0 - d_0\right)^2 + C\cdot \left(t_0 - d_0 \righ
 
 ```math
 \begin{align*}
-F(d)=\underbrace{C\cdot\left( t_0-d_0 \right)\vphantom{\frac{a}{b}}}_\text{m}\cdot d\;+\; \underbrace{\frac{C\cdot\left(d_0^{\;\;2}-t_0^{\;\;2}\right)}{2}}_\text{t}\\
+F(d)=\underbrace{C\cdot\left( t_0-d_0 \right)}_\text{m}\cdot d\;+\; \underbrace{\frac{C\cdot\left(d_0^{\;\;2}-t_0^{\;\;2}\right)}{2}}_\text{t}\\
 \\
 \end{align*}
 ```
@@ -251,7 +251,7 @@ F(d)=\underbrace{C\cdot\left( t_0-d_0 \right)\vphantom{\frac{a}{b}}}_\text{m}\cd
 ```math
 \Rightarrow\qquad \left.
 \begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\
-\phantom{a}\\
+\text{  }\\
 t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
 \end{aligned}
 \right\}
@@ -264,7 +264,7 @@ The derived equations for $m$ and $t$ are:
 
 ```math
 \left.\begin{aligned}m&=C\cdot\left( t_0-d_0 \right)\\
-\phantom{a}\\
+\text{  }\\
 t&=\frac{C\cdot\left( d_0^{\;\;2} - t_0^{\;\;2} \right)}{2}
 \end{aligned}
 \right\}
