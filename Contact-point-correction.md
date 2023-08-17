@@ -169,7 +169,7 @@ d_0&=-\frac{2 \cdot \left(-16.99\times10^{-9}\;\text{N}\right)}{-0.0479\;\frac{\
 \end{align*}
 ```
 
-The figure below shows the determined CP ($d_0$=-0.1528\;\text{µm}) as a vertical dashed line. Additionally, the calculated theoretical Hertz function is shown as a green dashed line.
+The figure below shows the determined CP ($d_0=-0.1528\ \text{µm}$) as a vertical dashed line. Additionally, the calculated theoretical Hertz function is shown as a green dashed line.
 
 ![Example curve with detected CP via Hertz fit](https://github.com/CANTERhm/Wiki_images/blob/master/Contact_point_correction/7_ResultingHertzCP.png)
 
