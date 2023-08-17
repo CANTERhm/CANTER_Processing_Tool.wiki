@@ -335,7 +335,7 @@ d_{0_{1,2}}&=\frac{-2t \pm \sqrt{4t^2-4m\left(-mt_0^{\;\;2}-2tt_0\right)}}{2m}\\
 \end{align*}
 ```
 
-5. The result is a simple equation to determine the HErtz contact point from the linear fit:
+5. The result is a simple equation to determine the Hertz contact point from the linear fit:
 
 ```math
 \boxed{d_0=-\frac{2t}{m}-t_0}
