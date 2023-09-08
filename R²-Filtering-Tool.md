@@ -98,7 +98,7 @@ The menu bar enables the loading of a tsv result file by clicking on <kbd>Open</
 
 To save filtered data to a new tsv file, click on <kbd>Save</kbd> → <kbd>Save filtered data to tsv</kbd> (see below). Alternatively, when the application is in focus, you can save the filtered results using the shortcut <kbd>Ctrl</kbd>+<kbd>S</kbd>.
 
-<img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/menu_bar_save.png" alt="Save menu item" height="64">
+<img src="https://github.com/CANTERhm/Wiki_images/blob/master/R2_filtering_tool/menu_bar_save.png" alt="Save menu item">
 
 ### 2.2. The original data axes
 
