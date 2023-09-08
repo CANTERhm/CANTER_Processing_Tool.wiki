@@ -151,6 +151,6 @@ After setting a cut-off value, by either clicking on the <kbd>Filter Data</kbd> 
 
 ## 5. Saving filtered data
 
-To save the filtered data for following processing or plotting procedures to a new tsv file, you can either select the <kbd>Save filtered data to tsv</kbd> item in the save option of the [menu bar](#the-menu-bar) or use the shortcut <kbd>Ctrl</kbd>+<kbd>S</kbd>.
+To save the filtered data for following processing or plotting procedures to a new tsv file, you can either select the <kbd>Save filtered data (Ctrl + S)</kbd> item in the save option of the [menu bar](#the-menu-bar) or use the shortcut <kbd>Ctrl</kbd>+<kbd>S</kbd>.
 
 A save dialog box will appear with a suggested file name consisting of the original tsv file name and the cut-off value used to filter the data. After selecting the desired file location and (optionally) entering a different file name, a click on <kbd>Save</kbd> will save the filtered data to the new tsv file.
