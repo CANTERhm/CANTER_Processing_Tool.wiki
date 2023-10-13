@@ -104,9 +104,9 @@ The corresponding loading windows are shown below.
   </tr>
 </table><br>
 
-In all tabs, you can select a <abbr title="tab-separated values">tsv</abbr> file containing the force curve analysis results obtained using our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application (or any comparable tool), by clicking on the first <kbd>Set</kbd> button. Subsequently, you can select the map file corresponding to the selected <abbr title="tab-separated values">tsv</abbr> file with a click on the second <kbd>Set</kbd> button.<br> 
-If you are in the **JPK Maps** tab, you have to select the corresponding [JPK-Force-Map](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype) file.<br>
-For **MFP-3D Maps**, select the folder containing the corresponding [IBW](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type) files of the force map.
+In all tabs, you can select a <abbr title="tab-separated values">tsv</abbr> file containing the force curve analysis results obtained using our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application (or any comparable tool), by clicking on the first <kbd>Set</kbd> button. Subsequently, you can select the map file corresponding to the selected <abbr title="tab-separated values">tsv</abbr> file with a click on the second <kbd>Set</kbd> button.<br><br>
+If you are in the **JPK Maps** tab, you have to select the corresponding [JPK-Force-Map](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype) file.<br><br>
+For **MFP-3D Maps**, select the folder containing the corresponding [IBW](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type) files of the force map.<br><br>
 In the tab **.tsv File**, no additional map file is needed. Instead, all necessary map parameters have to be defined by the user. The parameters the user has to define are:<br>
 * The order in which the force curves were recorded. **Meander Path** means the recording order of each line is alternating. **Same Direction** means all linear were recorded from left to right.
 * The size of the map in the fast axis (y-axis) and slow axis (x-axis), respectively.
