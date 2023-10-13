@@ -508,7 +508,23 @@ If you want to know how to save the filtered data to a new TSV file, see the sec
 
 ## 7. Mask Refinement
 
-> The content will be available soon
+For refining an applied image mask, we offer a **Mask Refinement** tool. This tool can be used if the task is to mask a certain feature in a channel image, that is characterized by either very high or low values compared to the surrounding values.
+
+It can be accessed via the <kbd>Mask Refinement</kbd> item of the <kbd>Masking</kbd> menu located in the menu bar of the **Result Filtering Tool**. Alternatively, the tool can be opened using the shortcut <kbd>Ctrl</kbd>+<kbd>B</kbd>.
+
+<figure>
+  <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Masking_Menu_Items.png" /><br>
+  <figcaption><i>Masking menu items</i></figcaption>
+</figure><br><br>
+
+After opening the **Refine Mask** tool, it automatically shows the top channel image and the user-defined filtering mask (if available) in the bottom left axes (*Initial Mask*). Additionally, in the bottom right axis (*Refined Mask*), the tool suggests a refined mask. If the refinement algorithm is not able to find a better mask, the same mask is shown in both axes. By clicking either on the <kbd>Cancel</kbd> or the <kbd>Apply Mask</kbd> button, the suggested refined mask can be discarded or applied.
+
+<figure>
+  <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/BM_Mask_Refinement1.png" /><br>
+  <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel.</i></figcaption>
+</figure><br><br>
+
+> To be continued ... this section is currently under construction ...
 
 ## 8. Save Options
 
