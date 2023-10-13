@@ -8,6 +8,7 @@
 4. [Map Channels](#4-map-channels)<br>
    4.1 [JPK Force Maps](#41-jpk-force-maps)<br>
    4.2 [MFP-3D Force Maps](#42-mfp-3d-force-maps)<br>
+   4.3 [Single TSV File](#43-single-tsv-file)<br>
 5. [Histogram Plotting](#5-histogram-plotting)<br>
    5.1 [Histogram Axes](#51-histogram-axes)<br>
    5.2 [Histogram Options](#52-histogram-options)<br>
@@ -125,7 +126,7 @@ Depending on the loaded map type ([JPK Force Map](#41-jpk-force-maps) or [MFP-3D
 After loading a JPK force map, usually, the following channels are available from the JPK-Force-Map file:
 
 * adhesion
-* height
+* height_measured
 * slope
 * vDeflection
 
@@ -142,6 +143,13 @@ After loading an MFP-3D map, usually, the following channels are available deriv
 * slope
 
 Additionally, the data columns of the loaded TSV result file are available as channels. If the map was analyzed using our **Force Curve Analysis** application these channels are:
+
+* EModul
+* rsquare_fit
+
+### 4.3 Single TSV File
+
+When a single TSV file is loaded, only the data columns of the loaded TSV result file are available as channels. If the map was analyzed using our **Force Curve Analysis** application these channels are:
 
 * EModul
 * rsquare_fit
