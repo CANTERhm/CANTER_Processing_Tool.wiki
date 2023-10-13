@@ -23,9 +23,10 @@ $\quad \\,$ 5.2.9 [User defined initial guesses](#529-user-defined-initial-guess
 6. [Manipulation Flow](#6-manipulation-flow)<br>
    6.1 [Histogram Filtering](#61-histogram-filtering)<br>
    6.2 [Image Filtering](#62-image-filtering)<br>
-7. [Save Options](#7-save-options)<br> 
-   7.1 [Save Filtered Data](#71-save-filtered-data)<br>
-   7.2 [Save Images](#72-save-images)<br>
+7. [Mask Refinement](#7-mask-refinement)<br>
+8. [Save Options](#8-save-options)<br> 
+   8.1 [Save Filtered Data](#81-save-filtered-data)<br>
+   8.2 [Save Images](#82-save-images)<br>
 
 ***
 
@@ -64,9 +65,10 @@ Therefore, click on the <kbd>Open</kbd> button in the menu bar located in the to
 </figure><br><br>
 
 This brings up a loading window. First, you can select the tab of the force map type you want to load.<br>
-At the moment you only have the choice between two options:
-* JPK Maps
+There are three options available:
+* JPK Maps (for .jpk-force-map & .jpk-qi-data files)
 * MFP-3D Maps
+* .tsv-File (if only a TSV results file is available)
 
 The corresponding loading windows are shown below.
 
@@ -78,24 +80,37 @@ The corresponding loading windows are shown below.
   <tr>
     <td>
       <figure>
-      <img alt="Loading window for JPK Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_JPK.png"><br>
-      <figcaption><i>Loading window for JPK force map results.</i></figcaption>
+        <img alt="Loading window for JPK Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_JPK.png"><br>
+        <figcaption><i>Loading window for JPK force map results.</i></figcaption>
       </figure>
     </td>
     <td>
       <figure>
-      <img alt="Loading window for MFP-3D Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_MFP.png"><br>
-      <figcaption><i>Loading window for MFP-3D force map results.</i></figcaption>
+       <img alt="Loading window for MFP-3D Maps" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_MFP.png"><br>
+        <figcaption><i>Loading window for MFP-3D force map results.</i></figcaption>
       </figure>
+    </td>
+  </tr>
+  <tr>
+    <th>.tsv File</th>
+  <tr>
+  <tr>
+    <td>
+    <figure>
+       <img margin-left="40px" alt="Loading window for TSV file" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Load_Dialog_tsv.png"><br>
+       <figcaption><i>Loading window for a TSV file.</i></figcaption>
+    </figure>
     </td>
   </tr>
 </table><br>
 
-The third tab **.bhlf File** is currently not functional. But it will probably be added in a future release to offer an easier and faster way of loading the force-map results (the result data & the force-map channels) with one file.<br><br>
-
-In both tabs, you can select the <abbr title="tab-separated values">tsv</abbr> files containing the force curve analysis results obtained using our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application, by clicking on the first <kbd>Set</kbd> button. Subsequently, you can select the map file(s) corresponding to the selected <abbr title="tab-separated values">tsv</abbr> file with a click on the second <kbd>Set</kbd> button.<br> 
+In all tabs, you can select a <abbr title="tab-separated values">tsv</abbr> file containing the force curve analysis results obtained using our [Force Curve Analysis](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/2a.-Force-Curve-Analysis) application (or any comparable tool), by clicking on the first <kbd>Set</kbd> button. Subsequently, you can select the map file corresponding to the selected <abbr title="tab-separated values">tsv</abbr> file with a click on the second <kbd>Set</kbd> button.<br> 
 If you are in the **JPK Maps** tab, you have to select the corresponding [JPK-Force-Map](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.jpk-force-map-filetype) file.<br>
 For **MFP-3D Maps**, select the folder containing the corresponding [IBW](https://github.com/CANTERhm/CANTER_Processing_Tool/wiki/.ibw-file-type) files of the force map.
+In the tab **.tsv File**, no additional map file is needed. Instead, all necessary map parameters have to be defined by the user. The parameters the user has to define are:<br>
+* The order in which the force curves were recorded. **Meander Path** means the recording order of each line is alternating. **Same Direction** means all linear were recorded from left to right.
+* The size of the map in the fast axis (y-axis) and slow axis (x-axis), respectively.
+* The number of pixels in the fast axis (y-axis) and slow axis (x-axis), respectively.
 
 Finally, to start the loading procedure, click on the <kbd>Submit</kbd> button.
 
@@ -483,7 +498,11 @@ Submitting the filter mask can be done with a double-click of the left mouse key
 
 If you want to know how to save the filtered data to a new TSV file, see the section [Save Filtered Data](#71-save-filtered-data).
 
-## 7. Save Options
+## 7. Mask Refinement
+
+> The content will be available soon
+
+## 8. Save Options
 
 The filtering application offers different save options for data and images. These can be found in the <kbd>Save</kbd> menu item of the menu bar.
 
@@ -512,7 +531,7 @@ The filtering application offers different save options for data and images. The
 
 Alternatively, the save options available for the corresponding GUI element (Histogram axes, top channel image, and bottom channel image) can be reached by right-clicking on it.
 
-### 7.1 Save Filtered Data
+### 8.1 Save Filtered Data
 
 To save the data filtered using [Image Filtering](#62-image-filtering), you have to click on <kbd>Save</kbd> $\rightarrow$ <kbd>Save histogram</kbd> $\rightarrow$ <kbd>Save data</kbd>.
 
@@ -530,7 +549,7 @@ After selecting the <kbd>Save data</kbd> option, a list dialog (see figure below
 
 After selecting the columns, you can continue by clicking the <kbd>OK</kbd> button. Subsequently, you can select the location and name of the new result file in a **Save file** dialog.
 
-### 7.2 Save Images
+### 8.2 Save Images
 The channel images and the histogram together with applied filter masks can be saved as images. Therefore you can either right-click on the image you want to save or use the <kbd>Save</kbd> item in the menu bar. The three options are numbered in the figure below.
 
 <figure>
