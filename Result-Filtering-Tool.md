@@ -508,9 +508,37 @@ If you want to know how to save the filtered data to a new TSV file, see the sec
 
 ## 7. Mask Refinement
 
-For refining an applied image mask, we offer a **Mask Refinement** tool. This tool can be used if the task is to mask a certain feature in a channel image, that is characterized by either very high or low values compared to the surrounding values.
+For refining an applied image mask, we offer a **Mask Refinement** tool. This tool can be used if the task is to mask a certain feature in a channel image, that is characterized by either high or low values compared to the surrounding map regions.<br>
+The tool uses a tubular neighborhood algorithm to push the mask boundaries outward and inward trying to suggest an improved masking for the feature of interest.<br>
+More details about the underlying algorithm can be found [[here|Mask-Refinement-Algorithm]].<br><br>
 
-It can be accessed via the <kbd>Mask Refinement</kbd> item of the <kbd>Masking</kbd> menu located in the menu bar of the **Result Filtering Tool**. Alternatively, the tool can be opened using the shortcut <kbd>Ctrl</kbd>+<kbd>B</kbd>.
+To demonstrate the mask refinement, we use an example force map (lateral size: 8 x 8 µm containing 50 x 50 pixels) of a pulmonary alveolar wall. Here, the basement membrane (BM) is identifiable in the Young's modulus channel image as a bright (stiffer) diagonal stripe (see figure below). The BM is surrounded by the much darker (stiffer) appearing endothelial and epithelial cells. Because only the Young's modulus values of the BM are of interest in this example, we want to mask the BM to filter out the results of the surrounding structures. A first guess for this mask is shown below.
+
+<table>
+  <tr>
+    <th>Force Map continaing the BM</th>
+    <th>Initial masking of the BM</th>
+  </tr>
+  <tr>
+    <td>
+      <img alt="Save menu item" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/BM_Map_wo_Mask.png" /><br>
+    </td>
+    <td>
+      <img alt="Full save menu options" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Initial_BM_Mask.png" /><br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <figcaption>Young's modulus channel image of the force map<br>of a pulmonary alveolar wall.<i></i></figcaption>
+    </td>
+    <td>
+      <figcaption>Masking of the basement membrane (BM)<br>using the freehand filter geometry.<i></i></figcaption>
+    </td>
+  </tr>
+</table><br>
+
+
+The tool can be accessed via the <kbd>Mask Refinement</kbd> item of the <kbd>Masking</kbd> menu located in the menu bar of the **Result Filtering Tool**. Alternatively, the tool can be opened using the shortcut <kbd>Ctrl</kbd>+<kbd>B</kbd>.
 
 <figure>
   <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Masking_Menu_Items.png" /><br>
