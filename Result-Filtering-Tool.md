@@ -546,13 +546,27 @@ The tool can be accessed via the <kbd>Mask Refinement</kbd> item of the <kbd>Mas
 </figure><br><br>
 
 After opening the **Refine Mask** tool, it automatically shows the top channel image and the user-defined filtering mask (if available) in the bottom left axes (*Initial Mask*). Additionally, in the bottom right axis (*Refined Mask*), the tool suggests a refined mask. If the refinement algorithm is not able to find a better mask, the same mask is shown in both axes. By clicking either on the <kbd>Cancel</kbd> or the <kbd>Apply Mask</kbd> button, the suggested refined mask can be discarded or applied.
+<br><br>
+In the example shown below, the algorithm suggests a mask where the borders are slightly pushed outwards compared to the user-defined initial mask.<br>
 
 <figure>
   <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/BM_Mask_Refinement1.png" /><br>
-  <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel.</i></figcaption>
+  <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel. Here, the algorithm suggests using a bigger mask.</i></figcaption>
 </figure><br><br>
 
-> To be continued ... this section is currently under construction ...
+In the example below, the user-defined mask of the BM is larger than in the previous example. Here, the algorithm suggests a mask where the borders are pushed inwards compared to the initial mask.<br>
+
+<figure>
+  <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/BM_Mask_Refinement3.png" /><br>
+  <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel. Here, the algorithm suggests using a tighter mask.</i></figcaption>
+</figure><br><br>
+
+If the algorithm can not find a better mask, the initial mask and the refined mask are the same (see example below).
+
+<figure>
+  <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/BM_Mask_Refinement2.png" /><br>
+  <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel. Here, the algorithm was not able to find a better mask. Thus, the same mask is shown in both axes ('Initial Mask' & 'Refined Mask').</i></figcaption>
+</figure><br><br>
 
 ## 8. Save Options
 
