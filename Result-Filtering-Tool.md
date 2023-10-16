@@ -578,7 +578,7 @@ If the algorithm can not find a better mask, the initial mask and the refined ma
   <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel. Here, the algorithm was not able to find a better mask. Thus, the same mask is shown in both axes ('Initial Mask' & 'Refined Mask').</i></figcaption>
 </figure><br><br>
 
-Finally, by clicking either on the <kbd>Cancel</kbd> or the <kbd>Apply Mask</kbd> button, the suggested refined mask can be discarded or applied.
+Finally, by clicking either on the <kbd>Cancel</kbd> or the <kbd>Apply Mask</kbd> button, the suggested refined mask can be discarded or applied to the currently loaded data in the **Result Filtering Tool**.
 <br>
 
 ## 8. Save Options
