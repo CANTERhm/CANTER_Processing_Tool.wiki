@@ -545,8 +545,18 @@ The tool can be accessed via the <kbd>Mask Refinement</kbd> item of the <kbd>Mas
   <figcaption><i>Masking menu items</i></figcaption>
 </figure><br><br>
 
-After opening the **Refine Mask** tool, it automatically shows the top channel image and the user-defined filtering mask (if available) in the bottom left axes (*Initial Mask*). Additionally, in the bottom right axis (*Refined Mask*), the tool suggests a refined mask. If the refinement algorithm is not able to find a better mask, the same mask is shown in both axes. By clicking either on the <kbd>Cancel</kbd> or the <kbd>Apply Mask</kbd> button, the suggested refined mask can be discarded or applied.
-<br><br>
+After opening the **Refine Mask** tool, it automatically shows the top channel image and the user-defined filtering mask (if available) in the bottom left axes (*Initial Mask*). Additionally, in the bottom right axis (*Refined Mask*), the tool suggests a refined mask. If the refinement algorithm is not able to find a better mask, the same mask is shown in both axes.
+
+In the top area of the **Refine Mask** tool, the following panel to control how the initial mask is determined is shown.<br>
+<figure>
+  <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/Get_Initial_Mask_From_Menu.png" /><br>
+  <figcaption><i>Panel to define how the initial mask is determined.</i></figcaption>
+</figure><br><br>
+
+The first option **User defined mask** is only available if a mask has been defined in the **Result Filtering Tool** before the **Refine Mask** was opened.<br>
+The second option **Use *top/bottom* *XX*% of image values**, uses the fraction of highest/lowest values defined by the percentage value to create an initial mask.<br>
+**We suggest always pre-defining a mask (first option) because this gives in most cases a much better initial mask for the algorithm.**<br><br>
+
 In the example shown below, the algorithm suggests a mask where the borders are slightly pushed outwards compared to the user-defined initial mask.<br>
 
 <figure>
@@ -567,6 +577,9 @@ If the algorithm can not find a better mask, the initial mask and the refined ma
   <img alt="Masking Menu" src="https://github.com/CANTERhm/Wiki_images/blob/master/Result_filtering_tool/BM_Mask_Refinement2.png" /><br>
   <figcaption><i>Exemplary mask refinement of a stiff structure in the Young's modulus channel. Here, the algorithm was not able to find a better mask. Thus, the same mask is shown in both axes ('Initial Mask' & 'Refined Mask').</i></figcaption>
 </figure><br><br>
+
+Finally, by clicking either on the <kbd>Cancel</kbd> or the <kbd>Apply Mask</kbd> button, the suggested refined mask can be discarded or applied.
+<br>
 
 ## 8. Save Options
 
