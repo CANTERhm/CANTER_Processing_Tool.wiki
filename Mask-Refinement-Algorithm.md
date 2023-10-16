@@ -16,9 +16,11 @@
 
 ***
 
+<u>Advance Information</u>: The original task of this algorithm was to help adjust the mask of the *Basement Membrane (BM)* in a force map of a pulmonary alveolar wall. Therefore, the feature of interest described in this wiki page (as well as the examples shown) refers to the basement membrane. The BM is identifiable in the force map of such sample as a stiffer (thus brighter) stripe compared to the surrounding tissue.
+
 ## 1. Introduction
 
-> Under construction ...
+Here we introduce an interactive user-machine tool to help adjust the positioning of the object of interest: the *Basement Membrane (BM)* in the Young's modulus map of a pulmonary alveolar wall. The user starts by making a first guess for the position of the *BM*. A small error in the boundary of this user-generated *BM (uBM)* can influence the computed stiffness level of the *BM*. This tool helps by suggesting an improvement of the original user-defined BM mask.
 
 ## 2. General Algorithm Workflow
 
