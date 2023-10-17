@@ -45,7 +45,7 @@ For more information see [Step 6: Selection of Best Mask](#36-step-6-selection-o
 
 ## 3. Detailed Step Descriptions
 
-In the following sections, more details are given for each algorithm step. Additionally, where applicable visualizations are given of the different mask and map transformation results. As example data, an 8&nbsp;x&nbsp;8&nbsp;µm Young's modulus map with 50&nbsp;x&nbsp;50 pixels and a user-defined mask of the BM inside the map. Both inputs are shown below together with an overlay of the map and BM mask to visualize the region the user has identified as the BM.
+In the following sections, more details are given for each algorithm step. Additionally, where applicable visualizations are given of the different mask and map transformation results. As example data, an 8&nbsp;x&nbsp;8&nbsp;µm Young's modulus map with 50&nbsp;x&nbsp;50 pixels and a user-defined mask of the BM inside the map. Both inputs are shown below together with an overlay of the map and BM mask to visualize the region the user has identified as the BM.<br><br>
 
 <table>
   <tr>
@@ -70,7 +70,9 @@ In the following sections, more details are given for each algorithm step. Addit
       </figure>
     </td>
   </tr>
-</table>
+</table><br><br>
+
+> Under construction ...
 
 ### 3.1. Step 1: Missing Value Imputation
 
