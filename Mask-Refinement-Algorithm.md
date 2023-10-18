@@ -108,49 +108,54 @@ In the figure below, the 6 *aBM* masks together with the original user-defined m
 <br>
 <table>
   <tr>
-    <th>TN3 in</th>
-    <th>TN2 in</th>
-    <th>TN1 in</th>
+    <th>&nbsp;TN3 in&nbsp;</th>
+    <th>&nbsp;TN2 in&nbsp;</th>
+    <th>&nbsp;TN1 in&nbsp;</th>
     <th>Original</th>
-    <th>TN1 out</th>
-    <th>TN2 out</th>
-    <th>TN3 out</th>
+    <th>&nbsp;TN1 out&nbsp;</th>
+    <th>&nbsp;TN2 out&nbsp;</th>
+    <th>&nbsp;TN3 out&nbsp;</th>
   </tr>
   <tr>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="TN3 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN3_in_mask.png">
       </figure>
     </td>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="TN2 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN2_in_mask.png">
       </figure>
     </td>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="TN1 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN1_in_mask.png">
       </figure>
     </td>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="Original mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Original_BM_Mask.png">
       </figure>
     </td>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="TN1 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN1_out_mask.png">
       </figure>
     </td>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="TN2 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN2_out_mask.png">
       </figure>
     </td>
-    <td>
+    <td width="14.25%">
       <figure>
         <img alt="TN3 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN3_out_mask.png">
       </figure>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="7">
+      <figcaption>The original user-defined mask and the algorithmically generated masks using a tubular neighborhood (*TN*) algorithm using different step sizes (1, 2, or 3) and different directions (inward = *in* and outward = *out*). The green pixels represent *true* values in the mask whereas blue pixels represent *false* values of the original and generated masks.</figcaption>
     </td>
   </tr>
 </table><br><br>
