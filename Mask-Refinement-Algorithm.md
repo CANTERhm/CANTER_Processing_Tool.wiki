@@ -73,7 +73,7 @@ In the following sections, more details are given for each algorithm step. Addit
       </figure>
     </td>
   </tr>
-</table><br><br>
+</table><br>
 
 ### 3.1. Step 1: Missing Value Imputation
 
@@ -98,7 +98,7 @@ The example Young's modulus map has some missing values which are highlighted in
       </figure>
     </td>
   </tr>
-</table><br><br>
+</table><br>
 
 ### 3.2. Step 2: Determine Tubular Neighborhoods
 
@@ -158,7 +158,7 @@ In the figure below, the 6 *aBM* masks together with the original user-defined m
       <figcaption>The original user-defined mask and the algorithmically generated masks using a tubular neighborhood (*TN*) algorithm using different step sizes (1, 2, or 3) and different directions (inward = *in* and outward = *out*). The green pixels represent *true* values in the mask whereas blue pixels represent *false* values of the original and generated masks.</figcaption>
     </td>
   </tr>
-</table><br><br>
+</table><br>
 
 ### 3.3. Step 3: Erase Mask Regions
 
