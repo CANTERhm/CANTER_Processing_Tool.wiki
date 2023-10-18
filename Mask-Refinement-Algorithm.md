@@ -102,7 +102,58 @@ The example Young's modulus map has some missing values which are highlighted in
 
 ### 3.2. Step 2: Determine Tubular Neighborhoods
 
-> Under construction ...
+Using a tubular neighborhood approach 6 different alternative BM masks are generated (*algorithmically generated BM's (aBM)*) by pushing the original BM mask outwards (3 step sizes) and inwards (3 step sizes), respectively. The step sizes are for each direction 1, 2, and 3. This number represents the pixel number the boundary of the original mask is pushed outward or inward.<br>
+<br>
+In the figure below, the 6 *aBM* masks together with the original user-defined mask are shown. The title of each mask tells you if it is the original mask or a mask resulting from the tubular neighborhood (*TN*) algorithm followed by the used step size (1, 2, or 3) and the direction (*out* or *in*).<br>
+<br>
+<table>
+  <tr>
+    <th>TN3 in</th>
+    <th>TN2 in</th>
+    <th>TN1 in</th>
+    <th>Original</th>
+    <th>TN1 out</th>
+    <th>TN2 out</th>
+    <th>TN3 out</th>
+  </tr>
+  <tr>
+    <td>
+      <figure>
+        <img alt="TN3 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN3_in_mask.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+        <img alt="TN2 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN2_in_mask.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+        <img alt="TN1 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN1_in_mask.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+        <img alt="Original mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Original_BM_Mask.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+        <img alt="TN1 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN1_out_mask.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+        <img alt="TN2 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN2_out_mask.png">
+      </figure>
+    </td>
+    <td>
+      <figure>
+        <img alt="TN3 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN3_out_mask.png">
+      </figure>
+    </td>
+  </tr>
+</table><br><br>
 
 ### 3.3. Step 3: Erase Mask Regions
 
