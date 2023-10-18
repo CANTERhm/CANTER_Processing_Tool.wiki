@@ -47,36 +47,58 @@ For more information see [Step 6: Selection of Best Mask](#36-step-6-selection-o
 
 In the following sections, more details are given for each algorithm step. Additionally, where applicable visualizations are given of the different mask and map transformation results. As example data, an 8&nbsp;x&nbsp;8&nbsp;µm Young's modulus map with 50&nbsp;x&nbsp;50 pixels and a user-defined mask of the BM inside the map. Both inputs are shown below together with an overlay of the map and BM mask to visualize the region the user has identified as the BM.<br><br>
 
-<table>
+<table width="100%">
   <tr>
-    <th>Young's modulus map</th>
-    <th>User-defined BM mask</th>
-    <th>Overlay of map and mask</th>
+    <th width="33.3%">Young's modulus map</th>
+    <th width="33.3%">User-defined BM mask</th>
+    <th width="33.3%">Overlay of map and mask</th>
   </tr>
   <tr>
-    <td>
+    <td width="33.3%">
       <figure>
         <img alt="Original Force Map" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Original_Map_Data.png">
+        <figcaption>Young's modulus map of a pulmonary alveolar wall. The colormap shows high values as bright and low values as dark.</figcaption>
       </figure>
     </td>
-    <td>
+    <td width="33.3%">
       <figure>
         <img alt="Original BM Mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Original_BM_Mask.png">
+        <figcaption>Boolean map of the user-defined BM mask. Green represents 'true' (*BM*) and blue represents 'false' (*Detritus*).</figcaption>
       </figure>
     </td>
-    <td>
+    <td width="33.3%">
       <figure>
         <img alt="Force Map + BM Mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Original_Map_with_BM_Mask.png">
+        <figcaption>The Young's modulus map overlaid by the user-defined BM mask.<br>&nbsp;</figcaption>
       </figure>
     </td>
   </tr>
 </table><br><br>
 
-> Under construction ...
-
 ### 3.1. Step 1: Missing Value Imputation
 
-> Under construction ...
+To make sure the algorithm can work properly, missing values in the data map are imputed using a *missing value algorithm (MVA)*. Therefore, the algorithm uses the means of nearby pixels to insert an imputed value for each missing value. The pixel distance is controlled by the integer parameter 'step'. For the imputation of missing values, the step parameter is set to 1. Therefore, the algorithm computes the mean only by using the very nearby pixels.<br><br>
+The example Young's modulus map has some missing values which are highlighted in red in the image below. On the right side, the map with imputed missing values is shown.<br><br>
+<table width="60%">
+  <tr>
+    <th width="30%">Map with missing values</th>
+    <th width="30%">Map with imputed values</th>
+  </tr>
+  <tr>
+    <td width="30%">
+      <figure>
+        <img alt="Original Force Map" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Missing_values_highlighted.png">
+        <figcaption>Young's modulus data map of a pulmonary alveolar wall with missing values highlighted in red.</figcaption>
+      </figure>
+    </td>
+    <td width="30%">
+      <figure>
+        <img alt="Original BM Mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Missing_values_imputed.png">
+        <figcaption>Young's modulus data map of a pulmonary alveolar wall with missing values imputed by our *MVA* algorithm.</figcaption>
+      </figure>
+    </td>
+  </tr>
+</table><br><br>
 
 ### 3.2. Step 2: Determine Tubular Neighborhoods
 
