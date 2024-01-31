@@ -162,7 +162,65 @@ In the figure below, the 6 *aBM* masks together with the original user-defined m
 
 ### 3.3. Step 3: Erase Mask Regions
 
-> Under construction ...
+For all 6 generated aBM masks and the original user-defined mask (see [Step 2](#32-step-2-determine-tubular-neighborhoods)), a new data matrix is generated where the masked BM area is deleted from the map by setting it to NaN, leaving only the data of the surrounding detritus (DET).
+
+The resulting data matrices only containing the DET data are shown below. Here, black pixels correspond to NaN values.<br>
+<br>
+<table>
+  <tr>
+    <th>TN3 in only DET</th>
+    <th>TN2 in only DET</th>
+    <th>TN1 in only DET</th>
+    <th>Original only DET</th>
+    <th>TN1 out only DET</th>
+    <th>TN2 out only DET</th>
+    <th>TN3 out only DET</th>
+  </tr>
+  <tr>
+    <td width="14.25%">
+      <figure>
+        <img alt="TN3 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN3_in_Detritus_Data.png">
+      </figure>
+    </td>
+    <td width="14.25%">
+      <figure>
+        <img alt="TN2 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN2_in_Detritus_Data.png">
+      </figure>
+    </td>
+    <td width="14.25%">
+      <figure>
+        <img alt="TN1 in mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN1_in_Detritus_Data.png">
+      </figure>
+    </td>
+    <td width="14.25%">
+      <figure>
+        <img alt="Original mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/Original_Detritus_Data.png">
+      </figure>
+    </td>
+    <td width="14.25%">
+      <figure>
+        <img alt="TN1 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN1_out_Detritus_Data.png">
+      </figure>
+    </td>
+    <td width="14.25%">
+      <figure>
+        <img alt="TN2 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN2_out_Detritus_Data.png">
+      </figure>
+    </td>
+    <td width="14.25%">
+      <figure>
+        <img alt="TN3 out mask" src="https://github.com/CANTERhm/Wiki_images/blob/master/Mask_refinement_algorithm/TN3_out_Detritus_Data.png">
+      </figure>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="7">
+      <figcaption>Data matrices where only the DET data is left. The masked regions of the BM are deleted by replacing the corresponding values with NaN values. Here, black pixels contain a NaN value.</figcaption>
+    </td>
+  </tr>
+</table><br>
+
+
 
 ### 3.4. Step 4: Impute Erased Mask Regions
 
