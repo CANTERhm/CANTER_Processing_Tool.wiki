@@ -87,7 +87,7 @@ With the following parameters:
 ***
 
 ## References
-1. H. Hertz, Über die Berührung fester elastischer Körper, _Journal für die reine und angewandte Mathematik_, 156-171 (**1881**).
-2. I.N. Sneddon, The Relation Between Load and Penetration in Axisymmetric Boussinesq Problem for a Punch of Arbitrary Profile, _Int. J. Engng Sci._, 3, 47-57 (**1965**).
-3. G.G. Bilodeau, Regular Pyramid Punch Problem, _Journal of Applied Mechanics_, 59, 519-523 (**1992**).
-4. F. Rico, _et al._, Probing mechanical properties of living cells by atomic force microscopy with blunted pyramidal cantilever tips, _Physical Review_, 72, 1-10 (**2005**).
+1. H. Hertz, Über die Berührung fester elastischer Körper, _Journal für die reine und angewandte Mathematik_, 156-171 (**1881**). DOI: [10.1515/crll.1882.92.156](https://doi.org/10.1515/crll.1882.92.156)
+2. I.N. Sneddon, The Relation Between Load and Penetration in Axisymmetric Boussinesq Problem for a Punch of Arbitrary Profile, _Int. J. Engng Sci._, 3, 47-57 (**1965**). DOI: [10.1016/0020-7225(65)90019-4](https://doi.org/10.1016/0020-7225(65)90019-4)
+3. G.G. Bilodeau, Regular Pyramid Punch Problem, _Journal of Applied Mechanics_, 59, 519-523 (**1992**). DOI: [10.1115/1.2893754](https://doi.org/10.1115/1.2893754)
+4. F. Rico, _et al._, Probing mechanical properties of living cells by atomic force microscopy with blunted pyramidal cantilever tips, _Physical Review_, 72, 1-10 (**2005**). DOI: [10.1103/physreve.72.021914](https://doi.org/10.1103/physreve.72.021914)
