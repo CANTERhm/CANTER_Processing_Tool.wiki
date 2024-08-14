@@ -86,7 +86,7 @@ With the following parameters:
 
 ***
 
-## 6. References
+## References
 1. H. Hertz, Über die Berührung fester elastischer Körper, _Journal für die reine und angewandte Mathematik_, 156-171 (**1881**).
 2. I.N. Sneddon, The Relation Between Load and Penetration in Axisymmetric Boussinesq Problem for a Punch of Arbitrary Profile, _Int. J. Engng Sci._, 3, 47-57 (**1965**).
 3. G.G. Bilodeau, Regular Pyramid Punch Problem, _Journal of Applied Mechanics_, 59, 519-523 (**1992**).
